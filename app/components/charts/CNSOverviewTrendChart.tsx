@@ -24,7 +24,7 @@ interface EventEntry {
   date_start: string;
   title: string;
   type: string;
-  link?: string;
+  link?: string | null;
 }
 
 interface PubRef {

@@ -1,5 +1,39 @@
 [
   {
+    "slug": "ghi4yk7yrla43oyeqprp1",
+    "title": "The Common Fund Data Ecosystem (CFDE)",
+    "pub_date": "2026-04-16",
+    "doi": "10.64898/2026.04.10.717672",
+    "journal": "bioRxiv",
+    "authors": [
+      "Julie A Jurgens",
+      "Andreas Bueckle",
+      "Jeet Vora",
+      "Mano R Maurya",
+      "Taha Mohseni Ahooyi",
+      "et al."
+    ],
+    "type": "manuscript",
+    "url": "https://doi.org/10.64898/2026.04.10.717672"
+  },
+  {
+    "slug": "pub-479",
+    "title": "Cell Type Populations for 3D Anatomical Structures of the Human Reference Atlas",
+    "pub_date": "2026-03-19",
+    "doi": "10.1038/s41597-026-06642-4",
+    "journal": "Nature Scientific Data",
+    "authors": [
+      "Andreas Bueckle",
+      "Bruce W Herr Ii",
+      "Lu Chen",
+      "Daniel Bolin",
+      "Danial Qaurooni",
+      "et al."
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/10.1038/s41597-026-06642-4"
+  },
+  {
     "slug": "pub-485",
     "title": "Preparing the next generation of Complex Networks and Systems scientists: Evaluation results for the Complex Networks and Systems NSF research training program at Indiana University",
     "pub_date": "2026-01-27",
@@ -20,7 +54,7 @@
     "slug": "pub-484",
     "title": "A general strategy for generating expert-guided, simplified views of ontologies",
     "pub_date": "2026-01-09",
-    "doi": "10.1101/2024.12.13.628309",
+    "doi": "10.1038/s41597-025-06383-w",
     "journal": "Nature Scientific Data",
     "authors": [
       "Anita R Caron",
@@ -31,7 +65,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://doi.org/10.1101/2024.12.13.628309"
+    "url": "https://doi.org/10.1038/s41597-025-06383-w"
   },
   {
     "slug": "pub-478",
@@ -51,23 +85,6 @@
     "url": "https://doi.org/10.1038/s41592-025-02879-w"
   },
   {
-    "slug": "pub-479",
-    "title": "Cell type populations for 3D anatomical structures of the Human Reference Atlas",
-    "pub_date": "2025-12-05",
-    "doi": "10.1101/2025.08.14.670406",
-    "journal": "bioRxiv",
-    "authors": [
-      "Andreas Bueckle",
-      "Bruce W Herr Ii",
-      "Lu Chen",
-      "Daniel Bolin",
-      "Danial Qaurooni",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": "https://doi.org/10.1101/2025.08.14.670406"
-  },
-  {
     "slug": "pub-477",
     "title": " Atlas of Macroscopes: Interactive Data Visualizations",
     "pub_date": "2025-09-30",
@@ -79,7 +96,7 @@
       "Todd Theriault"
     ],
     "type": "book",
-    "url": "https://mitpress.mit.edu/9780262049924/atlas-of-macroscopes/"
+    "url": ""
   },
   {
     "slug": "pub-482",
@@ -112,25 +129,8 @@
     "url": "https://doi.org/10.1101/2025.09.11.675730"
   },
   {
-    "slug": "pub-480",
-    "title": "A general strategy for generating expert-guided, simplified views of ontologies",
-    "pub_date": "2025-08-29",
-    "doi": "10.1101/2024.12.13.628309",
-    "journal": "manuscript",
-    "authors": [
-      "Anita R Caron",
-      "Aleix Puig Barbe",
-      "Ellen M Quardokus",
-      "James P Balhoff",
-      "Jasmine Belfiore",
-      "et al."
-    ],
-    "type": "article-journal",
-    "url": "https://doi.org/10.1101/2024.12.13.628309"
-  },
-  {
     "slug": "pub-483",
-    "title": "Ontology-supported Integration of Gene Expression Data from Heterogeneous Subjects  in KPMP and HuBMAP Resources for Systematic Kidney Disease Analysis",
+    "title": "Ontology-supported Integration of Gene Expression Data from Heterogeneous Subjects in KPMP and HuBMAP Resources for Systematic Kidney Disease Analysis",
     "pub_date": "2025-08-03",
     "doi": "",
     "journal": "International Conference on Intelligent, Biology and Medicine (ICIBM), Columbus, Ohio ",
@@ -143,7 +143,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/ICIBM_2025_Poster_Ruopeng_Wu.pdf"
+    "url": ""
   },
   {
     "slug": "pub-459",
@@ -177,7 +177,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/25GM-HRA-Mirror-Poster.pdf"
+    "url": ""
   },
   {
     "slug": "pub-466",
@@ -218,7 +218,7 @@
     "title": "Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas Construction and Usage",
     "pub_date": "2025-03-13",
     "doi": "10.1038/s41592-024-02563-5",
-    "journal": "Nature Methods.",
+    "journal": "Nature Methods",
     "authors": [
       "Katy Borner",
       "Philip Blood",
@@ -391,7 +391,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12099421/"
+    "url": ""
   },
   {
     "slug": "pub-465",
@@ -403,7 +403,7 @@
       "Yingnan Ju"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/Yingnan_s_Dissertation_submit_revised_1.pdf"
+    "url": ""
   },
   {
     "slug": "pub-440",
@@ -528,7 +528,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://journals.lww.com/cjasn/abstract/2024/02000/molecular_signatures_of_glomerular.21.aspx"
+    "url": ""
   },
   {
     "slug": "pub-432",
@@ -723,7 +723,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2023-Kong_Scholarly-publications (ISSI).pdf"
+    "url": ""
   },
   {
     "slug": "pub-430",
@@ -737,7 +737,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2023-Ginda_Introducing-the-OBMS.pdf"
+    "url": ""
   },
   {
     "slug": "pub-423",
@@ -907,7 +907,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://www.nature.com/articles/s43856-022-00138-z"
+    "url": ""
   },
   {
     "slug": "pub-450",
@@ -1045,7 +1045,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2021-Borner-Foreword-Envisioning-the-Framework.pdf"
+    "url": ""
   },
   {
     "slug": "pub-402",
@@ -1054,7 +1054,7 @@
     "doi": "10.4230/DagRep.11.3.1",
     "journal": "Dagstuhl Reports",
     "authors": [
-      "Katy Ed Borner",
+      "Katy Borner",
       "Stephen Kobourov Ed"
     ],
     "type": "article-journal",
@@ -1070,7 +1070,7 @@
       "Katy Borner"
     ],
     "type": "book",
-    "url": "https://mitpress.mit.edu/books/atlas-forecasts"
+    "url": ""
   },
   {
     "slug": "pub-435",
@@ -1150,7 +1150,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://people.cs.nott.ac.uk/blaramee/research/panel/joshi21visualization.pdf"
+    "url": ""
   },
   {
     "slug": "pub-397",
@@ -1165,7 +1165,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2021-Bueckle-Comparing-Completion-Time.pdf"
+    "url": ""
   },
   {
     "slug": "pub-396",
@@ -1182,7 +1182,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2021-Scrivner-Interactive-Network-Vis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-408",
@@ -1206,7 +1206,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/20-Bridge-Complex-Systems.pdf"
+    "url": ""
   },
   {
     "slug": "pub-388",
@@ -1287,7 +1287,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2020-Peppler-Key-Principles.pdf"
+    "url": ""
   },
   {
     "slug": "pub-393",
@@ -1304,7 +1304,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2020-Borner-Human-Body-CCF.pdf"
+    "url": ""
   },
   {
     "slug": "pub-389",
@@ -1413,7 +1413,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2019-scrivner-HiringInTheSubstance.pdf"
+    "url": ""
   },
   {
     "slug": "pub-381",
@@ -1428,7 +1428,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2019-DeLuca-Multi-levelTreeBasedApproach.pdf"
+    "url": ""
   },
   {
     "slug": "pub-378",
@@ -1503,7 +1503,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2019-Snyder-MappingTheHumanBody.pdf"
+    "url": ""
   },
   {
     "slug": "pub-374",
@@ -1577,7 +1577,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/19-Wojton-Curator.pdf"
+    "url": ""
   },
   {
     "slug": "pub-369",
@@ -1594,7 +1594,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2018-Scientific-Science.pdf"
+    "url": ""
   },
   {
     "slug": "pub-368",
@@ -1611,7 +1611,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2018-staudt-impact.pdf"
+    "url": ""
   },
   {
     "slug": "pub-363",
@@ -1623,7 +1623,7 @@
       "Angela Zoss"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2018-Zoss-NetworkVisualizationLiteracy.pdf"
+    "url": ""
   },
   {
     "slug": "pub-351",
@@ -1686,7 +1686,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2018-NetSci-Zoss.pdf"
+    "url": ""
   },
   {
     "slug": "pub-457",
@@ -1712,7 +1712,7 @@
       "Robert Goldstone"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2018-borner-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-283",
@@ -1770,7 +1770,7 @@
       "Jeremy Fischer"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-Fischer-NetSci-Jetstream.pdf"
+    "url": ""
   },
   {
     "slug": "pub-354",
@@ -1787,7 +1787,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-hutcheson-erc.pdf"
+    "url": ""
   },
   {
     "slug": "pub-352",
@@ -1801,7 +1801,7 @@
       "Matthew Spremulli"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2017-Lifting-the-Veil.pdf"
+    "url": ""
   },
   {
     "slug": "pub-353",
@@ -1818,7 +1818,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-borner-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-364",
@@ -1832,7 +1832,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2017-emmons-mooc.pdf"
+    "url": ""
   },
   {
     "slug": "pub-344",
@@ -1879,7 +1879,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-ADNI-Poster-Yao_AAIC2017.pdf"
+    "url": ""
   },
   {
     "slug": "pub-379",
@@ -1908,7 +1908,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2017-carpenter-topical-geospatial-temporal-diffusion.pdf"
+    "url": ""
   },
   {
     "slug": "pub-357",
@@ -1920,7 +1920,7 @@
       "Richard Knepper"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2017-knepper-xsede.pdf"
+    "url": ""
   },
   {
     "slug": "pub-348",
@@ -1937,7 +1937,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-fulton-xdmodva.pdf"
+    "url": ""
   },
   {
     "slug": "pub-341",
@@ -1970,7 +1970,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2017-li-enter-a-job.pdf"
+    "url": ""
   },
   {
     "slug": "pub-458",
@@ -1983,7 +1983,7 @@
       "Katy Borner"
     ],
     "type": "broadcast",
-    "url": "https://www.pbs.org/video/broad-and-high-janae-smith-carrie-longley-detroit-vision-ensemble/"
+    "url": ""
   },
   {
     "slug": "pub-347",
@@ -1995,7 +1995,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2016-borner-LAS.pdf"
+    "url": ""
   },
   {
     "slug": "pub-334",
@@ -2008,7 +2008,7 @@
       "Stasa Milojevic"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2016-borner-milojevic-bluesky.pdf"
+    "url": ""
   },
   {
     "slug": "pub-345",
@@ -2025,7 +2025,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2016-weinberg-bluesky.pdf"
+    "url": ""
   },
   {
     "slug": "pub-332",
@@ -2035,7 +2035,7 @@
     "journal": "Scientometrics",
     "authors": [],
     "type": "periodical",
-    "url": "https://cns.iu.edu/docs/publications/2016-borner-editorial-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-331",
@@ -2051,7 +2051,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2016-bollen-efficient-system-to-fund.pdf"
+    "url": ""
   },
   {
     "slug": "pub-337",
@@ -2066,7 +2066,7 @@
       "Andrea Scharnhorst"
     ],
     "type": "article-journal",
-    "url": "https://link.springer.com/article/10.1007/s11192-016-2104-1"
+    "url": ""
   },
   {
     "slug": "pub-453",
@@ -2078,7 +2078,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://dl.acm.org/doi/10.1145/2914586.2914604"
+    "url": ""
   },
   {
     "slug": "pub-340",
@@ -2126,7 +2126,7 @@
       "Angelika Tritscher"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2016-gilsenan-efsa.pdf"
+    "url": ""
   },
   {
     "slug": "pub-317",
@@ -2141,7 +2141,7 @@
       "Adam V Maltese"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2015-borner-investigating.pdf"
+    "url": ""
   },
   {
     "slug": "pub-326",
@@ -2171,7 +2171,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2016-borner-aaas.pdf"
+    "url": ""
   },
   {
     "slug": "pub-316",
@@ -2185,7 +2185,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2016-ginda-modeling-the-structure.pdf"
+    "url": ""
   },
   {
     "slug": "pub-325",
@@ -2197,7 +2197,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2016-borner-datadriven-sp.pdf"
+    "url": ""
   },
   {
     "slug": "pub-321",
@@ -2211,7 +2211,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2015-goldstone-self-portraits.pdf"
+    "url": ""
   },
   {
     "slug": "pub-448",
@@ -2242,7 +2242,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2015-jibu-OECD-poster.pdf"
+    "url": ""
   },
   {
     "slug": "pub-323",
@@ -2258,7 +2258,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2015-patel-ProQuest-poster.pdf"
+    "url": ""
   },
   {
     "slug": "pub-319",
@@ -2273,7 +2273,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2015-saket-recall.pdf"
+    "url": ""
   },
   {
     "slug": "pub-301",
@@ -2289,7 +2289,7 @@
       "Joe E Heimlich"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2015-borner-AERA-poster.pdf"
+    "url": ""
   },
   {
     "slug": "pub-318",
@@ -2315,7 +2315,7 @@
       "Katy Borner"
     ],
     "type": "book",
-    "url": "http://scimaps.org/atlas2"
+    "url": ""
   },
   {
     "slug": "pub-281",
@@ -2330,7 +2330,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2013-murdock-digging-jcdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-311",
@@ -2344,7 +2344,7 @@
       "Kevin W Boyack"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2014-boyack-asist.pdf"
+    "url": ""
   },
   {
     "slug": "pub-302",
@@ -2359,7 +2359,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2014-saket-ieee.pdf"
+    "url": ""
   },
   {
     "slug": "pub-300",
@@ -2376,7 +2376,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2014-stipelman-mappingimpact.pdf"
+    "url": ""
   },
   {
     "slug": "pub-304",
@@ -2391,7 +2391,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2014-light-scits.pdf"
+    "url": ""
   },
   {
     "slug": "pub-299",
@@ -2407,7 +2407,7 @@
       "Chin Hua Kong"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2014-kulanthaivel-hcii.pdf"
+    "url": ""
   },
   {
     "slug": "pub-297",
@@ -2423,7 +2423,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2014-bollen-collective-EMBO.pdf"
+    "url": ""
   },
   {
     "slug": "pub-307",
@@ -2435,7 +2435,7 @@
       "Peter A Hook"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2014-hook-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-294",
@@ -2449,7 +2449,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2014-light-open-data-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-290",
@@ -2462,7 +2462,7 @@
       "David E Polley"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2014-borner-replicable-springer.pdf"
+    "url": ""
   },
   {
     "slug": "pub-289",
@@ -2475,7 +2475,7 @@
       "David E Polley"
     ],
     "type": "book",
-    "url": "http://cns.iu.edu/ivmoocbook14.html"
+    "url": ""
   },
   {
     "slug": "pub-293",
@@ -2491,7 +2491,7 @@
       "Andrea Scharnhorst"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2013-reijnhoudt-seed-expand-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-292",
@@ -2506,7 +2506,7 @@
       "Dirk Zeckzer"
     ],
     "type": "chapter",
-    "url": "http://drops.dagstuhl.de/opus/volltexte/2013/4177/pdf/dagrep_v003_i005_p019_s13201.pdf"
+    "url": ""
   },
   {
     "slug": "pub-285",
@@ -2521,7 +2521,7 @@
       "Gully Apc Burns"
     ],
     "type": "paper-conference",
-    "url": "http://www.frontiersin.org/community/AbstractDetails.aspx?ABS_DOI=10.3389/conf.fninf.2013.09.00056&eid=1904&sname=Neuroinformatics_2013"
+    "url": ""
   },
   {
     "slug": "pub-282",
@@ -2535,7 +2535,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2013-light-nrn-jcdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-280",
@@ -2551,7 +2551,7 @@
       "Andrea Scharnhorst"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2013-reijnhoudt-seed-expand-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-284",
@@ -2565,7 +2565,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2013-light-sdb-sci2-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-265",
@@ -2593,7 +2593,7 @@
       "Shu Fang"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2012-chen-evolving-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-320",
@@ -2609,7 +2609,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2015-bollen-collective-funding.pdf"
+    "url": ""
   },
   {
     "slug": "pub-287",
@@ -2621,7 +2621,7 @@
       "Michael Conover"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2013-conover-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-279",
@@ -2637,7 +2637,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2013-mazloumian-food-web.pdf"
+    "url": ""
   },
   {
     "slug": "pub-278",
@@ -2649,7 +2649,7 @@
       "Joseph Cottam"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2012-cottam-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-261",
@@ -2664,7 +2664,7 @@
       "Mike Conlon"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2012-albert-jcdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-274",
@@ -2681,7 +2681,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2012-vanharmelen-innovacc-epj.pdf"
+    "url": ""
   },
   {
     "slug": "pub-273",
@@ -2697,7 +2697,7 @@
       "Andre Skupin"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2012-biberstine-lastfm-giscience.pdf"
+    "url": ""
   },
   {
     "slug": "pub-296",
@@ -2758,7 +2758,7 @@
       "Ying Ding"
     ],
     "type": "book",
-    "url": "https://cns.iu.edu/docs/publications/2012-borner-vivobook.pdf"
+    "url": ""
   },
   {
     "slug": "pub-268",
@@ -2773,7 +2773,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2012-borner-vivobook.pdf"
+    "url": ""
   },
   {
     "slug": "pub-276",
@@ -2786,7 +2786,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2012-zoss-mapping-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-454",
@@ -2798,7 +2798,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://dl.acm.org/doi/10.1145/2330601.2330604"
+    "url": ""
   },
   {
     "slug": "pub-262",
@@ -2813,7 +2813,7 @@
       "Maria Christina Ferreira De Oliveira"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2011-alencar-timeaware-sac.pdf"
+    "url": ""
   },
   {
     "slug": "pub-258",
@@ -2828,7 +2828,7 @@
       "Steven Morris"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2012-borner-modsci-springer.pdf"
+    "url": ""
   },
   {
     "slug": "pub-259",
@@ -2842,7 +2842,7 @@
       "Peter Van Den Besselaar"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2012-scharnhorst-modsci-preface-springer.pdf"
+    "url": ""
   },
   {
     "slug": "pub-260",
@@ -2852,7 +2852,7 @@
     "journal": "Berlin:  Springer-Verlag",
     "authors": [],
     "type": "book",
-    "url": "https://cns.iu.edu/docs/publications/2012-scharnhorst-modsci-springer.pdf"
+    "url": ""
   },
   {
     "slug": "pub-475",
@@ -2879,7 +2879,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-networking-sage.pdf"
+    "url": ""
   },
   {
     "slug": "pub-257",
@@ -2891,7 +2891,7 @@
       "Stacy Kowalczyk"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2011-kowalczyk-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-250",
@@ -2905,7 +2905,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2011-chen-fang-borner-scienceometrics-china.pdf"
+    "url": ""
   },
   {
     "slug": "pub-252",
@@ -2918,7 +2918,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2011-zoss-borner-scisip-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-255",
@@ -2932,7 +2932,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2011-guo-mixed-indicators.pdf"
+    "url": ""
   },
   {
     "slug": "pub-367",
@@ -2942,7 +2942,7 @@
     "journal": "Scientometrics",
     "authors": [],
     "type": "periodical",
-    "url": "https://cns.iu.edu/docs/publications/2011-borner-issue-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-247",
@@ -2975,7 +2975,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2011-stamper-mapsustain-adsvis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-222",
@@ -2987,7 +2987,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2011-borner-macroscopes-acm.pdf"
+    "url": ""
   },
   {
     "slug": "pub-474",
@@ -3014,7 +3014,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2011-wagner-interdisciplinarity.pdf"
+    "url": ""
   },
   {
     "slug": "pub-242",
@@ -3031,7 +3031,7 @@
       "et al."
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-et-al-sbe-scits.pdf"
+    "url": ""
   },
   {
     "slug": "pub-239",
@@ -3048,7 +3048,7 @@
       "et al."
     ],
     "type": "report",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-wagner-sosp.pdf"
+    "url": ""
   },
   {
     "slug": "pub-244",
@@ -3061,7 +3061,7 @@
       "Angela Zoss"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-zoss-sbe-evolvepop.pdf"
+    "url": ""
   },
   {
     "slug": "pub-238",
@@ -3078,7 +3078,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2010-falk-krezinski-teamsci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-240",
@@ -3095,7 +3095,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-et-al-multi-level-teamsci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-230",
@@ -3112,7 +3112,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2010-ding-et-al-swp.pdf"
+    "url": ""
   },
   {
     "slug": "pub-237",
@@ -3125,7 +3125,7 @@
       "Kevin W Boyack"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-boyack-map-inter.pdf"
+    "url": ""
   },
   {
     "slug": "pub-229",
@@ -3139,7 +3139,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2010-zoss-et-al-jobmaps.pdf"
+    "url": ""
   },
   {
     "slug": "pub-234",
@@ -3151,7 +3151,7 @@
       "Mark Meiss"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2010-meiss-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-245",
@@ -3163,7 +3163,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-nsfbriefingdoc.pdf"
+    "url": ""
   },
   {
     "slug": "pub-204",
@@ -3175,7 +3175,7 @@
       "Katy Borner"
     ],
     "type": "book",
-    "url": "http://scimaps.org/atlas/"
+    "url": ""
   },
   {
     "slug": "pub-228",
@@ -3192,7 +3192,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2010-borner-et-al-nwb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-288",
@@ -3207,7 +3207,7 @@
       "Stephen Miles Uzzo"
     ],
     "type": "report",
-    "url": "http://vw.slis.indiana.edu/cdi2008/NSF-Report.pdf"
+    "url": ""
   },
   {
     "slug": "pub-225",
@@ -3224,7 +3224,7 @@
       "et al."
     ],
     "type": "book",
-    "url": "http://www.nap.edu/catalog.php?record_id=12772"
+    "url": ""
   },
   {
     "slug": "pub-224",
@@ -3238,7 +3238,7 @@
       "Zeyuan Liu"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-guo-intelligent-perception.pdf"
+    "url": ""
   },
   {
     "slug": "pub-226",
@@ -3250,7 +3250,7 @@
       "Cuauhcihuatl Vital"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2009-cuauhcihuatl-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-219",
@@ -3266,7 +3266,7 @@
       "Gavin Larowe"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-herr-iv-visual-browser.pdf"
+    "url": ""
   },
   {
     "slug": "pub-214",
@@ -3283,7 +3283,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-220",
@@ -3298,7 +3298,7 @@
       "Angela Zoss"
     ],
     "type": "",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-ieee.pdf"
+    "url": ""
   },
   {
     "slug": "pub-236",
@@ -3313,7 +3313,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-wernert-et-al-id2.pdf"
+    "url": ""
   },
   {
     "slug": "pub-223",
@@ -3325,7 +3325,7 @@
       "Ben Markines"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2009-markines-phd-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-221",
@@ -3341,7 +3341,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2009-larowe-sdb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-211",
@@ -3358,7 +3358,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-kids.pdf"
+    "url": ""
   },
   {
     "slug": "pub-212",
@@ -3368,7 +3368,7 @@
     "journal": "Proceedings of SPIE",
     "authors": [],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-park-vda.pdf"
+    "url": ""
   },
   {
     "slug": "pub-215",
@@ -3380,7 +3380,7 @@
       "Russell Jackson Duhon"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2009-duhon-cas.pdf"
+    "url": ""
   },
   {
     "slug": "pub-201",
@@ -3390,7 +3390,7 @@
     "journal": "Journal of Informetrics",
     "authors": [],
     "type": "periodical",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-joi-sos-intro.pdf"
+    "url": ""
   },
   {
     "slug": "pub-209",
@@ -3404,7 +3404,7 @@
       "Richard Klavans"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2009-boyack-mapchem.pdf"
+    "url": ""
   },
   {
     "slug": "pub-216",
@@ -3417,7 +3417,7 @@
       "Andrea Scharnhorst"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2009-borner-joi-sos-intro.pdf"
+    "url": ""
   },
   {
     "slug": "pub-218",
@@ -3433,7 +3433,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2008-larowe-sdb-scientometrics.pdf"
+    "url": ""
   },
   {
     "slug": "pub-207",
@@ -3446,7 +3446,7 @@
       "William Richard Hazlewood"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2008-donaldson-candidate.pdf"
+    "url": ""
   },
   {
     "slug": "pub-199",
@@ -3462,7 +3462,7 @@
       "Russell Jackson Duhon"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2008-Linnemeier-nwb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-198",
@@ -3479,7 +3479,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2008-mons-wikiproteins.pdf"
+    "url": ""
   },
   {
     "slug": "pub-197",
@@ -3495,7 +3495,7 @@
       "Shashikant Penumarthy"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2008-herr-phys-rev.pdf"
+    "url": ""
   },
   {
     "slug": "pub-206",
@@ -3508,7 +3508,7 @@
       "Elisha F Allgood"
     ],
     "type": "broadcast",
-    "url": "http://vw.indiana.edu/talks-spring08/"
+    "url": ""
   },
   {
     "slug": "pub-256",
@@ -3520,7 +3520,7 @@
       "Bruce W Herr Ii"
     ],
     "type": "broadcast",
-    "url": "https://cns.iu.edu/docs/publications/2008-herr-nwb-iub.mpg"
+    "url": ""
   },
   {
     "slug": "pub-208",
@@ -3532,7 +3532,7 @@
       "Stacy Kowalczyk"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2008-kowalczyk-digpres.pdf"
+    "url": ""
   },
   {
     "slug": "pub-194",
@@ -3566,7 +3566,7 @@
       "et al."
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-burkhard-vizsumm-infovis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-179",
@@ -3578,7 +3578,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-borner-making-epb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-180",
@@ -3591,7 +3591,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-skupin-intro-epb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-217",
@@ -3607,7 +3607,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-larowe-sdb-csi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-162",
@@ -3621,7 +3621,7 @@
       "Richard Klavans"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-boyack-mapchem.pdf"
+    "url": ""
   },
   {
     "slug": "pub-166",
@@ -3633,7 +3633,7 @@
       "Peter A Hook"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-hook-vistopspc-issi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-174",
@@ -3649,7 +3649,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-larowe-sdb-issi-1.pdf"
+    "url": ""
   },
   {
     "slug": "pub-169",
@@ -3661,7 +3661,7 @@
       "Peter A Hook"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-hook-court.pdf"
+    "url": ""
   },
   {
     "slug": "pub-161",
@@ -3677,7 +3677,7 @@
       "W Bradford Paley"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-borner-taxo.pdf"
+    "url": ""
   },
   {
     "slug": "pub-173",
@@ -3692,7 +3692,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-boyack-siggraph.pdf"
+    "url": ""
   },
   {
     "slug": "pub-106",
@@ -3706,7 +3706,7 @@
       "Alessandro Vespignani"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-borner-arist.pdf"
+    "url": ""
   },
   {
     "slug": "pub-159",
@@ -3721,7 +3721,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-herr-movieact.pdf"
+    "url": ""
   },
   {
     "slug": "pub-160",
@@ -3735,7 +3735,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-larowe-vizjapan.pdf"
+    "url": ""
   },
   {
     "slug": "pub-163",
@@ -3748,7 +3748,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-neirynck-ivl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-164",
@@ -3760,7 +3760,7 @@
       "Peter A Hook"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-hook-aggharm.pdf"
+    "url": ""
   },
   {
     "slug": "pub-165",
@@ -3773,7 +3773,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-mane-compdiag.pdf"
+    "url": ""
   },
   {
     "slug": "pub-167",
@@ -3785,7 +3785,7 @@
       "Peter A Hook"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2007-hook-dommaps.pdf"
+    "url": ""
   },
   {
     "slug": "pub-182",
@@ -3800,7 +3800,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2007-herr-converge-pic.pdf"
+    "url": ""
   },
   {
     "slug": "pub-202",
@@ -3824,7 +3824,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2007-holloway-vizwiki.pdf"
+    "url": ""
   },
   {
     "slug": "pub-168",
@@ -3836,7 +3836,7 @@
       "Soma Sanyal"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2006-sanyal-effctcit.pdf"
+    "url": ""
   },
   {
     "slug": "pub-171",
@@ -3848,7 +3848,7 @@
       "Michael Mcrobbie"
     ],
     "type": "broadcast",
-    "url": "https://cns.iu.edu/docs/publications/2006-jasiakx-uits.zip"
+    "url": ""
   },
   {
     "slug": "pub-172",
@@ -3860,7 +3860,7 @@
       "Michael Mcrobbie"
     ],
     "type": "broadcast",
-    "url": "https://cns.iu.edu/docs/publications/2006-jasiak-uits.zip"
+    "url": ""
   },
   {
     "slug": "pub-183",
@@ -3872,7 +3872,7 @@
       "Ketan K Mane"
     ],
     "type": "thesis",
-    "url": "https://cns.iu.edu/docs/publications/2006-mane-thesis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-170",
@@ -3884,7 +3884,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2006-borner-scipolicy-helsinki.pdf"
+    "url": ""
   },
   {
     "slug": "pub-473",
@@ -3894,7 +3894,7 @@
     "journal": "Proceedings of SPIE - The International Society for Optical Engineering",
     "authors": [],
     "type": "paper-conference",
-    "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-SPIE/6060.toc"
+    "url": ""
   },
   {
     "slug": "pub-105",
@@ -3909,7 +3909,7 @@
       "Weimao Ke"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2006-borner-mapdiff.pdf"
+    "url": ""
   },
   {
     "slug": "pub-111",
@@ -3923,7 +3923,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2006-murray-mapsci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-113",
@@ -3936,7 +3936,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2006-mane-srs.pdf"
+    "url": ""
   },
   {
     "slug": "pub-122",
@@ -3950,7 +3950,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2006-vital-cowbird.pdf"
+    "url": ""
   },
   {
     "slug": "pub-123",
@@ -3966,7 +3966,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2006-huang-cishell.pdf"
+    "url": ""
   },
   {
     "slug": "pub-124",
@@ -3978,7 +3978,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2006-borner-mapsci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-20",
@@ -3990,7 +3990,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2006-borner-san.pdf"
+    "url": ""
   },
   {
     "slug": "pub-21",
@@ -4003,7 +4003,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2006-penumarthy-socdif.pdf"
+    "url": ""
   },
   {
     "slug": "pub-6",
@@ -4018,7 +4018,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2006-janssen-resilien.pdf"
+    "url": ""
   },
   {
     "slug": "pub-86",
@@ -4034,7 +4034,7 @@
       "Richard E Luce"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-collins-scisift.pdf"
+    "url": ""
   },
   {
     "slug": "pub-103",
@@ -4050,7 +4050,7 @@
       "Lubomira Stoilova"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-stoilova-givelink.pdf"
+    "url": ""
   },
   {
     "slug": "pub-181",
@@ -4060,7 +4060,7 @@
     "journal": "PRESENCE: Teleoperators and Virtual Environments, Special Issue on Collaborative Information Visualization Environments",
     "authors": [],
     "type": "periodical",
-    "url": "https://cns.iu.edu/docs/publications/2005-chen-borner-spatial-presence2.pdf"
+    "url": ""
   },
   {
     "slug": "pub-94",
@@ -4077,7 +4077,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-herring-blogosph.pdf"
+    "url": ""
   },
   {
     "slug": "pub-10",
@@ -4092,7 +4092,7 @@
       "Alessandro Vespignani"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2005-borner-studglob.pdf"
+    "url": ""
   },
   {
     "slug": "pub-100",
@@ -4104,7 +4104,7 @@
       "Stacy Kowalczyk"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2005-kowalczyk-crossdis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-101",
@@ -4116,7 +4116,7 @@
       "Stacy Kowalczyk"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2005-kowalczyk-elecjour.pdf"
+    "url": ""
   },
   {
     "slug": "pub-11",
@@ -4129,7 +4129,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2005-chen-borner-spatial-presence2.pdf"
+    "url": ""
   },
   {
     "slug": "pub-114",
@@ -4146,7 +4146,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-murray-techdata.pdf"
+    "url": ""
   },
   {
     "slug": "pub-158",
@@ -4176,7 +4176,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2005-borner-nrcreprt.pdf"
+    "url": ""
   },
   {
     "slug": "pub-18",
@@ -4192,7 +4192,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2005-mahoui-semcor.pdf"
+    "url": ""
   },
   {
     "slug": "pub-19",
@@ -4205,7 +4205,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2005-hook-educknow.pdf"
+    "url": ""
   },
   {
     "slug": "pub-193",
@@ -4254,7 +4254,7 @@
       "Carol Kerney"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2005-borner-vissoc.pdf"
+    "url": ""
   },
   {
     "slug": "pub-47",
@@ -4268,7 +4268,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-fletcher-p2p.pdf"
+    "url": ""
   },
   {
     "slug": "pub-77",
@@ -4285,7 +4285,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-ragg-dbint-ispo.pdf"
+    "url": ""
   },
   {
     "slug": "pub-8",
@@ -4299,7 +4299,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2005-boyack-mapbckbn.pdf"
+    "url": ""
   },
   {
     "slug": "pub-84",
@@ -4312,7 +4312,7 @@
       "Javed Mostafa"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-mane-infovis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-9",
@@ -4328,7 +4328,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2004-ord-trends.pdf"
+    "url": ""
   },
   {
     "slug": "pub-90",
@@ -4342,7 +4342,7 @@
       "Javed Mostafa"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2005-ke-adinfo.pdf"
+    "url": ""
   },
   {
     "slug": "pub-91",
@@ -4356,7 +4356,7 @@
       "Javed Mostafa"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2005-fu-automtxt.pdf"
+    "url": ""
   },
   {
     "slug": "pub-98",
@@ -4382,7 +4382,7 @@
       "Javed Mostafa"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-fu-biomed.pdf"
+    "url": ""
   },
   {
     "slug": "pub-102",
@@ -4394,7 +4394,7 @@
       "Stacy Kowalczyk"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2004-kowalczyk-annotbib.pdf"
+    "url": ""
   },
   {
     "slug": "pub-115",
@@ -4411,7 +4411,7 @@
       "et al."
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-sooriamurthi-jett.pdf"
+    "url": ""
   },
   {
     "slug": "pub-12",
@@ -4424,7 +4424,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2004-shiffrin-mapknow.pdf"
+    "url": ""
   },
   {
     "slug": "pub-125",
@@ -4438,7 +4438,7 @@
       "Caroline Courtney"
     ],
     "type": "broadcast",
-    "url": "http://vw.indiana.edu/talks04/"
+    "url": ""
   },
   {
     "slug": "pub-13",
@@ -4451,7 +4451,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2004-mane-burstpnas.pdf"
+    "url": ""
   },
   {
     "slug": "pub-132",
@@ -4477,7 +4477,7 @@
       "Robert Goldstone"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2004-borner-tarl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-187",
@@ -4510,7 +4510,7 @@
       "Katy Borner"
     ],
     "type": "periodical",
-    "url": "http://ella.slis.indiana.edu/~katy/paper/04pnas-intro.pdf"
+    "url": ""
   },
   {
     "slug": "pub-3",
@@ -4522,7 +4522,7 @@
       "Daniel Kutz"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-kutz-exam.pdf"
+    "url": ""
   },
   {
     "slug": "pub-40",
@@ -4536,7 +4536,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-boyack-mapmedln.pdf"
+    "url": ""
   },
   {
     "slug": "pub-42",
@@ -4551,7 +4551,7 @@
       "Shashikant Penumarthy"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-borner-vlearn3d.pdf"
+    "url": ""
   },
   {
     "slug": "pub-48",
@@ -4565,7 +4565,7 @@
       "Lalitha Viswanath"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-ke-infovis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-78",
@@ -4578,7 +4578,7 @@
       "Javed Mostafa"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-fu-inforet.pdf"
+    "url": ""
   },
   {
     "slug": "pub-88",
@@ -4594,7 +4594,7 @@
       "Terry J Ord"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-thakur-animal.pdf"
+    "url": ""
   },
   {
     "slug": "pub-92",
@@ -4610,7 +4610,7 @@
       "Ning Yu"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-yang-bobw.pdf"
+    "url": ""
   },
   {
     "slug": "pub-93",
@@ -4626,7 +4626,7 @@
       "Ning Yu"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-yang-orgweb.pdf"
+    "url": ""
   },
   {
     "slug": "pub-95",
@@ -4640,7 +4640,7 @@
       "Katy Borner"
     ],
     "type": "report",
-    "url": "https://cns.iu.edu/docs/publications/2004-penumarthy-toolkit.pdf"
+    "url": ""
   },
   {
     "slug": "pub-97",
@@ -4653,7 +4653,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2004-penumarthy-actwrldtkt-descompcog.pdf"
+    "url": ""
   },
   {
     "slug": "pub-1",
@@ -4668,7 +4668,7 @@
       "Ed Gehringer"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2003-heines-panel.pdf"
+    "url": ""
   },
   {
     "slug": "pub-109",
@@ -4688,7 +4688,7 @@
     "journal": "SPIE 2003: Visualization and Data Analysis, Santa Clara, CA, Jan. 21",
     "authors": [],
     "type": "book",
-    "url": "http://spiedigitallibrary.aip.org/dbt/dbt.jsp?KEY=PSISDG&Volume=5009&Issue=1"
+    "url": ""
   },
   {
     "slug": "pub-116",
@@ -4701,7 +4701,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2003-mostafa-ivira.pdf"
+    "url": ""
   },
   {
     "slug": "pub-126",
@@ -4715,7 +4715,7 @@
       "Elijah Wright"
     ],
     "type": "broadcast",
-    "url": "http://vw.indiana.edu/talks03/"
+    "url": ""
   },
   {
     "slug": "pub-133",
@@ -4728,7 +4728,7 @@
       "Chaomei Chen"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2003-borner-vui-ieeecs.pdf"
+    "url": ""
   },
   {
     "slug": "pub-134",
@@ -4741,7 +4741,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "http://www.dlib.org/dlib/july03/07inbrief.html#MOSTAFA"
+    "url": ""
   },
   {
     "slug": "pub-136",
@@ -4767,7 +4767,7 @@
       "Shashikant Penumarthy"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2003-borner-socdif.pdf"
+    "url": ""
   },
   {
     "slug": "pub-25",
@@ -4794,7 +4794,7 @@
       "Kevin W Boyack"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2003-borner-arist.pdf"
+    "url": ""
   },
   {
     "slug": "pub-27",
@@ -4806,7 +4806,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2003-borner-encyclop.pdf"
+    "url": ""
   },
   {
     "slug": "pub-38",
@@ -4819,7 +4819,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2003-boyack-indasst.pdf"
+    "url": ""
   },
   {
     "slug": "pub-44",
@@ -4834,7 +4834,7 @@
       "Nihar Sheth"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2003-baumgartner-xmltool.pdf"
+    "url": ""
   },
   {
     "slug": "pub-49",
@@ -4850,7 +4850,7 @@
       "Eric Wernert"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2003-sheth-treemap.pdf"
+    "url": ""
   },
   {
     "slug": "pub-63",
@@ -4862,7 +4862,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2003-borner-socdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-7",
@@ -4876,7 +4876,7 @@
       "Maggie B Swan"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2003-herring-whenrich.pdf"
+    "url": ""
   },
   {
     "slug": "pub-81",
@@ -4890,7 +4890,7 @@
       "Javed Mostafa"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2003-mongin-openarch.pdf"
+    "url": ""
   },
   {
     "slug": "pub-87",
@@ -4903,7 +4903,7 @@
       "Sidharth Thakur"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2003-mane-oncosift.pdf"
+    "url": ""
   },
   {
     "slug": "pub-96",
@@ -4919,7 +4919,7 @@
       "Shashikant Penumarthy"
     ],
     "type": "paper-conference",
-    "url": "http://ella.slis.indiana.edu/~katy/outgoing/vlearn-poster.jpg"
+    "url": ""
   },
   {
     "slug": "pub-190",
@@ -4932,7 +4932,7 @@
       "Chaomei Chen"
     ],
     "type": "manuscript",
-    "url": "http://www.sigir.org/forum/F2002/borner.pdf"
+    "url": ""
   },
   {
     "slug": "pub-188",
@@ -4942,7 +4942,7 @@
     "journal": "Springer-Verlag",
     "authors": [],
     "type": "book",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-vidl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-2",
@@ -4956,7 +4956,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-rasmussen-visknow.pdf"
+    "url": ""
   },
   {
     "slug": "pub-28",
@@ -4969,7 +4969,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2002-chen-topten.pdf"
+    "url": ""
   },
   {
     "slug": "pub-29",
@@ -4981,7 +4981,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-visir.pdf"
+    "url": ""
   },
   {
     "slug": "pub-30",
@@ -4993,7 +4993,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-twnwrlds.pdf"
+    "url": ""
   },
   {
     "slug": "pub-41",
@@ -5007,7 +5007,7 @@
       "Sy Miaw Lin"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-uservis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-43",
@@ -5021,7 +5021,7 @@
       "Bonnie Jean Devarco"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-bldblck.pdf"
+    "url": ""
   },
   {
     "slug": "pub-45",
@@ -5034,7 +5034,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-baumgartner-xmltool.pdf"
+    "url": ""
   },
   {
     "slug": "pub-50",
@@ -5048,7 +5048,7 @@
       "Himansu Tripathy"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2002-zhang-inforet.pdf"
+    "url": ""
   },
   {
     "slug": "pub-51",
@@ -5061,7 +5061,7 @@
       "Tim Waugh"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-baumgartner-roget.pdf"
+    "url": ""
   },
   {
     "slug": "pub-53",
@@ -5074,7 +5074,7 @@
       "David Heald"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-paolillo-dempart.pdf"
+    "url": ""
   },
   {
     "slug": "pub-54",
@@ -5087,7 +5087,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-feng-semtree.pdf"
+    "url": ""
   },
   {
     "slug": "pub-57",
@@ -5101,7 +5101,7 @@
       "Tamara Misenor Mcmahon"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-collab-vi.pdf"
+    "url": ""
   },
   {
     "slug": "pub-64",
@@ -5114,7 +5114,7 @@
       "Chaomei Chen"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-vislib.pdf"
+    "url": ""
   },
   {
     "slug": "pub-66",
@@ -5127,7 +5127,7 @@
       "Chaomei Chen"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-jcdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-69",
@@ -5140,7 +5140,7 @@
       "Chaomei Chen"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/2002-borner-visinter.pdf"
+    "url": ""
   },
   {
     "slug": "pub-89",
@@ -5152,7 +5152,7 @@
       "Peter A Hook"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2002-hook-pathfinder.pdf"
+    "url": ""
   },
   {
     "slug": "pub-178",
@@ -5165,7 +5165,7 @@
       "Chaomei Chen"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-jcdl-dlib.pdf"
+    "url": ""
   },
   {
     "slug": "pub-117",
@@ -5177,7 +5177,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-twnwrlds-usrmod.pdf"
+    "url": ""
   },
   {
     "slug": "pub-17",
@@ -5189,7 +5189,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-phdwork.pdf"
+    "url": ""
   },
   {
     "slug": "pub-46",
@@ -5202,7 +5202,7 @@
       "Yuezheng Zhou"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-zhou-software-repos.pdf"
+    "url": ""
   },
   {
     "slug": "pub-52",
@@ -5216,7 +5216,7 @@
       "John Fieber"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-mongin-spring.pdf"
+    "url": ""
   },
   {
     "slug": "pub-59",
@@ -5229,7 +5229,7 @@
       "Yu Chen Alan Lin"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-lin-visual-chat-data.pdf"
+    "url": ""
   },
   {
     "slug": "pub-60",
@@ -5241,7 +5241,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-adapt-eval.pdf"
+    "url": ""
   },
   {
     "slug": "pub-61",
@@ -5253,7 +5253,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-iscape2.pdf"
+    "url": ""
   },
   {
     "slug": "pub-62",
@@ -5265,7 +5265,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-iuniverse.pdf"
+    "url": ""
   },
   {
     "slug": "pub-70",
@@ -5278,7 +5278,7 @@
       "Chaomei Chen"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-vidlacm.pdf"
+    "url": ""
   },
   {
     "slug": "pub-71",
@@ -5291,7 +5291,7 @@
       "Chaomei Chen"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2001-borner-vidlws.pdf"
+    "url": ""
   },
   {
     "slug": "pub-128",
@@ -5319,7 +5319,7 @@
       "Katy Borner"
     ],
     "type": "article-journal",
-    "url": "https://cns.iu.edu/docs/publications/2000-borner-vegowelt.pdf"
+    "url": ""
   },
   {
     "slug": "pub-72",
@@ -5333,7 +5333,7 @@
       "Margaret Dolinsky"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2000-borner-lvis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-73",
@@ -5345,7 +5345,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2000-borner-perfmatch.pdf"
+    "url": ""
   },
   {
     "slug": "pub-74",
@@ -5357,7 +5357,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2000-borner-browsing.pdf"
+    "url": ""
   },
   {
     "slug": "pub-75",
@@ -5369,7 +5369,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/2000-borner-vrdl.pdf"
+    "url": ""
   },
   {
     "slug": "pub-135",
@@ -5381,7 +5381,7 @@
       "Katy Borner"
     ],
     "type": "manuscript",
-    "url": "https://cns.iu.edu/docs/publications/1999-borner-vegowelt-ylem.pdf"
+    "url": ""
   },
   {
     "slug": "pub-118",
@@ -5393,7 +5393,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1998-borner-ca.pdf"
+    "url": ""
   },
   {
     "slug": "pub-119",
@@ -5405,7 +5405,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1998-borner-hci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-120",
@@ -5459,7 +5459,7 @@
       "Ipke Wachsmuth"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/1998-borner-akuvis.pdf"
+    "url": ""
   },
   {
     "slug": "pub-32",
@@ -5471,7 +5471,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/1998-borner-cbr.pdf"
+    "url": ""
   },
   {
     "slug": "pub-33",
@@ -5483,7 +5483,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "http://www.infix.com/html/boek-1209316483.html"
+    "url": ""
   },
   {
     "slug": "pub-142",
@@ -5497,7 +5497,7 @@
       "Heiko Wode"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1996-borner-concepclust.pdf"
+    "url": ""
   },
   {
     "slug": "pub-143",
@@ -5525,7 +5525,7 @@
       "Elisabeth Ch Tammer"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/1996-borner-strucsim.pdf"
+    "url": ""
   },
   {
     "slug": "pub-137",
@@ -5549,7 +5549,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1995-borner-cncptanlgy-aaai.pdf"
+    "url": ""
   },
   {
     "slug": "pub-145",
@@ -5561,7 +5561,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1995-borner-cad-caad.pdf"
+    "url": ""
   },
   {
     "slug": "pub-146",
@@ -5574,7 +5574,7 @@
       "Dietmar Janetzko"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1995-borner-cadbuild.pdf"
+    "url": ""
   },
   {
     "slug": "pub-147",
@@ -5589,7 +5589,7 @@
       "Gerhard Strube"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1994-borner-kacq-cogsci.pdf"
+    "url": ""
   },
   {
     "slug": "pub-148",
@@ -5616,7 +5616,7 @@
       "Dietmar Janetzko"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1994-borner-cbr-ecai.pdf"
+    "url": ""
   },
   {
     "slug": "pub-150",
@@ -5641,7 +5641,7 @@
       "Katy Borner"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1994-borner-cbrsynth-aaai.pdf"
+    "url": ""
   },
   {
     "slug": "pub-177",
@@ -5654,7 +5654,7 @@
       "Dietmar Janetzko"
     ],
     "type": "paper-conference",
-    "url": "https://cns.iu.edu/docs/publications/1994-borner-learndes-cbr.pdf"
+    "url": ""
   },
   {
     "slug": "pub-35",
@@ -5666,7 +5666,7 @@
       "Katy Borner"
     ],
     "type": "chapter",
-    "url": "https://cns.iu.edu/docs/publications/1993-borner-strucsim.pdf"
+    "url": ""
   },
   {
     "slug": "pub-36",

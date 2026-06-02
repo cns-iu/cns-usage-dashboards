@@ -1,17 +1,17 @@
 {
   "clusters": [
     {
-      "cluster_id": 2,
+      "cluster_id": 1,
       "label": "HTTP network failure",
-      "count": 22299,
-      "pct": 49.93,
+      "count": 24114,
+      "pct": 48.1,
       "top_terms": [
         "error http",
         "error",
-        "response",
         "failure response",
-        "http failure",
+        "response",
         "failure",
+        "http failure",
         "http",
         "response unknown"
       ],
@@ -20,33 +20,33 @@
     {
       "cluster_id": 0,
       "label": "KG Explorer icon network error",
-      "count": 8300,
-      "pct": 18.58,
+      "count": 10719,
+      "pct": 21.38,
       "top_terms": [
-        "ph",
+        "hh",
         "error",
-        "ph error",
-        "_error ph",
-        "error ph",
-        "ph _error",
+        "hh _error",
+        "_error hh",
+        "error hh",
+        "hh error",
         "_error",
-        "error error"
+        "ph"
       ],
-      "sample_error": "Error retrieving icon product:schema! Http failure response for https://cdn.humanatlas.io/ui/kg-explorer/assets/icons/product/schema.svg: 0 Unknown Error"
+      "sample_error": "Error retrieving icon social:instagram! Http failure response for https://cdn.humanatlas.io/ui/kg-explorer/assets/icons/social/instagram.svg: 0 Unknown Error"
     },
     {
-      "cluster_id": 1,
+      "cluster_id": 2,
       "label": "HRA Pop Visualizer crash",
-      "count": 7523,
-      "pct": 16.85,
+      "count": 8126,
+      "pct": 16.21,
       "top_terms": [
+        "visualizer",
+        "bar",
         "hra pop",
-        "pop visualizer",
+        "hra",
         "visualizer bar",
         "chart element",
-        "chart",
-        "bar graph",
-        "bar",
+        "pop visualizer",
         "pop"
       ],
       "sample_error": "nan"
@@ -54,20 +54,20 @@
     {
       "cluster_id": 3,
       "label": "KG Explorer icon 404",
-      "count": 6538,
-      "pct": 14.64,
+      "count": 7171,
+      "pct": 14.3,
       "top_terms": [
-        "_error error",
-        "error _error",
+        "mz",
         "error",
+        "mz error",
+        "mz _error",
+        "error mz",
+        "_error mz",
         "_error",
-        "error error",
-        "_updatesvgicon _currenticonfetch",
-        "_currenticonfetch",
-        "_currenticonfetch error"
+        "xd"
       ],
-      "sample_error": "Error retrieving icon organ:lung! Http failure response for https://cdn.humanatlas.io/ui/ccf-organ-info/assets/icons/organ/lung.svg: 404 OK"
+      "sample_error": "Error retrieving icon organ:lymph-nodes! Http failure response for https://cdn.humanatlas.io/ui/kg-explorer/assets/icons/organ/lymph-nodes.svg: 404 OK"
     }
   ],
-  "total_error_rows": 44660
+  "total_error_rows": 50130
 }

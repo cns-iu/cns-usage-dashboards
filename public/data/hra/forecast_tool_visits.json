@@ -1,154 +1,114 @@
 [
   {
-    "month": "2026-05",
-    "tool": "CDE",
-    "predicted": 68,
-    "lower": 0,
-    "upper": 267,
-    "method": "prophet"
-  },
-  {
-    "month": "2026-05",
-    "tool": "EUI",
-    "predicted": 2135,
-    "lower": 806,
-    "upper": 3411,
-    "method": "prophet"
-  },
-  {
-    "month": "2026-05",
-    "tool": "FTU Explorer",
-    "predicted": 510,
-    "lower": 262,
-    "upper": 764,
-    "method": "prophet"
-  },
-  {
-    "month": "2026-05",
-    "tool": "KG Explorer",
-    "predicted": 4550,
-    "lower": 0,
-    "upper": 4561,
-    "method": "prophet"
-  },
-  {
-    "month": "2026-05",
-    "tool": "RUI",
-    "predicted": 411,
-    "lower": 183,
-    "upper": 642,
-    "method": "prophet"
-  },
-  {
     "month": "2026-06",
     "tool": "CDE",
-    "predicted": 68,
+    "predicted": 72,
     "lower": 0,
-    "upper": 260,
+    "upper": 233,
     "method": "prophet"
   },
   {
     "month": "2026-06",
     "tool": "EUI",
-    "predicted": 367,
+    "predicted": 620,
     "lower": 0,
-    "upper": 1602,
+    "upper": 1851,
     "method": "prophet"
   },
   {
     "month": "2026-06",
     "tool": "FTU Explorer",
-    "predicted": 223,
-    "lower": 0,
-    "upper": 484,
+    "predicted": 269,
+    "lower": 30,
+    "upper": 513,
     "method": "prophet"
   },
   {
     "month": "2026-06",
     "tool": "KG Explorer",
-    "predicted": 4831,
-    "lower": 1788,
-    "upper": 8147,
+    "predicted": 5190,
+    "lower": 0,
+    "upper": 7047,
     "method": "prophet"
   },
   {
     "month": "2026-06",
     "tool": "RUI",
-    "predicted": 166,
+    "predicted": 197,
     "lower": 0,
-    "upper": 397,
+    "upper": 429,
     "method": "prophet"
   },
   {
     "month": "2026-07",
     "tool": "CDE",
-    "predicted": 204,
+    "predicted": 208,
     "lower": 0,
-    "upper": 417,
+    "upper": 410,
     "method": "prophet"
   },
   {
     "month": "2026-07",
     "tool": "EUI",
-    "predicted": 84,
+    "predicted": 127,
     "lower": 0,
-    "upper": 384,
+    "upper": 420,
     "method": "prophet"
   },
   {
     "month": "2026-07",
     "tool": "FTU Explorer",
-    "predicted": 108,
+    "predicted": 132,
     "lower": 0,
-    "upper": 345,
+    "upper": 373,
     "method": "prophet"
   },
   {
     "month": "2026-07",
     "tool": "KG Explorer",
-    "predicted": 5846,
-    "lower": 2696,
-    "upper": 9197,
+    "predicted": 5942,
+    "lower": 2436,
+    "upper": 9582,
     "method": "prophet"
   },
   {
     "month": "2026-07",
     "tool": "RUI",
-    "predicted": 53,
+    "predicted": 61,
     "lower": 0,
-    "upper": 164,
+    "upper": 184,
     "method": "prophet"
   },
   {
     "month": "2026-08",
     "tool": "CDE",
-    "predicted": 561,
-    "lower": 361,
-    "upper": 776,
+    "predicted": 583,
+    "lower": 391,
+    "upper": 789,
     "method": "prophet"
   },
   {
     "month": "2026-08",
     "tool": "EUI",
-    "predicted": 84,
+    "predicted": 127,
     "lower": 0,
-    "upper": 244,
+    "upper": 186,
     "method": "prophet"
   },
   {
     "month": "2026-08",
     "tool": "FTU Explorer",
-    "predicted": 57,
+    "predicted": 77,
     "lower": 0,
-    "upper": 190,
+    "upper": 170,
     "method": "prophet"
   },
   {
     "month": "2026-08",
     "tool": "KG Explorer",
-    "predicted": 6857,
-    "lower": 3556,
-    "upper": 10087,
+    "predicted": 7928,
+    "lower": 4128,
+    "upper": 11692,
     "method": "prophet"
   },
   {
@@ -156,87 +116,127 @@
     "tool": "RUI",
     "predicted": 188,
     "lower": 0,
-    "upper": 425,
+    "upper": 408,
     "method": "prophet"
   },
   {
     "month": "2026-09",
     "tool": "CDE",
-    "predicted": 712,
-    "lower": 499,
-    "upper": 926,
+    "predicted": 738,
+    "lower": 545,
+    "upper": 934,
     "method": "prophet"
   },
   {
     "month": "2026-09",
     "tool": "EUI",
-    "predicted": 258,
+    "predicted": 127,
     "lower": 0,
-    "upper": 1544,
+    "upper": 1375,
     "method": "prophet"
   },
   {
     "month": "2026-09",
     "tool": "FTU Explorer",
-    "predicted": 116,
+    "predicted": 94,
     "lower": 0,
-    "upper": 374,
+    "upper": 320,
     "method": "prophet"
   },
   {
     "month": "2026-09",
     "tool": "KG Explorer",
-    "predicted": 5774,
-    "lower": 2437,
-    "upper": 9037,
+    "predicted": 7161,
+    "lower": 3371,
+    "upper": 10937,
     "method": "prophet"
   },
   {
     "month": "2026-09",
     "tool": "RUI",
-    "predicted": 778,
-    "lower": 548,
-    "upper": 1006,
+    "predicted": 765,
+    "lower": 566,
+    "upper": 999,
     "method": "prophet"
   },
   {
     "month": "2026-10",
     "tool": "CDE",
-    "predicted": 163,
+    "predicted": 174,
     "lower": 0,
-    "upper": 372,
+    "upper": 369,
     "method": "prophet"
   },
   {
     "month": "2026-10",
     "tool": "EUI",
-    "predicted": 753,
+    "predicted": 553,
     "lower": 0,
-    "upper": 1976,
+    "upper": 1692,
     "method": "prophet"
   },
   {
     "month": "2026-10",
     "tool": "FTU Explorer",
-    "predicted": 219,
+    "predicted": 185,
     "lower": 0,
-    "upper": 473,
+    "upper": 434,
     "method": "prophet"
   },
   {
     "month": "2026-10",
     "tool": "KG Explorer",
-    "predicted": 4550,
-    "lower": 338,
-    "upper": 6732,
+    "predicted": 5190,
+    "lower": 524,
+    "upper": 8084,
     "method": "prophet"
   },
   {
     "month": "2026-10",
     "tool": "RUI",
-    "predicted": 101,
+    "predicted": 76,
     "lower": 0,
-    "upper": 322,
+    "upper": 304,
+    "method": "prophet"
+  },
+  {
+    "month": "2026-11",
+    "tool": "CDE",
+    "predicted": 213,
+    "lower": 15,
+    "upper": 416,
+    "method": "prophet"
+  },
+  {
+    "month": "2026-11",
+    "tool": "EUI",
+    "predicted": 127,
+    "lower": 0,
+    "upper": 959,
+    "method": "prophet"
+  },
+  {
+    "month": "2026-11",
+    "tool": "FTU Explorer",
+    "predicted": 77,
+    "lower": 0,
+    "upper": 284,
+    "method": "prophet"
+  },
+  {
+    "month": "2026-11",
+    "tool": "KG Explorer",
+    "predicted": 8075,
+    "lower": 4579,
+    "upper": 11793,
+    "method": "prophet"
+  },
+  {
+    "month": "2026-11",
+    "tool": "RUI",
+    "predicted": 187,
+    "lower": 0,
+    "upper": 391,
     "method": "prophet"
   }
 ]

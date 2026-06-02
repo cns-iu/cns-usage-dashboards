@@ -1,115 +1,115 @@
 {
   "metrics": {
-    "sessions_used": 12591,
-    "positive_rate": 0.5672,
-    "accuracy": 0.6194,
-    "precision": 0.6723,
-    "recall": 0.6422,
-    "f1": 0.6569,
-    "roc_auc": 0.6413
+    "sessions_used": 16407,
+    "positive_rate": 0.5851,
+    "accuracy": 0.5958,
+    "precision": 0.6721,
+    "recall": 0.6038,
+    "f1": 0.6361,
+    "roc_auc": 0.633
   },
   "top_positive_features": [
     {
       "feature": "early_pageView",
-      "weight": 0.6299341136285059
-    },
-    {
-      "feature": "early_click",
-      "weight": 0.4359036808375064
-    },
-    {
-      "feature": "early_hover",
-      "weight": 0.33485936015992185
-    },
-    {
-      "feature": "early_error",
-      "weight": 0.27875777553223974
+      "weight": 0.4985546575727678
     },
     {
       "feature": "early_keyboard",
-      "weight": 0.2005241173527943
+      "weight": 0.45248830770602305
+    },
+    {
+      "feature": "early_click",
+      "weight": 0.28768264186562736
+    },
+    {
+      "feature": "early_hover",
+      "weight": 0.2077757708631056
     },
     {
       "feature": "unique_tools",
-      "weight": 0.048374317129928325
+      "weight": 0.09553559436799834
+    },
+    {
+      "feature": "start_hour_utc",
+      "weight": 0.08202937836400048
     }
   ],
   "top_negative_features": [
     {
-      "feature": "early_events",
-      "weight": -0.20751050723703865
+      "feature": "duration_min",
+      "weight": -0.11176679071366233
     },
     {
       "feature": "is_weekend",
-      "weight": -0.13110821571787798
+      "weight": -0.09323466650034445
     },
     {
-      "feature": "duration_min",
-      "weight": -0.08708743020088187
+      "feature": "early_events",
+      "weight": -0.05120497700404423
     },
     {
       "feature": "early_unique_paths",
-      "weight": -0.016970670174803422
+      "weight": -0.012001983180433991
     },
     {
       "feature": "events",
-      "weight": 0.001208141636027382
+      "weight": -0.002278630533737617
     },
     {
-      "feature": "start_hour_utc",
-      "weight": 0.041574538689113406
+      "feature": "early_error",
+      "weight": 0.06919952429462657
     }
   ],
   "probability_buckets": [
     {
       "probability_bucket": "(-0.001, 0.1]",
-      "sessions": 4,
-      "observed_return_rate": 0.5
+      "sessions": 8,
+      "observed_return_rate": 0.375
     },
     {
       "probability_bucket": "(0.1, 0.2]",
-      "sessions": 4,
-      "observed_return_rate": 0.25
+      "sessions": 10,
+      "observed_return_rate": 0.4
     },
     {
       "probability_bucket": "(0.2, 0.3]",
-      "sessions": 228,
-      "observed_return_rate": 0.1491
+      "sessions": 283,
+      "observed_return_rate": 0.1696
     },
     {
       "probability_bucket": "(0.3, 0.4]",
-      "sessions": 2818,
-      "observed_return_rate": 0.428
+      "sessions": 3723,
+      "observed_return_rate": 0.448
     },
     {
       "probability_bucket": "(0.4, 0.5]",
-      "sessions": 2765,
-      "observed_return_rate": 0.5027
+      "sessions": 3682,
+      "observed_return_rate": 0.5301
     },
     {
       "probability_bucket": "(0.5, 0.6]",
-      "sessions": 3856,
-      "observed_return_rate": 0.633
+      "sessions": 5077,
+      "observed_return_rate": 0.6573
     },
     {
       "probability_bucket": "(0.6, 0.7]",
-      "sessions": 2014,
-      "observed_return_rate": 0.7075
+      "sessions": 2690,
+      "observed_return_rate": 0.7156
     },
     {
       "probability_bucket": "(0.7, 0.8]",
-      "sessions": 831,
-      "observed_return_rate": 0.7124
+      "sessions": 873,
+      "observed_return_rate": 0.701
     },
     {
       "probability_bucket": "(0.8, 0.9]",
-      "sessions": 70,
-      "observed_return_rate": 0.7143
+      "sessions": 46,
+      "observed_return_rate": 0.8043
     },
     {
       "probability_bucket": "(0.9, 1.0]",
-      "sessions": 1,
-      "observed_return_rate": 1.0
+      "sessions": 15,
+      "observed_return_rate": 0.9333
     }
   ]
 }

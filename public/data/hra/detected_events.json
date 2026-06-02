@@ -1,13 +1,5 @@
 [
   {
-    "tool": "KG Explorer",
-    "month": "2025-07",
-    "event_type": "level_shift",
-    "magnitude_pct": 493480.0,
-    "baseline_before": 1.0,
-    "baseline_after": 4935.8
-  },
-  {
     "tool": "FTU Explorer",
     "month": "2024-03",
     "event_type": "mom_spike",
