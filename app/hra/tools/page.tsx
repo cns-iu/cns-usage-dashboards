@@ -665,7 +665,7 @@ export default function ToolsPage() {
           {
             color: "bg-rose-500",
             label: "KG Explorer",
-            text: "Launched Aug 2025, reached 3,891 visits/mo by Oct 2025 — fastest-growing tool in the HRA suite.",
+            text: "Launched Aug 2025, reached 3,870 visits/mo by Oct 2025 and peaked at 16,302 in Mar 2026 — fastest-growing tool in the HRA suite.",
           },
           {
             color: "bg-blue-500",
@@ -680,7 +680,7 @@ export default function ToolsPage() {
           {
             color: "bg-violet-500",
             label: "RUI Growth",
-            text: "RUI visits have gradually increased in 2025, possibly reflecting growing adoption in tissue registration workflows.",
+            text: "RUI visits climbed in the second half of 2026, reaching 708 in Nov 2026 (the highest outside the Mar and Oct 2024 event spikes), possibly reflecting growing adoption in tissue registration workflows.",
           },
         ].map((c) => (
           <div key={c.label} className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-xl p-4 flex flex-col gap-1.5">

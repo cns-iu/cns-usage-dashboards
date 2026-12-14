@@ -127,9 +127,9 @@ export default function GeoPage() {
           <div className="flex flex-col gap-1">
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">US vs. World</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              The <span className="text-blue-400 font-semibold">US prefers EUI</span> (42% of visits) —
-              reflecting its long-established role as the primary spatial exploration tool.
-              Every other top-30 country except Ecuador favors KG Explorer.
+              Even the <span className="text-blue-400 font-semibold">US now favors KG Explorer</span> (39% of visits),
+              overtaking EUI, long the primary spatial exploration tool.
+              Ecuador is the only top-30 country where EUI still leads.
             </p>
           </div>
           <div className="flex flex-col gap-1">
@@ -143,7 +143,7 @@ export default function GeoPage() {
           <div className="flex flex-col gap-1">
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">Near-Exclusive Adoption</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              Hong Kong (98%), Japan (93%), South Korea (94%), and Ireland (86%) show
+              Hong Kong (99.5%), Japan (93%), South Korea (96%), and Ireland (89%) show
               near-exclusive KG Explorer preference — suggesting a{" "}
               <span className="text-rose-400 font-semibold">specific international research community</span> driving adoption.
             </p>
@@ -228,7 +228,7 @@ export default function GeoPage() {
           <div className="flex flex-col gap-1">
             <p className="text-sm font-semibold text-zinc-800 dark:text-zinc-100">Hong Kong: Cleanest Human Traffic in the Dataset</p>
             <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-              HK has a <span className="text-emerald-400 font-semibold">{hkBot ? `${hkHumanPct}% human traffic rate` : "human traffic rate unavailable"}</span> — among the highest in the dataset. Traffic spikes in Jan 2026 (129K requests), Mar and Jun 2025, and Oct 2025 correlate with specific academic events rather than crawlers, confirming this as a genuine biomedical research community.
+              HK has a <span className="text-emerald-400 font-semibold">{hkBot ? `${hkHumanPct}% human traffic rate` : "human traffic rate unavailable"}</span> — among the highest in the dataset. Traffic has climbed through 2026, peaking in Nov 2026 (148K requests) after highs in Jan and Oct 2026; spikes like these correlate with specific academic events rather than crawlers, confirming this as a genuine biomedical research community.
             </p>
           </div>
         </div>

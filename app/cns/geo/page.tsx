@@ -182,7 +182,7 @@ export default function CNSGeoPage() {
             { code: "IN", country: "India", color: "text-amber-400",
               note: "Large academic community with very clean traffic (low bot rate), indicating genuine research interest." },
             { code: "RU", country: "Russia", color: "text-red-400",
-              note: "High bot rate (67.4%) -- significant portion of traffic is automated crawling rather than human visitors." },
+              note: "High bot rate (67.0%) -- significant portion of traffic is automated crawling rather than human visitors." },
           ].map((c) => (
             <div key={c.country} className="flex flex-col gap-2 p-3 bg-zinc-100 dark:bg-zinc-800/40 rounded-lg">
               <div className="flex items-center gap-2">

@@ -317,7 +317,7 @@ export default function CNSErrorsPage() {
             <span className="text-xs font-semibold text-zinc-500 uppercase tracking-wider">500 Error Surge</span>
           </div>
           <p className="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">
-            500 errors became the dominant error type starting Nov 2023, likely from backend infrastructure changes.
+            500 errors became the dominant error type starting Nov 2023, likely from backend infrastructure changes, and stopped almost entirely in Apr 2026.
             Monthly 500s peaked at <span className="font-semibold text-rose-400">{peakErrorMonthValue} in {peakErrorMonthLabel}</span>.
           </p>
         </div>

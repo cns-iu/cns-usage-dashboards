@@ -2,20 +2,14 @@
 
 import ThemedEChart from "../ThemedEChart";
 import { TOOL_COLORS } from "../../lib/chartTheme";
+import { CORR_TOOLS, CORR_MATRIX } from "../../lib/toolCorrelation";
 
 
-const TOOLS = ["EUI", "FTU Explorer", "RUI", "CDE", "KG Explorer"];
+const TOOLS = CORR_TOOLS;
 
-// Full symmetric Pearson correlation matrix (monthly visits, Jan 2024–Jan 2026)
-// KG Explorer correlations are dampened: 21 months of zeros before Aug 2025 launch
-const MATRIX: number[][] = [
-//  EUI    FTU    RUI    CDE    KG
-  [ 1.00,  0.89,  0.70,  0.00,  0.12 ], // EUI
-  [ 0.89,  1.00,  0.55,  0.28,  0.08 ], // FTU
-  [ 0.70,  0.55,  1.00,  0.67,  0.15 ], // RUI
-  [ 0.00,  0.28,  0.67,  1.00,  0.05 ], // CDE
-  [ 0.12,  0.08,  0.15,  0.05,  1.00 ], // KG
-];
+// Pearson correlation of monthly visits (computed from tool_visits_by_month.json).
+// KG Explorer correlations are dampened by the months of zeros before its Aug 2025 launch.
+const MATRIX = CORR_MATRIX;
 
 // Flatten to [x, y, value] for ECharts heatmap
 const heatData: [number, number, number][] = [];

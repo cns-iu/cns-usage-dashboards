@@ -153,9 +153,9 @@ Next.js static build  →  HTML + JS bundles  →  GitHub Pages
 |--------|--------|--------|--------|
 | HRA CloudFront logs | `generate_hra_data.py` | 51 JSON files | 15.8M rows, Jun 2023 – Apr 2026 |
 | HRA ML pipeline | `generate_hra_ml_insights.py` | 10 JSON files | Forecasts, clusters, churn, bot scores |
-| PubMed (NCBI E-utilities) | `fetch_hra_publications.py` | `publications.json` | 54 papers, deduplicated |
-| CNS CloudFront logs | `generate_cns_data.py` | 31 JSON files | 15.8M rows, Apr 2008 – Apr 2026 |
-| cns-iu/cns-website (GitHub) | `fetch_cns_github.py` | 4 JSON files | 405 pubs, 999 events, 81 grants ($42.9M), 187 news |
+| PubMed (NCBI E-utilities) | `fetch_hra_publications.py` | `publications.json` | 62 papers, deduplicated |
+| CNS CloudFront logs | `generate_cns_data.py` | 31 JSON files | 18.0M rows, Apr 2008 – Dec 2026 |
+| cns-iu/cns-website (GitHub) | `fetch_cns_github.py` | 4 JSON files | 403 pubs, 1,000 events, 90 grants ($56.2M), 189 news |
 
 ## Key Metrics (based on latest file processed)
 
@@ -165,18 +165,18 @@ Next.js static build  →  HTML + JS bundles  →  GitHub Pages
 - **Tool visits:** 78,879 (KG Explorer 49,358 · EUI 14,007 · RUI 5,548 · CDE 5,286 · FTU Explorer 4,680)
 - **Error events:** 38,922 — clustered into ~8 actionable buckets via TF-IDF + KMeans
 - **Countries:** 128
-- **Publications:** 54 (PubMed)
+- **Publications:** 62 (PubMed)
 - **Releases tracked:** v1.4 through v2.4 (6 releases)
 
 ### CNS
-- **Date range:** Apr 2008 – Apr 2026 (~18 years)
-- **Total requests:** 15.8M (77.4% human, 20.7% bot, 2.0% AI crawler)
-- **HTTP errors:** 2.9M HTTP 404s + 1.9M HTTP 500s, categorized into actionable buckets
-- **Countries:** 224
-- **Publications:** 405 (1992–2026, from GitHub)
-- **Events tracked:** 999 conferences, workshops, tutorials
-- **Funding tracked:** $42.9M across 81 grants (NSF, NIH, others)
-- **News articles:** 187 (2003–2026)
+- **Date range:** Apr 2008 – Dec 2026 (~18 years)
+- **Total requests:** 18.0M (76.3% human, 21.6% bot, 2.1% AI crawler)
+- **HTTP errors:** 2.8M HTTP 404s + 1.8M HTTP 500s, categorized into actionable buckets
+- **Countries:** 228
+- **Publications:** 403 (1992–2026, from GitHub)
+- **Events tracked:** 1,000 conferences, workshops, tutorials
+- **Funding tracked:** $56.2M across 90 grants (NSF, NIH, others)
+- **News articles:** 189 (2003–2026)
 
 ## Team
 

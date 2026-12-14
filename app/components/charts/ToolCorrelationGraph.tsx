@@ -2,29 +2,14 @@
 
 import ThemedEChart from "../ThemedEChart";
 import { TOOL_COLORS } from "../../lib/chartTheme";
+import { CORR_PAIRS, TOOL_TOTAL_VISITS } from "../../lib/toolCorrelation";
 
 
-// Pearson correlations over full dataset period (Jan 2024 – Jan 2026)
-// KG Explorer launched Aug 2025, so its full-period correlations are dampened by 21 months of zeros
-const CORRELATIONS: { source: string; target: string; r: number }[] = [
-  { source: "EUI", target: "FTU Explorer", r: 0.89 },
-  { source: "EUI", target: "RUI", r: 0.70 },
-  { source: "CDE", target: "RUI", r: 0.67 },
-  { source: "FTU Explorer", target: "RUI", r: 0.55 },
-  { source: "CDE", target: "FTU Explorer", r: 0.28 },
-  { source: "KG Explorer", target: "EUI", r: 0.12 },
-  { source: "KG Explorer", target: "RUI", r: 0.15 },
-  { source: "KG Explorer", target: "CDE", r: 0.05 },
-  { source: "KG Explorer", target: "FTU Explorer", r: 0.08 },
-];
+// Pearson correlations of monthly visits (computed from tool_visits_by_month.json).
+// KG Explorer launched Aug 2025, so its full-period correlations are dampened by pre-launch zeros.
+const CORRELATIONS = CORR_PAIRS.filter((c) => c.r > 0); // positive links only
 
-const TOTAL_VISITS: Record<string, number> = {
-  "EUI": 13366,
-  "RUI": 5161,
-  "CDE": 4781,
-  "FTU Explorer": 4221,
-  "KG Explorer": 15975,
-};
+const TOTAL_VISITS = TOOL_TOTAL_VISITS;
 
 const MIN_V = Math.min(...Object.values(TOTAL_VISITS));
 const MAX_V = Math.max(...Object.values(TOTAL_VISITS));
