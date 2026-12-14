@@ -13,7 +13,34 @@ export default function LandingPage() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl w-full">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl w-full">
+        {/* CNS Card */}
+        <Link
+          href="/cns"
+          className="group bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-8 flex flex-col gap-4 hover:border-amber-400 dark:hover:border-amber-500 transition-all hover:shadow-lg hover:shadow-amber-500/5"
+        >
+          <div className="flex items-center gap-2">
+            <div className="w-2.5 h-2.5 rounded-full bg-amber-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-orange-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-red-500" />
+          </div>
+          <div>
+            <h2 className="text-xl font-bold text-zinc-900 dark:text-zinc-50 group-hover:text-amber-500 transition-colors">
+              CNS Center
+            </h2>
+            <p className="text-sm text-zinc-500 mt-1">cns.iu.edu</p>
+          </div>
+          <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            Cyberinfrastructure for Network Science website analytics — traffic, content, PDFs,
+            referrers, errors, funding, and 405+ publications.
+          </p>
+          <div className="flex flex-wrap gap-2 mt-auto">
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">18 Years</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-orange-500/10 text-orange-500 border border-orange-500/20">6 Pages</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-red-500/10 text-red-500 border border-red-500/20">405+ Publications</span>
+          </div>
+        </Link>
+
         {/* HRA Card */}
         <Link
           href="/hra"
@@ -41,30 +68,30 @@ export default function LandingPage() {
           </div>
         </Link>
 
-        {/* CNS Card */}
+        {/* WPP Card */}
         <Link
-          href="/cns"
-          className="group bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-8 flex flex-col gap-4 hover:border-amber-400 dark:hover:border-amber-500 transition-all hover:shadow-lg hover:shadow-amber-500/5"
+          href="/wpp"
+          className="group bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-8 flex flex-col gap-4 hover:border-teal-400 dark:hover:border-teal-500 transition-all hover:shadow-lg hover:shadow-teal-500/5"
         >
           <div className="flex items-center gap-2">
-            <div className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-            <div className="w-2.5 h-2.5 rounded-full bg-orange-500" />
-            <div className="w-2.5 h-2.5 rounded-full bg-red-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-teal-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-cyan-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-sky-500" />
           </div>
           <div>
-            <h2 className="text-xl font-bold text-zinc-900 dark:text-zinc-50 group-hover:text-amber-500 transition-colors">
-              CNS Center
+            <h2 className="text-xl font-bold text-zinc-900 dark:text-zinc-50 group-hover:text-teal-500 transition-colors">
+              Whole Person Physiome
             </h2>
-            <p className="text-sm text-zinc-500 mt-1">cns.iu.edu</p>
+            <p className="text-sm text-zinc-500 mt-1">wholepersonphysiome.org</p>
           </div>
           <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            Cyberinfrastructure for Network Science website analytics — traffic, content, PDFs,
-            referrers, errors, funding, and 405+ publications.
+            WPP portal, knowledge graph and data-product analytics: organ-system digital objects,
+            CDN downloads, telemetry, referrers, and scanner activity.
           </p>
           <div className="flex flex-wrap gap-2 mt-auto">
-            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">18 Years</span>
-            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-orange-500/10 text-orange-500 border border-orange-500/20">6 Pages</span>
-            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-red-500/10 text-red-500 border border-red-500/20">405+ Publications</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-teal-500/10 text-teal-500 border border-teal-500/20">8 Pages</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-500 border border-cyan-500/20">16 Organ Systems</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-500 border border-sky-500/20">KG + Data Products</span>
           </div>
         </Link>
       </div>

@@ -1,5 +1,5 @@
 """
-Data integrity tests for HRA + CNS analytics dashboard.
+Data integrity tests for the CNS + HRA + WPP analytics dashboard.
 
 Verifies JSON data files exist, have correct shapes, and values are reasonable.
 Does NOT run the full pipeline — only checks existing output files.
@@ -9,6 +9,7 @@ Usage:
     pytest tests/test_data_integrity.py -v
     pytest tests/ -k "hra"          # HRA tests only
     pytest tests/ -k "cns"          # CNS tests only
+    pytest tests/ -k "wpp"          # WPP tests only
 """
 
 import json
@@ -20,6 +21,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 HRA_DATA = ROOT / "public" / "data" / "hra"
 CNS_DATA = ROOT / "public" / "data" / "cns"
+WPP_DATA = ROOT / "public" / "data" / "wpp"
 
 
 @pytest.fixture
@@ -40,6 +42,15 @@ def cns(request):
     return _load
 
 
+@pytest.fixture
+def wpp(request):
+    """Load a WPP JSON file by name."""
+    def _load(name: str):
+        with open(WPP_DATA / name, encoding="utf-8") as f:
+            return json.load(f)
+    return _load
+
+
 # ── Pipeline ──────────────────────────────────────────────────────────────────
 
 class TestPipeline:
@@ -51,13 +62,17 @@ class TestPipeline:
         parquets = list((ROOT / "data" / "cns").glob("*.parquet"))
         assert len(parquets) >= 1, "No CNS parquet files found in data/cns/"
 
+    def test_wpp_parquet_exists(self):
+        parquets = list((ROOT / "data" / "wpp").glob("*.parquet"))
+        assert len(parquets) >= 1, "No WPP parquet files found in data/wpp/"
+
     def test_scripts_importable(self):
         sys.path.insert(0, str(ROOT / "data_processing"))
-        for script in ["generate_hra_data", "generate_cns_data", "fetch_hra_publications", "fetch_cns_github"]:
+        for script in ["generate_hra_data", "generate_cns_data", "fetch_hra_publications", "fetch_cns_github", "generate_wpp_data"]:
             __import__(script)
 
     def test_all_json_valid(self):
-        for data_dir in [HRA_DATA, CNS_DATA]:
+        for data_dir in [HRA_DATA, CNS_DATA, WPP_DATA]:
             for f in data_dir.glob("*.json"):
                 with open(f, encoding="utf-8") as fh:
                     json.load(fh)  # raises on invalid JSON
@@ -242,3 +257,65 @@ class TestCNSGeo:
         data = cns("cns_geo_distribution.json")
         countries = [d for d in data if d["c_country"] != "-"]
         assert len(countries) >= 150
+
+
+# ── WPP ───────────────────────────────────────────────────────────────────────
+
+WPP_REQUIRED_FILES = [
+    "wpp_data_metadata.json", "wpp_traffic_types.json", "wpp_monthly_visits.json",
+    "wpp_weekly_visits.json", "wpp_hourly_traffic.json", "wpp_traffic_by_dow.json",
+    "wpp_monthly_unique_users.json", "wpp_host_breakdown.json", "wpp_cache_performance.json",
+    "wpp_geo_distribution.json", "wpp_geo_bot_traffic.json", "wpp_section_breakdown.json",
+    "wpp_section_monthly.json", "wpp_top_pages.json", "wpp_portal_content_yaml.json",
+    "wpp_kg_organ_systems.json", "wpp_kg_resources.json", "wpp_kg_monthly.json",
+    "wpp_data_products.json", "wpp_data_products_monthly.json", "wpp_referrers.json",
+    "wpp_referrer_domains.json", "wpp_referrer_trend.json", "wpp_http_status.json",
+    "wpp_monthly_errors.json", "wpp_monthly_error_rate.json", "wpp_top_404s.json",
+    "wpp_top_5xx.json", "wpp_error_categories.json", "wpp_security_signals.json",
+    "wpp_bot_trend.json", "wpp_event_types.json", "wpp_top_ui_paths.json",
+    "wpp_telemetry_monthly.json", "wpp_telemetry_sessions.json", "wpp_insight_stats.json",
+]
+
+
+@pytest.mark.parametrize("filename", WPP_REQUIRED_FILES)
+def test_wpp_file_exists(filename):
+    assert (WPP_DATA / filename).exists(), f"Missing: wpp/{filename}"
+
+
+class TestWPPTraffic:
+    def test_traffic_types_sum_to_total(self, wpp):
+        meta = wpp("wpp_data_metadata.json")
+        types = wpp("wpp_traffic_types.json")
+        assert sum(d["count"] for d in types) == meta["total_rows"]
+
+    def test_sufficient_months(self, wpp):
+        assert len(wpp("wpp_monthly_visits.json")) >= 9
+
+    def test_monthly_total_matches(self, wpp):
+        meta = wpp("wpp_data_metadata.json")
+        assert sum(d["total"] for d in wpp("wpp_monthly_visits.json")) == meta["total_rows"]
+
+    def test_hours_in_range(self, wpp):
+        assert all(0 <= d["hour"] <= 23 for d in wpp("wpp_hourly_traffic.json"))
+
+
+class TestWPPContent:
+    def test_organ_systems_present(self, wpp):
+        data = wpp("wpp_kg_organ_systems.json")
+        assert len(data) >= 10
+        assert all(d["organ_system"] for d in data)
+
+    def test_top_pages_exclude_probes(self, wpp):
+        pages = [d["page"] for d in wpp("wpp_top_pages.json")]
+        assert "/" in pages
+        assert not any(p.startswith(("/wp-", "/.env", "/.git", "/swagger", "/mcp")) for p in pages)
+
+    def test_probe_share_reasonable(self, wpp):
+        s = wpp("wpp_insight_stats.json")
+        assert 0 < s["human_probe_requests"] < s["human_requests"]
+
+
+class TestWPPMetadata:
+    def test_geo_after_first_date(self, wpp):
+        meta = wpp("wpp_data_metadata.json")
+        assert meta["first_date"] <= meta["geo_first_date"] <= meta["last_date"]

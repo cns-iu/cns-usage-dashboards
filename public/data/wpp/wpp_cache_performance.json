@@ -1,0 +1,1 @@
+[{"result_type": "Miss", "count": 94687}, {"result_type": "Error", "count": 84728}, {"result_type": "Redirect", "count": 30918}, {"result_type": "Hit", "count": 19247}, {"result_type": "FunctionGeneratedResponse", "count": 7919}, {"result_type": "RefreshHit", "count": 794}, {"result_type": "FunctionValidationError", "count": 92}]
