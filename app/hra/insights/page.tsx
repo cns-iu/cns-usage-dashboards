@@ -111,11 +111,13 @@ const ecRank = geoSorted.findIndex(d => d.c_country === "EC") + 1;
 // ID 17: Errors by source
 const errSrc = (errorBreakdown as { by_source: { tool: string; errors: number }[] }).by_source;
 const totalSrcErrors = errSrc.reduce((s, d) => s + d.errors, 0);
-const kgErrors = errSrc.find(d => d.tool === "KG Explorer")?.errors ?? 0;
-const euiErrors = errSrc.find(d => d.tool === "EUI")?.errors ?? 0;
-const ruiErrors = errSrc.find(d => d.tool === "RUI")?.errors ?? 0;
-const kgErrPct = Math.round((kgErrors / totalSrcErrors) * 100);
-const euiErrPct = Math.round((euiErrors / totalSrcErrors) * 100);
+const errMsgs = (errorBreakdown as { by_message: { message: string; errors: number }[] }).by_message;
+const sumMsgs = (needle: string) => errMsgs.filter(d => d.message.includes(needle)).reduce((s, d) => s + d.errors, 0);
+const kgIconErrors   = sumMsgs("cdn.humanatlas.io/ui/kg-explorer");
+const ftuEmbedErrors = sumMsgs("cns-iu.github.io/panel5");
+const techApiErrors  = sumMsgs("technology-names");
+const fixableErrors  = kgIconErrors + ftuEmbedErrors + techApiErrors;
+const fixablePct     = totalSrcErrors > 0 ? Math.round((fixableErrors / totalSrcErrors) * 100) : 0;
 
 // ID 5: KG Explorer trajectory (derived from monthly data)
 const kgMonths = monthly.filter(d => d["KG Explorer"] > 0);
@@ -152,10 +154,14 @@ type KgErrRow2 = { month_year: string; visits: number; errors: number; rate: num
 const kgErrArr2 = (kgErrorRateData as KgErrRow2[]).filter((d) => d.visits > 0);
 const kgPeakErrEntry2 = kgErrArr2.reduce((mx, d) => d.rate > mx.rate ? d : mx, kgErrArr2[0] ?? { rate: 0, month_year: "" });
 const kgLaunchRateI = kgPeakErrEntry2?.rate ?? 0;
-const kgCurrRateI   = kgErrArr2[kgErrArr2.length - 1]?.rate ?? 0;
-const kgRateDropI   = kgLaunchRateI > 0 ? Math.round(((kgLaunchRateI - kgCurrRateI) / kgLaunchRateI) * 100) : 0;
+const kgErrComplete2 = kgErrArr2.filter((d) => d.month_year <= lastCompleteMonth);
+const kgCurrEntryI  = kgErrComplete2[kgErrComplete2.length - 1];
+const kgCurrRateI   = kgCurrEntryI?.rate ?? 0;
+const kgLowEntryI   = kgErrComplete2.filter((d) => d.rate > 0).reduce((mn, d) => d.rate < mn.rate ? d : mn, kgErrComplete2.find((d) => d.rate > 0) ?? { rate: 0, month_year: "" });
+const kgLowRateI    = kgLowEntryI?.rate ?? 0;
+const kgLowMonthI   = kgLowEntryI?.month_year ? fmtMY(kgLowEntryI.month_year) : "";
 const kgLaunchMonthI = kgPeakErrEntry2?.month_year ? fmtMY(kgPeakErrEntry2.month_year) : "";
-const kgCurrMonthI   = kgErrArr2.length > 0 ? fmtMY(kgErrArr2[kgErrArr2.length - 1].month_year) : "";
+const kgCurrMonthI   = kgCurrEntryI ? fmtMY(kgCurrEntryI.month_year) : "";
 
 type RetRow2 = { month_year: string; tool: string; return_pct: number };
 const retArr2 = toolReturnRateData as RetRow2[];
@@ -413,14 +419,14 @@ const insights = [
     color: "border-l-red-400",
     dot: "bg-red-400",
     tag: "Quality Issue",
-    title: `${kgErrPct + euiErrPct}% of all errors come from 3 fixable bugs`,
-    metric: `${kgErrors.toLocaleString()} KG + ${euiErrors.toLocaleString()} EUI errors traceable to specific root causes`,
+    title: `${fixablePct}% of all errors come from 3 fixable issues`,
+    metric: `${fixableErrors.toLocaleString()} of ${totalSrcErrors.toLocaleString()} errors traceable to specific root causes`,
     implication:
-      "Fix in priority order: (1) Patch API CORS on technology-names endpoint. (2) Audit KG Explorer CDN paths for icon assets. (3) Add null guard in EUI's getLastPickedObject before index [0].",
+      "Fix in priority order: (1) Audit KG Explorer CDN paths for icon assets. (2) Publish resources.yml / links.yml for the FTU Explorer embed at cns-iu.github.io/panel5. (3) Patch API CORS on the technology-names endpoint.",
     data: [
-      { label: "KG Explorer errors", value: `${kgErrPct}% (${kgErrors.toLocaleString()} errors)` },
-      { label: "EUI errors",         value: `${euiErrPct}% (${euiErrors.toLocaleString()} errors)` },
-      { label: "RUI errors",         value: `${ruiErrors} errors ✓`                               },
+      { label: "KG Explorer icon CDN failures", value: `${kgIconErrors.toLocaleString()} errors`   },
+      { label: "FTU embed config 404s",         value: `${ftuEmbedErrors.toLocaleString()} errors` },
+      { label: "technology-names CORS",         value: `${techApiErrors.toLocaleString()} errors`  },
     ],
   },
   {
@@ -504,17 +510,17 @@ const insights = [
   // ── QUALITY & RETENTION (new Feb 2026) ────────────────────────────────────
   {
     id: 21,
-    color: "border-l-emerald-500",
-    dot: "bg-emerald-500",
-    tag: "Quality Improvement",
-    title: `KG Explorer error rate fell ${kgRateDropI}% from launch — fixes are working`,
-    metric: `${kgLaunchRateI} errors/100 visits at launch (${kgLaunchMonthI}) → ${kgCurrRateI} by ${kgCurrMonthI}`,
+    color: "border-l-amber-500",
+    dot: "bg-amber-500",
+    tag: "Quality Regression",
+    title: `KG Explorer error rate is back up to ${kgCurrRateI} errors/100 visits after a ${kgLowMonthI} low`,
+    metric: `${kgLaunchRateI} at launch (${kgLaunchMonthI}) → ${kgLowRateI} in ${kgLowMonthI} → ${kgCurrRateI} in ${kgCurrMonthI}`,
     implication:
-      "CDN icon path fixes and CORS improvements are measurably reducing the error rate despite growing visit volume. Complete the technology-names API CORS fix to push below 5 errors/100 visits.",
+      "Early CDN icon fixes cut the rate sharply, but it has climbed again since mid-2026 as icon asset failures persist. Fixing the remaining KG Explorer icon CDN paths is the biggest lever for getting back to single digits.",
     data: [
       { label: `${kgLaunchMonthI} (launch)`,  value: `${kgLaunchRateI} errors / 100 visits` },
-      { label: `${kgCurrMonthI} (current)`,   value: `${kgCurrRateI} errors / 100 visits`   },
-      { label: "Improvement",                  value: `${kgRateDropI}% reduction`             },
+      { label: `${kgLowMonthI} (low)`,        value: `${kgLowRateI} errors / 100 visits`    },
+      { label: `${kgCurrMonthI} (latest)`,    value: `${kgCurrRateI} errors / 100 visits`   },
     ],
   },
   {
@@ -554,10 +560,10 @@ const insights = [
     color: "border-l-orange-400",
     dot: "bg-orange-400",
     tag: "Engagement",
-    title: "Engagement is bimodal — users either bounce immediately or go very deep",
+    title: `Engagement has a long tail — ${bouncePct}% bounce, but ${deep11Pct}% of sessions go 11+ events deep`,
     metric: `${bouncePct}% single-event bounces · ${deep11Pct}% with 11+ events`,
     implication:
-      "Two distinct user archetypes exist. Design for both: add immediate value indicators on first load to hook bouncers, and invest in advanced features for power users who return.",
+      "Casual visitors and power users coexist. Design for both: add immediate value indicators on first load to hook bouncers, and invest in advanced features for power users who return.",
     data: [
       { label: "Single-event bounces",     value: `${singleBounce.toLocaleString()} (${bouncePct}%)` },
       { label: "Sessions with 11+ events", value: `${deep11.toLocaleString()} (${deep11Pct}%)`        },

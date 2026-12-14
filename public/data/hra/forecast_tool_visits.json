@@ -4,7 +4,7 @@
     "tool": "CDE",
     "predicted": 208,
     "lower": 0,
-    "upper": 439,
+    "upper": 455,
     "method": "prophet"
   },
   {
@@ -12,7 +12,7 @@
     "tool": "EUI",
     "predicted": 227,
     "lower": 0,
-    "upper": 1111,
+    "upper": 1070,
     "method": "prophet"
   },
   {
@@ -20,15 +20,15 @@
     "tool": "FTU Explorer",
     "predicted": 92,
     "lower": 0,
-    "upper": 329,
+    "upper": 344,
     "method": "prophet"
   },
   {
     "month": "2027-01",
     "tool": "KG Explorer",
     "predicted": 11039,
-    "lower": 6922,
-    "upper": 15185,
+    "lower": 6748,
+    "upper": 15157,
     "method": "prophet"
   },
   {
@@ -36,7 +36,7 @@
     "tool": "RUI",
     "predicted": 240,
     "lower": 0,
-    "upper": 510,
+    "upper": 515,
     "method": "prophet"
   },
   {
@@ -44,7 +44,7 @@
     "tool": "CDE",
     "predicted": 169,
     "lower": 0,
-    "upper": 420,
+    "upper": 432,
     "method": "prophet"
   },
   {
@@ -52,7 +52,7 @@
     "tool": "EUI",
     "predicted": 227,
     "lower": 0,
-    "upper": 1410,
+    "upper": 1300,
     "method": "prophet"
   },
   {
@@ -60,15 +60,15 @@
     "tool": "FTU Explorer",
     "predicted": 103,
     "lower": 0,
-    "upper": 371,
+    "upper": 379,
     "method": "prophet"
   },
   {
     "month": "2027-02",
     "tool": "KG Explorer",
     "predicted": 10832,
-    "lower": 6573,
-    "upper": 15040,
+    "lower": 6707,
+    "upper": 14947,
     "method": "prophet"
   },
   {
@@ -76,47 +76,47 @@
     "tool": "RUI",
     "predicted": 240,
     "lower": 0,
-    "upper": 511,
+    "upper": 526,
     "method": "prophet"
   },
   {
     "month": "2027-03",
     "tool": "CDE",
     "predicted": 261,
-    "lower": 14,
-    "upper": 500,
+    "lower": 24,
+    "upper": 492,
     "method": "prophet"
   },
   {
     "month": "2027-03",
     "tool": "EUI",
     "predicted": 1824,
-    "lower": 417,
-    "upper": 3240,
+    "lower": 317,
+    "upper": 3366,
     "method": "prophet"
   },
   {
     "month": "2027-03",
     "tool": "FTU Explorer",
     "predicted": 467,
-    "lower": 193,
-    "upper": 751,
+    "lower": 208,
+    "upper": 758,
     "method": "prophet"
   },
   {
     "month": "2027-03",
     "tool": "KG Explorer",
     "predicted": 13950,
-    "lower": 9885,
-    "upper": 17870,
+    "lower": 9911,
+    "upper": 18185,
     "method": "prophet"
   },
   {
     "month": "2027-03",
     "tool": "RUI",
     "predicted": 536,
-    "lower": 220,
-    "upper": 870,
+    "lower": 210,
+    "upper": 860,
     "method": "prophet"
   },
   {
@@ -124,7 +124,7 @@
     "tool": "CDE",
     "predicted": 189,
     "lower": 0,
-    "upper": 424,
+    "upper": 418,
     "method": "prophet"
   },
   {
@@ -132,23 +132,23 @@
     "tool": "EUI",
     "predicted": 324,
     "lower": 0,
-    "upper": 1929,
+    "upper": 1771,
     "method": "prophet"
   },
   {
     "month": "2027-04",
     "tool": "FTU Explorer",
     "predicted": 379,
-    "lower": 110,
-    "upper": 655,
+    "lower": 119,
+    "upper": 662,
     "method": "prophet"
   },
   {
     "month": "2027-04",
     "tool": "KG Explorer",
     "predicted": 11087,
-    "lower": 7287,
-    "upper": 15290,
+    "lower": 6803,
+    "upper": 15332,
     "method": "prophet"
   },
   {
@@ -156,15 +156,15 @@
     "tool": "RUI",
     "predicted": 240,
     "lower": 0,
-    "upper": 525,
+    "upper": 558,
     "method": "prophet"
   },
   {
     "month": "2027-05",
     "tool": "CDE",
     "predicted": 249,
-    "lower": 18,
-    "upper": 488,
+    "lower": 0,
+    "upper": 482,
     "method": "prophet"
   },
   {
@@ -172,7 +172,7 @@
     "tool": "EUI",
     "predicted": 227,
     "lower": 0,
-    "upper": 889,
+    "upper": 849,
     "method": "prophet"
   },
   {
@@ -180,15 +180,15 @@
     "tool": "FTU Explorer",
     "predicted": 92,
     "lower": 0,
-    "upper": 321,
+    "upper": 307,
     "method": "prophet"
   },
   {
     "month": "2027-05",
     "tool": "KG Explorer",
     "predicted": 10599,
-    "lower": 6298,
-    "upper": 14593,
+    "lower": 6578,
+    "upper": 14579,
     "method": "prophet"
   },
   {
@@ -204,7 +204,7 @@
     "tool": "CDE",
     "predicted": 154,
     "lower": 0,
-    "upper": 408,
+    "upper": 411,
     "method": "prophet"
   },
   {
@@ -212,23 +212,23 @@
     "tool": "EUI",
     "predicted": 227,
     "lower": 0,
-    "upper": 1764,
+    "upper": 1709,
     "method": "prophet"
   },
   {
     "month": "2027-06",
     "tool": "FTU Explorer",
     "predicted": 281,
-    "lower": 20,
-    "upper": 539,
+    "lower": 17,
+    "upper": 552,
     "method": "prophet"
   },
   {
     "month": "2027-06",
     "tool": "KG Explorer",
     "predicted": 9679,
-    "lower": 5419,
-    "upper": 13684,
+    "lower": 5593,
+    "upper": 13756,
     "method": "prophet"
   },
   {
@@ -236,7 +236,7 @@
     "tool": "RUI",
     "predicted": 311,
     "lower": 0,
-    "upper": 635,
+    "upper": 654,
     "method": "prophet"
   }
 ]

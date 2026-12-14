@@ -35,7 +35,7 @@ const ruiVisits = totalToolVisits.find((d) => d.tool === "RUI")?.visits ?? 0;
 const ruiKeyboard = ((topPathsByEvent as { keyboard?: { path: string; count: number }[] }).keyboard ?? [])
   .filter((row) => row.path.startsWith("rui.stage-content.directional-controls.keyboard."))
   .reduce((sum, row) => sum + row.count, 0);
-const ruiKeyboardPct = ruiVisits > 0 ? Math.round((ruiKeyboard / ruiVisits) * 100) : 0;
+const ruiKeyboardPerVisit = ruiVisits > 0 ? (ruiKeyboard / ruiVisits).toFixed(1) : "0.0";
 // KG Explorer trajectory: peak month vs last complete month
 const lastCompleteMonth = hraMetadata.last_date.slice(0, 7);
 const kgMonths = (toolVisitsByMonth as { month_year: string; "KG Explorer": number }[])
@@ -292,15 +292,16 @@ export default function OpportunitiesPage() {
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">KG Explorer as Hub</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               KG Explorer is the dominant destination —{" "}
-              <span className="text-rose-400 font-semibold">82% of FTU Explorer exits</span> and{" "}
-              <span className="text-rose-400 font-semibold">80% of CDE exits</span> flow to KG Explorer.
+              <span className="text-rose-400 font-semibold">48% of FTU Explorer exits</span>,{" "}
+              <span className="text-rose-400 font-semibold">47% of EUI exits</span> and{" "}
+              <span className="text-rose-400 font-semibold">43% of CDE exits</span> flow to KG Explorer.
               It acts as the knowledge layer users return to between tool sessions.
             </p>
           </div>
           <div className="flex flex-col gap-1">
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">RUI → EUI Pipeline</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              <span className="text-violet-400 font-semibold">89% of RUI exits go to EUI</span> —
+              <span className="text-violet-400 font-semibold">80% of RUI exits go to EUI</span> —
               users who register tissue blocks immediately explore spatial context in EUI.
               This is the clearest sequential workflow in the entire suite.
             </p>
@@ -490,8 +491,8 @@ export default function OpportunitiesPage() {
             <span className="text-xs text-zinc-500">{cdeVisualizations} of {cdeUploads} uploaders successfully visualized their data — the core workflow is solid once users start</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-lg font-bold text-violet-400">{ruiKeyboardPct}%</span>
-            <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">RUI Keyboard Engagement</span>
+            <span className="text-lg font-bold text-violet-400">{ruiKeyboardPerVisit}×</span>
+            <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">RUI Keyboard Interactions per Visit</span>
             <span className="text-xs text-zinc-500">{ruiKeyboard.toLocaleString()} keyboard interactions across {ruiVisits.toLocaleString()} RUI visits — users are invested enough to learn keyboard shortcuts</span>
           </div>
           <div className="flex flex-col gap-1">

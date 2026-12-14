@@ -1,78 +1,61 @@
 {
   "clusters": [
     {
-      "cluster_id": 0,
-      "label": "Misc error",
-      "count": 3202538,
-      "pct": 96.53,
-      "top_terms": [
-        "replacestate",
-        "history",
-        "url",
-        "object",
-        "origin url",
-        "url created",
-        "document origin",
-        "state"
-      ],
-      "sample_error": "Failed to execute 'replaceState' on 'History': A history state object with URL 'https://mirror.example.org/hra/omap/7-lung-cell-dive/v1.0/dx.doi.org/10.17504/landmark/ref-organ/schema/vascular-geometry/ref-organ/millitom"
-    },
-    {
       "cluster_id": 1,
       "label": "HTTP network failure",
-      "count": 62044,
-      "pct": 1.87,
+      "count": 47820,
+      "pct": 42.16,
       "top_terms": [
+        "error",
         "error http",
+        "response unknown",
         "unknown",
         "unknown error",
-        "response unknown",
         "failure response",
         "response",
-        "http failure",
-        "failure"
+        "http failure"
       ],
       "sample_error": "Http failure response for https://humanatlas.io/assets/content/landing-page/data.yaml: 0 Unknown Error"
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 4,
       "label": "KG Explorer icon network error",
-      "count": 15767,
-      "pct": 0.48,
+      "count": 28447,
+      "pct": 25.08,
       "top_terms": [
         "_error error",
         "error _error",
+        "error",
         "_error",
         "error error",
-        "error",
-        "error retrieving",
-        "retrieving icon",
-        "retrieving"
+        "_currenticonfetch",
+        "_currenticonfetch error",
+        "_updatesvgicon _currenticonfetch"
       ],
       "sample_error": "Error retrieving icon misc:publications! Http failure response for https://humanatlas.io/assets/icons/misc/publications.svg: 0 Unknown Error"
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 0,
       "label": "HRA Pop Visualizer crash",
       "count": 14150,
-      "pct": 0.43,
+      "pct": 12.47,
       "top_terms": [
-        "chart",
+        "element hra",
         "chart element",
         "visualizer bar",
+        "pop visualizer",
         "visualizer",
         "bar",
-        "pop visualizer",
         "bar graph",
-        "element hra"
+        "chart"
       ],
       "sample_error": "nan"
     },
     {
-      "cluster_id": 7,
+      "cluster_id": 2,
       "label": "404 Not Found",
       "count": 12028,
-      "pct": 0.36,
+      "pct": 10.6,
       "top_terms": [
         "response 404",
         "404",
@@ -86,22 +69,22 @@
       "sample_error": "Http failure response for https://cns-iu.github.io/panel5/assets/resources.yml: 404 OK"
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 3,
       "label": "Malformed SVG icon",
       "count": 10989,
-      "pct": 0.33,
+      "pct": 9.69,
       "top_terms": [
         "gf",
-        "error gf",
+        "error",
         "_error gf",
         "gf _error",
+        "error gf",
         "gf error",
-        "_error",
-        "error error",
-        "fc"
+        "fc",
+        "_error"
       ],
       "sample_error": "Error retrieving icon organ:blood-vasculature! <svg> tag not found"
     }
   ],
-  "total_error_rows": 3317516
+  "total_error_rows": 113434
 }

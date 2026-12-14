@@ -18,6 +18,20 @@ from pathlib import Path
 
 import duckdb
 
+CDE_FUNNEL_PATHS = (
+    "cde-ui.landing-page.create-and-explore.visual-cards.create-a-visualization",
+    "cde-ui.create-visualization-page.upload-data.file-upload.upload",
+    "cde-ui.create-visualization-page.visualize-data.submit",
+)
+
+# Third-party KG Explorer mirror stuck in a History.replaceState SecurityError loop
+# (Oct 12-26, 2026): ~5.2M error events that are not HRA usage. Exclude its error events.
+EXCLUDED_ERROR_REFERER_HOSTS = ["msdc.fudan.edu.cn"]
+EXCLUDE_MIRROR_ERRORS_SQL = " AND ".join(
+    f"NOT coalesce(site = 'Events' AND query['event'] = 'error' AND cs_referer LIKE 'https://{h}%', false)"
+    for h in EXCLUDED_ERROR_REFERER_HOSTS
+)
+
 def _latest_parquet(directory: str, pattern: str = "*.parquet") -> str:
     """Find the most recently modified parquet in a directory."""
     import glob
@@ -80,7 +94,7 @@ def run(parquet: str, out: str) -> None:
 
     # Deduplicate parquet on load — CloudFront log delivery can produce exact dupes
     raw_count = con.execute(f"SELECT count(*) FROM read_parquet('{parquet}')").fetchone()[0]
-    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet}')")
+    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet}') WHERE {EXCLUDE_MIRROR_ERRORS_SQL}")
     deduped_count = con.execute("SELECT count(*) FROM logs").fetchone()[0]
     dupes = raw_count - deduped_count
     if dupes > 0:
@@ -208,7 +222,11 @@ def run(parquet: str, out: str) -> None:
         WHERE site='Events' AND cs_uri_stem='/tr' AND traffic_type='Likely Human'
           AND query['app'] = 'cde-ui'
           AND query['path'] IS NOT NULL
-        GROUP BY path ORDER BY count DESC LIMIT 15
+        GROUP BY path
+        -- top 15, plus the funnel steps the dashboard reads by name even if they fall out of the top 15
+        QUALIFY row_number() OVER (ORDER BY count(*) DESC) <= 15
+             OR path IN {CDE_FUNNEL_PATHS}
+        ORDER BY count DESC
     """))
 
     # ─── 11. External referrer ecosystem ──────────────────────────────────────
