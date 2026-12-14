@@ -63,7 +63,7 @@ export default function WorldMapChart({ data, toolPref, botData }: Props) {
 
   useEffect(() => {
     if (ready) return;
-    fetch("/world.json")
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/world.json`)
       .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
       .then((geoJson) => { echarts.registerMap("world", geoJson); setReady(true); })
       .catch(() => setError(true));

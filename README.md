@@ -5,7 +5,7 @@ Interactive web dashboard for analyzing Amazon CloudFront logs across two Indian
 - **HRA** ([humanatlas.io](https://humanatlas.io)) — Human Reference Atlas tool usage analytics
 - **CNS** ([cns.iu.edu](https://cns.iu.edu)) — Cyberinfrastructure for Network Science website analytics
 
-**Live:** [hra-viz.vercel.app](https://hra-viz.vercel.app)
+**Live:** [cns-iu.github.io/cns-usage-dashboards](https://cns-iu.github.io/cns-usage-dashboards/)
 
 ## Tech Stack
 
@@ -17,7 +17,7 @@ Interactive web dashboard for analyzing Amazon CloudFront logs across two Indian
 | ML Pipeline | Prophet, scikit-learn, ruptures, NLP clustering |
 | External Data | PubMed E-utilities, GitHub API (cns-iu/cns-website repo) |
 | Testing | pytest (58 data integrity tests) |
-| Deployment | Vercel (static export) |
+| Deployment | GitHub Pages (static export via GitHub Actions) |
 
 ## Dashboards
 
@@ -98,7 +98,7 @@ pip install -r data_processing/requirements.txt
 
 # Development
 npm run dev                   # localhost:3000
-npm run build                 # static production build
+npm run build                 # static export to out/ (deployed by .github/workflows/deploy.yml)
 npm run lint                  # ESLint
 
 # Testing
@@ -126,7 +126,7 @@ data/hra/*.parquet (CloudFront logs)
     ↓
 public/data/hra/*.json
     ↓
-Next.js static build  →  HTML + JS bundles  →  Vercel
+Next.js static build  →  HTML + JS bundles  →  GitHub Pages
 ```
 
 ### CNS
@@ -144,7 +144,7 @@ data/cns/*.parquet (CloudFront logs)
     ↓
 public/data/cns/*.json
     ↓
-Next.js static build  →  HTML + JS bundles  →  Vercel
+Next.js static build  →  HTML + JS bundles  →  GitHub Pages
 ```
 
 ## Data Sources
