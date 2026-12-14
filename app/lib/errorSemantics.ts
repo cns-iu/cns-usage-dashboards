@@ -122,7 +122,7 @@ export function toFriendlyError(rawMessage: string | null | undefined): Friendly
     return {
       label,
       summary:
-        "The icon request failed before receiving an HTTP response. This usually indicates CORS, network, or CDN availability issues.",
+        "The icon request failed before receiving an HTTP response (status 0). The icon files serve normally from the CDN, so this comes from the user's side: an offline or unstable connection, network filters, or extensions. Usually every icon in the session fails at once.",
       technical,
     };
   }

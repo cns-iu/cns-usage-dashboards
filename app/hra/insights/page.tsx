@@ -116,8 +116,7 @@ const sumMsgs = (needle: string) => errMsgs.filter(d => d.message.includes(needl
 const kgIconErrors   = sumMsgs("cdn.humanatlas.io/ui/kg-explorer");
 const euiNullErrors  = sumMsgs("Cannot read properties of null (reading '0')");
 const techApiErrors  = sumMsgs("technology-names");
-const fixableErrors  = kgIconErrors + techApiErrors + euiNullErrors;
-const fixablePct     = totalSrcErrors > 0 ? Math.round((fixableErrors / totalSrcErrors) * 100) : 0;
+const kgIconPct      = totalSrcErrors > 0 ? Math.round((kgIconErrors / totalSrcErrors) * 100) : 0;
 
 // ID 5: KG Explorer trajectory (derived from monthly data)
 const kgMonths = monthly.filter(d => d["KG Explorer"] > 0);
@@ -419,12 +418,12 @@ const insights = [
     color: "border-l-red-400",
     dot: "bg-red-400",
     tag: "Quality Issue",
-    title: `${fixablePct}% of all errors come from 3 fixable issues`,
-    metric: `${fixableErrors.toLocaleString()} of ${totalSrcErrors.toLocaleString()} errors traceable to specific root causes`,
+    title: `The largest error source (${kgIconPct}%) isn't a bug — KG Explorer icon loads failing on users' networks`,
+    metric: `${kgIconErrors.toLocaleString()} of ${totalSrcErrors.toLocaleString()} errors are status-0 icon loads; the icons serve normally from the CDN`,
     implication:
-      "Fix in priority order: (1) Audit KG Explorer CDN paths for icon assets. (2) Patch API CORS on the technology-names endpoint. (3) Add a null guard in EUI's getLastPickedObject before index [0]. (The Oct 2026 FTU embed 404s at cns-iu.github.io/panel5 were fixed Nov 4.)",
+      "Icon failures cluster in a few hundred sessions where every icon fails at once (offline, firewalls, extensions), so there is nothing to repair on the CDN. The fixable bugs are smaller: (1) Patch API CORS on the technology-names endpoint. (2) Add a null guard in EUI's getLastPickedObject before index [0]. (The Oct 2026 FTU embed 404s at cns-iu.github.io/panel5 were fixed Nov 4.)",
     data: [
-      { label: "KG Explorer icon CDN failures", value: `${kgIconErrors.toLocaleString()} errors`   },
+      { label: "Icon loads failed (network)",   value: `${kgIconErrors.toLocaleString()} errors`   },
       { label: "technology-names CORS",         value: `${techApiErrors.toLocaleString()} errors`  },
       { label: "EUI empty-selection crash",     value: `${euiNullErrors.toLocaleString()} errors`  },
     ],
@@ -516,7 +515,7 @@ const insights = [
     title: `KG Explorer error rate is back up to ${kgCurrRateI} errors/100 visits after a ${kgLowMonthI} low`,
     metric: `${kgLaunchRateI} at launch (${kgLaunchMonthI}) → ${kgLowRateI} in ${kgLowMonthI} → ${kgCurrRateI} in ${kgCurrMonthI}`,
     implication:
-      "Early CDN icon fixes cut the rate sharply, but it has climbed again since mid-2026 as icon asset failures persist. Fixing the remaining KG Explorer icon CDN paths is the biggest lever for getting back to single digits.",
+      "Most KG Explorer errors are icon loads failing on a few hundred users' networks (status 0), not missing assets, so the rate swings with a handful of bad sessions. Watch it, but the actionable fixes are the technology-names CORS issue and the EUI null guard.",
     data: [
       { label: `${kgLaunchMonthI} (launch)`,  value: `${kgLaunchRateI} errors / 100 visits` },
       { label: `${kgLowMonthI} (low)`,        value: `${kgLowRateI} errors / 100 visits`    },

@@ -160,8 +160,8 @@ const topRootCauseFixes = [...rootCauseBuckets]
         action: "Fix CORS + gateway routing for /api/v1/technology-names and add retries with fallback cache.",
       },
       "Icon retrieval failures": {
-        title: "Repair icon asset delivery",
-        action: "Audit icon manifest paths, publish missing SVGs, and add pre-deploy link checks against CDN URLs.",
+        title: "Icon loads failing on users' networks",
+        action: "Icons serve normally from the CDN; failures are status 0 on users' networks. Optionally retry status-0 icon fetches and report them once per session.",
       },
       "Null selection read": {
         title: "Guard empty selection states",
@@ -467,17 +467,18 @@ export default function ToolsPage() {
         <div className="mt-5 pt-4 border-t border-zinc-200 dark:border-zinc-800 grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #1</span>
+              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-500">Not a bug</span>
               <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">19,147 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
-              <span className="font-semibold">KG Explorer missing icons</span> — SVG assets for organs and products
-              (all-organs, 3d-organ, landmark, ftu…) not resolving on <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">cdn.humanatlas.io/ui/kg-explorer</code>. Audit CDN asset paths.
+              <span className="font-semibold">KG Explorer icon loads failing on users&apos; networks</span> — the SVGs on{" "}
+              <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">cdn.humanatlas.io/ui/kg-explorer</code> serve normally (530K+ OK responses).
+              These are status-0 failures in ~670 sessions where every icon fails at once (offline, firewalls, extensions). Nothing to repair on the CDN.
             </p>
           </div>
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #2</span>
+              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #1</span>
               <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">6,444 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
@@ -488,7 +489,7 @@ export default function ToolsPage() {
           </div>
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #3</span>
+              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #2</span>
               <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">2,251 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
@@ -524,7 +525,7 @@ export default function ToolsPage() {
 
       <ChartCard
         title="Error Volume Over Time"
-        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + CDN icon failures · Oct 2026 spike = FTU embed 404s (fixed Nov 4) · excludes a third-party KG Explorer mirror's error loop (Oct 2026)"
+        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + icon loads failing on users' networks · Oct 2026 spike = FTU embed 404s (fixed Nov 4) · excludes a third-party KG Explorer mirror's error loop (Oct 2026)"
         badge="Error Trend"
         badgeColor="bg-red-500/10 text-red-400 border-red-500/20"
       >
@@ -534,8 +535,8 @@ export default function ToolsPage() {
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">Oct 2025 Spike</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               12,353 errors in October 2025 — driven by{" "}
-              <span className="text-rose-400 font-semibold">KG Explorer&apos;s August launch</span> triggering
-              CDN icon resolution failures that accumulated until CDN paths were corrected.
+              <span className="text-rose-400 font-semibold">KG Explorer&apos;s August launch</span>, with a burst of
+              icon loads failing on users&apos; networks plus unattributed Portal/Other errors.
             </p>
           </div>
           <div className="flex flex-col gap-1">
@@ -544,7 +545,7 @@ export default function ToolsPage() {
               After falling to ~3K/month in early 2026, errors climbed to{" "}
               <span className="text-red-400 font-semibold">7,723 → 8,092 → 18,226 → 9,482</span> in Aug–Nov 2026.
               The Oct spike was FTU Explorer embedded at cns-iu.github.io/panel5 failing to load its
-              resources.yml / links.yml (404), fixed Nov 4, 2026; KG Explorer icon failures persist.
+              resources.yml / links.yml (404), fixed Nov 4, 2026; KG Explorer icon loads failing on users&apos; networks continue.
             </p>
           </div>
           <div className="flex flex-col gap-1">
@@ -579,7 +580,7 @@ export default function ToolsPage() {
         >
           <ToolErrorPanel rateData={errLong} errorData={topErrByTool} tool="KG Explorer" />
           <p className="mt-3 text-sm text-zinc-500">
-            Peaked at <span className="text-red-400 font-semibold">{kgLaunchRate}</span> in Oct &apos;25 (CDN icon failures + CORS on the technology list API). Down to <span className="text-emerald-400 font-semibold">{kgCurrentRate}</span> — <span className="text-emerald-400 font-semibold">{kgRateDrop}% improvement</span>.
+            Peaked at <span className="text-red-400 font-semibold">{kgLaunchRate}</span> in Oct &apos;25 (icon loads failing on users&apos; networks + CORS on the technology list API). Down to <span className="text-emerald-400 font-semibold">{kgCurrentRate}</span> — <span className="text-emerald-400 font-semibold">{kgRateDrop}% improvement</span>.
           </p>
         </ChartCard>
 
