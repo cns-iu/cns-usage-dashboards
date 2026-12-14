@@ -358,7 +358,7 @@ export default function MLPage() {
 
         <ChartCard
           title="Main Error Themes"
-          subtitle="~55% are uncontrollable network failures · ~25% are fixable KG Explorer icon bugs · ~3% is dev noise"
+          subtitle="~42% are network failures · ~25% are fixable KG Explorer icon bugs · ~12% are HRA Pop Visualizer crashes · ~11% are 404s"
           badge="Errors"
           badgeColor="bg-red-500/10 text-red-400 border-red-500/20"
         >

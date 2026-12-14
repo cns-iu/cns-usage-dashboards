@@ -3,76 +3,112 @@
     "rows_train": 90000,
     "rows_test": 30000,
     "positive_rate": 0.5,
-    "accuracy": 0.9849,
-    "precision": 0.984,
-    "recall": 0.9859,
-    "f1": 0.9849,
-    "roc_auc": 0.999
+    "accuracy": 0.9827,
+    "precision": 0.9822,
+    "recall": 0.9831,
+    "f1": 0.9827,
+    "roc_auc": 0.9987
   },
   "feature_importance": [
     {
       "feature": "ua_len",
-      "importance": 0.5340407485350563
+      "importance": 0.5099477790636269
     },
     {
       "feature": "referer_len",
-      "importance": 0.11131399806615411
+      "importance": 0.10993656996961902
     },
     {
       "feature": "cs_bytes",
-      "importance": 0.07955211971441509
-    },
-    {
-      "feature": "ttfb",
-      "importance": 0.07162426250811346
-    },
-    {
-      "feature": "sc_bytes",
-      "importance": 0.05381485395693936
+      "importance": 0.0948332471583614
     },
     {
       "feature": "uri_len",
-      "importance": 0.05258201847265283
+      "importance": 0.0857947285427075
+    },
+    {
+      "feature": "sc_bytes",
+      "importance": 0.05711413030814444
+    },
+    {
+      "feature": "ttfb",
+      "importance": 0.047939021061160846
     },
     {
       "feature": "time_taken",
-      "importance": 0.05238825491343209
+      "importance": 0.0468295449465924
     },
     {
       "feature": "ua_script_hint",
-      "importance": 0.016476282456344433
+      "importance": 0.018560291774150445
     },
     {
       "feature": "sc_status",
-      "importance": 0.016089546959063263
+      "importance": 0.017437707985583976
     },
     {
       "feature": "hour_utc",
-      "importance": 0.0071854689493768805
+      "importance": 0.008821459291470102
     },
     {
       "feature": "has_query",
-      "importance": 0.004460091314406122
+      "importance": 0.002425973597762495
     },
     {
       "feature": "ua_headless_hint",
-      "importance": 0.0004723541540461176
+      "importance": 0.00035954630082027237
     }
   ],
   "suspicious_sessions": [
     {
-      "session_id": "Zpg6XY2oGa",
-      "mean_bot_score": 0.9448795898529725,
-      "max_bot_score": 0.9448795898529725,
+      "session_id": "scyhtvZ38K",
+      "mean_bot_score": 0.9008531205839709,
+      "max_bot_score": 0.9008531205839709,
       "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
+      "country": "US",
+      "top_tool": "",
       "events": 1
     },
     {
-      "session_id": "CXMoW4qUqQ",
-      "mean_bot_score": 0.8894861588265396,
-      "max_bot_score": 0.8894861588265396,
+      "session_id": "AGAJGffXjw",
+      "mean_bot_score": 0.8998752488669569,
+      "max_bot_score": 0.9011698132250753,
+      "request_count": 2,
+      "country": "US",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "56D3E9EsL6",
+      "mean_bot_score": 0.8976255584356396,
+      "max_bot_score": 0.9000674335435057,
+      "request_count": 2,
+      "country": "US",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "nc260W68Rh",
+      "mean_bot_score": 0.8942931046251641,
+      "max_bot_score": 0.8957182896843489,
+      "request_count": 2,
+      "country": "US",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "7gUXrlFFzS",
+      "mean_bot_score": 0.8869866359381675,
+      "max_bot_score": 0.8869866359381675,
+      "request_count": 1,
+      "country": "CA",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "YjWOb9t__O",
+      "mean_bot_score": 0.8819450737801499,
+      "max_bot_score": 0.8819450737801499,
       "request_count": 1,
       "country": "US",
       "top_tool": "",
@@ -80,269 +116,170 @@
     },
     {
       "session_id": "RSObcL9xtk",
-      "mean_bot_score": 0.884271404644214,
-      "max_bot_score": 0.884271404644214,
+      "mean_bot_score": 0.8773876240954341,
+      "max_bot_score": 0.8773876240954341,
       "request_count": 1,
       "country": "US",
       "top_tool": "",
       "events": 1
     },
     {
-      "session_id": "GoXrFDj87x",
-      "mean_bot_score": 0.8644998291093867,
-      "max_bot_score": 0.8701115575758805,
-      "request_count": 2,
+      "session_id": "48M4P7E1_2",
+      "mean_bot_score": 0.8765927795840981,
+      "max_bot_score": 0.8818288286984398,
+      "request_count": 6,
       "country": "CN",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "56D3E9EsL6",
-      "mean_bot_score": 0.8546659836674977,
-      "max_bot_score": 0.8716956060901287,
-      "request_count": 2,
-      "country": "US",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "AGAJGffXjw",
-      "mean_bot_score": 0.8487605869495274,
-      "max_bot_score": 0.8502410862185484,
-      "request_count": 2,
-      "country": "US",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "scyhtvZ38K",
-      "mean_bot_score": 0.8388953708199606,
-      "max_bot_score": 0.8388953708199606,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "nc260W68Rh",
-      "mean_bot_score": 0.8329681160982045,
-      "max_bot_score": 0.8345030989672311,
-      "request_count": 2,
-      "country": "US",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "78GaL8MnjX",
-      "mean_bot_score": 0.8312752412543215,
-      "max_bot_score": 0.8312752412543215,
-      "request_count": 1,
-      "country": "US",
       "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "Q0CnBBD2UF",
-      "mean_bot_score": 0.8297069108549695,
-      "max_bot_score": 0.8297069108549695,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "YjWOb9t__O",
-      "mean_bot_score": 0.823424872112459,
-      "max_bot_score": 0.823424872112459,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "7gUXrlFFzS",
-      "mean_bot_score": 0.7962473302192591,
-      "max_bot_score": 0.7962473302192591,
-      "request_count": 1,
-      "country": "CA",
-      "top_tool": "",
-      "events": 1
+      "events": 6
     },
     {
       "session_id": "B-wJPbwl6G",
-      "mean_bot_score": 0.7914973526053366,
-      "max_bot_score": 0.8295261228389955,
+      "mean_bot_score": 0.8728489919036109,
+      "max_bot_score": 0.896284025938036,
       "request_count": 14,
       "country": "CN",
       "top_tool": "KG Explorer",
       "events": 14
     },
     {
-      "session_id": "KhqtruepC4",
-      "mean_bot_score": 0.7858783653987595,
-      "max_bot_score": 0.7883482846222839,
-      "request_count": 2,
-      "country": "RU",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "kiV5sKh5Gz",
-      "mean_bot_score": 0.7784813282709182,
-      "max_bot_score": 0.7784813282709182,
+      "session_id": "CXMoW4qUqQ",
+      "mean_bot_score": 0.8725931461566835,
+      "max_bot_score": 0.8725931461566835,
       "request_count": 1,
       "country": "US",
       "top_tool": "",
       "events": 1
     },
     {
+      "session_id": "kiV5sKh5Gz",
+      "mean_bot_score": 0.8642485748985362,
+      "max_bot_score": 0.8642485748985362,
+      "request_count": 1,
+      "country": "US",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "ODNfkiNlji",
+      "mean_bot_score": 0.8561347377560456,
+      "max_bot_score": 0.8907725017147675,
+      "request_count": 15,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 15
+    },
+    {
+      "session_id": "WKKvEbZDax",
+      "mean_bot_score": 0.8542846558387666,
+      "max_bot_score": 0.8542846558387666,
+      "request_count": 1,
+      "country": "US",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "M7XhCiEcQO",
+      "mean_bot_score": 0.8398102235763323,
+      "max_bot_score": 0.8398102235763323,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "GoXrFDj87x",
+      "mean_bot_score": 0.8389512691803593,
+      "max_bot_score": 0.8472922218174793,
+      "request_count": 2,
+      "country": "CN",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "idxXa6NFVS",
+      "mean_bot_score": 0.8387195923884184,
+      "max_bot_score": 0.8387195923884184,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 1
+    },
+    {
+      "session_id": "Sjf_7mzQaV",
+      "mean_bot_score": 0.8374773859487833,
+      "max_bot_score": 0.8583640875851135,
+      "request_count": 6,
+      "country": "US",
+      "top_tool": "KG Explorer",
+      "events": 6
+    },
+    {
       "session_id": "fV3j4wprzU",
-      "mean_bot_score": 0.7752145551394327,
-      "max_bot_score": 0.8174634866130696,
+      "mean_bot_score": 0.8353323819933856,
+      "max_bot_score": 0.871476558344683,
       "request_count": 93,
       "country": "CN",
       "top_tool": "KG Explorer",
       "events": 93
     },
     {
-      "session_id": "JMwMh4QI6w",
-      "mean_bot_score": 0.771063193970572,
-      "max_bot_score": 0.771063193970572,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "48M4P7E1_2",
-      "mean_bot_score": 0.7702736684002258,
-      "max_bot_score": 0.7915004579071505,
-      "request_count": 6,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 6
-    },
-    {
-      "session_id": "MqMUZjiJIX",
-      "mean_bot_score": 0.767313816334444,
-      "max_bot_score": 0.767313816334444,
-      "request_count": 1,
-      "country": "PK",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "9wFbi9-tyr",
-      "mean_bot_score": 0.7596436343718023,
-      "max_bot_score": 0.8063371155662097,
+      "session_id": "8MprVJLOEg",
+      "mean_bot_score": 0.8350527388027242,
+      "max_bot_score": 0.8483384873325743,
       "request_count": 2,
-      "country": "CN",
+      "country": "ID",
       "top_tool": "",
       "events": 2
     },
     {
-      "session_id": "rK4mZx3jpC",
-      "mean_bot_score": 0.7558493383639834,
-      "max_bot_score": 0.7558493383639834,
+      "session_id": "wDIyqUg5tc",
+      "mean_bot_score": 0.8293230095875419,
+      "max_bot_score": 0.8293230095875419,
       "request_count": 1,
       "country": "CN",
-      "top_tool": "KG Explorer",
+      "top_tool": "",
       "events": 1
-    },
-    {
-      "session_id": "Dgkxor4hMK",
-      "mean_bot_score": 0.7546171905722372,
-      "max_bot_score": 0.8105939290469543,
-      "request_count": 6,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 6
     },
     {
       "session_id": "d2A9cdTTGf",
-      "mean_bot_score": 0.7499519358118599,
-      "max_bot_score": 0.803071487493718,
+      "mean_bot_score": 0.8283530943370315,
+      "max_bot_score": 0.836998479896658,
       "request_count": 2,
       "country": "CN",
       "top_tool": "",
       "events": 2
     },
     {
+      "session_id": "5WA4H8IoLX",
+      "mean_bot_score": 0.8277133911992808,
+      "max_bot_score": 0.8370495821116594,
+      "request_count": 8,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 8
+    },
+    {
+      "session_id": "EPZfdXEQbq",
+      "mean_bot_score": 0.825354673588542,
+      "max_bot_score": 0.825354673588542,
+      "request_count": 1,
+      "country": "IT",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "XYfWRjekYk",
+      "mean_bot_score": 0.825018166756253,
+      "max_bot_score": 0.8303658777602674,
+      "request_count": 3,
+      "country": "CN",
+      "top_tool": "",
+      "events": 3
+    },
+    {
       "session_id": "p4enagGktk",
-      "mean_bot_score": 0.7492075662356111,
-      "max_bot_score": 0.7492075662356111,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "CYrSreTQWI",
-      "mean_bot_score": 0.7304444254340838,
-      "max_bot_score": 0.8754676021531743,
-      "request_count": 114,
-      "country": "AU",
-      "top_tool": "FTU Explorer",
-      "events": 114
-    },
-    {
-      "session_id": "8edM9aCyTT",
-      "mean_bot_score": 0.7224961338563305,
-      "max_bot_score": 0.7224961338563305,
-      "request_count": 1,
-      "country": "PH",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "YgDmQl4_ig",
-      "mean_bot_score": 0.7188850046549525,
-      "max_bot_score": 0.7188850046549525,
-      "request_count": 1,
-      "country": "JP",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "lZSAv6NVuG",
-      "mean_bot_score": 0.7160738793206994,
-      "max_bot_score": 0.7160738793206994,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "UH8hJAZV4s",
-      "mean_bot_score": 0.7125221232788923,
-      "max_bot_score": 0.7125221232788923,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "X707p4ZLAW",
-      "mean_bot_score": 0.7124402063682106,
-      "max_bot_score": 0.7124402063682106,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "cHKKZXSW2U",
-      "mean_bot_score": 0.7116189692354211,
-      "max_bot_score": 0.7116189692354211,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "tgD81UA0jJ",
-      "mean_bot_score": 0.7101465891275397,
-      "max_bot_score": 0.7101465891275397,
+      "mean_bot_score": 0.8238669331147448,
+      "max_bot_score": 0.8238669331147448,
       "request_count": 1,
       "country": "CN",
       "top_tool": "",
@@ -350,435 +287,498 @@
     },
     {
       "session_id": "AIdcXQqVgI",
-      "mean_bot_score": 0.7094292225380182,
-      "max_bot_score": 0.7094292225380182,
+      "mean_bot_score": 0.8232003851862721,
+      "max_bot_score": 0.8232003851862721,
       "request_count": 1,
       "country": "AR",
       "top_tool": "KG Explorer",
       "events": 1
     },
     {
-      "session_id": "-FfhW3m8ak",
-      "mean_bot_score": 0.707367031581585,
-      "max_bot_score": 0.787476908270613,
-      "request_count": 3,
-      "country": "JP",
+      "session_id": "3UTi2vjvbj",
+      "mean_bot_score": 0.8174880544100005,
+      "max_bot_score": 0.8266881489444953,
+      "request_count": 11,
+      "country": "US",
       "top_tool": "",
-      "events": 3
+      "events": 11
     },
     {
-      "session_id": "Sjf_7mzQaV",
-      "mean_bot_score": 0.7065488575149659,
-      "max_bot_score": 0.714369974611077,
-      "request_count": 6,
+      "session_id": "Q0CnBBD2UF",
+      "mean_bot_score": 0.812805879279307,
+      "max_bot_score": 0.812805879279307,
+      "request_count": 1,
       "country": "US",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "FF-O_4pTX5",
+      "mean_bot_score": 0.7991782439982051,
+      "max_bot_score": 0.7991782439982051,
+      "request_count": 1,
+      "country": "RU",
+      "top_tool": "KG Explorer",
+      "events": 1
+    },
+    {
+      "session_id": "V6qZKM_S8a",
+      "mean_bot_score": 0.7973199776685627,
+      "max_bot_score": 0.7998197777305284,
+      "request_count": 2,
+      "country": "BO",
+      "top_tool": "KG Explorer",
+      "events": 2
+    },
+    {
+      "session_id": "JMwMh4QI6w",
+      "mean_bot_score": 0.7945640433935002,
+      "max_bot_score": 0.7945640433935002,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "8edM9aCyTT",
+      "mean_bot_score": 0.7930122566888418,
+      "max_bot_score": 0.7930122566888418,
+      "request_count": 1,
+      "country": "PH",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "dMzttjbpiN",
+      "mean_bot_score": 0.7921757954686964,
+      "max_bot_score": 0.7921757954686964,
+      "request_count": 1,
+      "country": "US",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "Imd_GhzwhJ",
+      "mean_bot_score": 0.790781869889066,
+      "max_bot_score": 0.8060571983592745,
+      "request_count": 8,
+      "country": "US",
+      "top_tool": "",
+      "events": 8
+    },
+    {
+      "session_id": "tgD81UA0jJ",
+      "mean_bot_score": 0.7840660070872271,
+      "max_bot_score": 0.7840660070872271,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "fcg2W8BfkP",
+      "mean_bot_score": 0.7789184802558828,
+      "max_bot_score": 0.801996614221862,
+      "request_count": 9,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 9
+    },
+    {
+      "session_id": "H-hLWSBys9",
+      "mean_bot_score": 0.7787120762762046,
+      "max_bot_score": 0.8400278233390764,
+      "request_count": 4,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 4
+    },
+    {
+      "session_id": "tAGaKp9AEH",
+      "mean_bot_score": 0.7785751517768638,
+      "max_bot_score": 0.7814045329049776,
+      "request_count": 2,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 2
+    },
+    {
+      "session_id": "Dgkxor4hMK",
+      "mean_bot_score": 0.7781103357950107,
+      "max_bot_score": 0.8916114986663851,
+      "request_count": 6,
+      "country": "CN",
       "top_tool": "KG Explorer",
       "events": 6
     },
     {
-      "session_id": "4Y-8fqhBZu",
-      "mean_bot_score": 0.7028779389851122,
-      "max_bot_score": 0.81868850417845,
-      "request_count": 5,
-      "country": "CN",
-      "top_tool": "",
-      "events": 5
-    },
-    {
-      "session_id": "WKKvEbZDax",
-      "mean_bot_score": 0.7011620307230776,
-      "max_bot_score": 0.7011620307230776,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "idxXa6NFVS",
-      "mean_bot_score": 0.7005333768032826,
-      "max_bot_score": 0.7005333768032826,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "Y1yxjAe_os",
-      "mean_bot_score": 0.7004093060493441,
-      "max_bot_score": 0.7004093060493441,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "XYfWRjekYk",
-      "mean_bot_score": 0.6991070184191347,
-      "max_bot_score": 0.7418586621096267,
-      "request_count": 3,
-      "country": "CN",
-      "top_tool": "",
-      "events": 3
-    },
-    {
-      "session_id": "gqVMIfwwj9",
-      "mean_bot_score": 0.6960986595319137,
-      "max_bot_score": 0.6960986595319137,
-      "request_count": 1,
-      "country": "BR",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "l0YU2n97i5",
-      "mean_bot_score": 0.694394599910052,
-      "max_bot_score": 0.694394599910052,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "ao4qYBdqiH",
-      "mean_bot_score": 0.694215546436014,
-      "max_bot_score": 0.7043917632155825,
-      "request_count": 2,
-      "country": "UZ",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "Hz2zmmDC8k",
-      "mean_bot_score": 0.6937927821302178,
-      "max_bot_score": 0.8290767307595728,
-      "request_count": 102,
-      "country": "CN",
-      "top_tool": "",
-      "events": 102
-    },
-    {
-      "session_id": "qwA7gHUnUZ",
-      "mean_bot_score": 0.6912542382153983,
-      "max_bot_score": 0.6912542382153983,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "xrQ-G-z7L5",
-      "mean_bot_score": 0.6910811780676502,
-      "max_bot_score": 0.7259250759880483,
-      "request_count": 2,
-      "country": "CN",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "r87He2MMRT",
-      "mean_bot_score": 0.6892819110727684,
-      "max_bot_score": 0.7021675539701598,
-      "request_count": 2,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 2
-    },
-    {
-      "session_id": "5Chu-_qmLH",
-      "mean_bot_score": 0.6866013291958126,
-      "max_bot_score": 0.7627273656642134,
-      "request_count": 14,
-      "country": "CN",
-      "top_tool": "",
-      "events": 14
-    },
-    {
-      "session_id": "wDIyqUg5tc",
-      "mean_bot_score": 0.6864212115815141,
-      "max_bot_score": 0.6864212115815141,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "jsMWrP2dGV",
-      "mean_bot_score": 0.6856949010562275,
-      "max_bot_score": 0.6856949010562275,
-      "request_count": 1,
-      "country": "DE",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "DnYiPcjayh",
-      "mean_bot_score": 0.6854062988088865,
-      "max_bot_score": 0.7398274535482369,
-      "request_count": 3,
-      "country": "PH",
-      "top_tool": "",
-      "events": 3
-    },
-    {
-      "session_id": "oFyLbVvWG_",
-      "mean_bot_score": 0.6828795224960739,
-      "max_bot_score": 0.6828795224960739,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "ODNfkiNlji",
-      "mean_bot_score": 0.6811482658453426,
-      "max_bot_score": 0.8497950651291577,
-      "request_count": 15,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 15
-    },
-    {
-      "session_id": "Dqx2-iNTrc",
-      "mean_bot_score": 0.6799808866076792,
-      "max_bot_score": 0.7292637465866297,
-      "request_count": 10,
-      "country": "CN",
-      "top_tool": "",
-      "events": 10
-    },
-    {
-      "session_id": "2Q-_yyBiw3",
-      "mean_bot_score": 0.6798933387736237,
-      "max_bot_score": 0.7488822152809089,
-      "request_count": 2,
-      "country": "CN",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "Me1yCD4F-a",
-      "mean_bot_score": 0.679763815556069,
-      "max_bot_score": 0.679763815556069,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "k2k7lJ5Rzo",
-      "mean_bot_score": 0.6793996389858294,
-      "max_bot_score": 0.7104840336031781,
-      "request_count": 4,
-      "country": "JP",
-      "top_tool": "",
-      "events": 4
-    },
-    {
-      "session_id": "dMzttjbpiN",
-      "mean_bot_score": 0.6785101014218304,
-      "max_bot_score": 0.6785101014218304,
-      "request_count": 1,
-      "country": "US",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "4o17P5YSi0",
-      "mean_bot_score": 0.6780821787336604,
-      "max_bot_score": 0.7788664524337027,
-      "request_count": 2,
-      "country": "AE",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "5F992W_m7Z",
-      "mean_bot_score": 0.6771714997620746,
-      "max_bot_score": 0.6771714997620746,
-      "request_count": 1,
-      "country": "CN",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "1YzaSC3s8w",
-      "mean_bot_score": 0.6771109490019553,
-      "max_bot_score": 0.6869178565203116,
-      "request_count": 2,
-      "country": "IT",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "9WfTPpRArZ",
-      "mean_bot_score": 0.6764091611673158,
-      "max_bot_score": 0.706519360703938,
-      "request_count": 10,
-      "country": "CN",
-      "top_tool": "",
-      "events": 10
-    },
-    {
-      "session_id": "D-vU9PVC6b",
-      "mean_bot_score": 0.6751602823845908,
-      "max_bot_score": 0.6751602823845908,
-      "request_count": 1,
-      "country": "TR",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "EIQH38-sgr",
-      "mean_bot_score": 0.6744907754484867,
-      "max_bot_score": 0.6744907754484867,
-      "request_count": 1,
-      "country": "JP",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
-      "session_id": "ikMGLFyW2S",
-      "mean_bot_score": 0.6738158221217321,
-      "max_bot_score": 0.7633551970696859,
-      "request_count": 26,
-      "country": "US",
-      "top_tool": "",
-      "events": 26
-    },
-    {
-      "session_id": "iUjssLMH3W",
-      "mean_bot_score": 0.6720410091877284,
-      "max_bot_score": 0.7330372809475807,
-      "request_count": 3,
-      "country": "RU",
-      "top_tool": "",
-      "events": 3
-    },
-    {
-      "session_id": "H-hLWSBys9",
-      "mean_bot_score": 0.6710635537956701,
-      "max_bot_score": 0.6882688692059948,
-      "request_count": 4,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 4
-    },
-    {
-      "session_id": "8MprVJLOEg",
-      "mean_bot_score": 0.6707537298621906,
-      "max_bot_score": 0.7048474289219787,
-      "request_count": 2,
-      "country": "ID",
-      "top_tool": "",
-      "events": 2
-    },
-    {
-      "session_id": "Uw1Kbxb_3P",
-      "mean_bot_score": 0.6706467450444171,
-      "max_bot_score": 0.6706467450444171,
-      "request_count": 1,
-      "country": "RO",
-      "top_tool": "",
-      "events": 1
-    },
-    {
-      "session_id": "4mfsZhCAey",
-      "mean_bot_score": 0.670221938442336,
-      "max_bot_score": 0.684326141266875,
-      "request_count": 12,
-      "country": "US",
-      "top_tool": "",
-      "events": 12
-    },
-    {
-      "session_id": "0C-KlIzpJ9",
-      "mean_bot_score": 0.6681368201074673,
-      "max_bot_score": 0.7185677736850525,
-      "request_count": 3,
-      "country": "RU",
-      "top_tool": "",
-      "events": 3
-    },
-    {
-      "session_id": "wg3VJA5Bet",
-      "mean_bot_score": 0.6677388416683235,
-      "max_bot_score": 0.802025850517271,
-      "request_count": 10,
-      "country": "LT",
-      "top_tool": "",
-      "events": 10
-    },
-    {
-      "session_id": "NaHr_k1WJx",
-      "mean_bot_score": 0.6669095810122533,
-      "max_bot_score": 0.6976669634386904,
-      "request_count": 10,
-      "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 10
-    },
-    {
-      "session_id": "g9BWXBF1oH",
-      "mean_bot_score": 0.6649769817776765,
-      "max_bot_score": 0.751364677621583,
-      "request_count": 4,
-      "country": "CN",
-      "top_tool": "",
-      "events": 4
-    },
-    {
-      "session_id": "FF-O_4pTX5",
-      "mean_bot_score": 0.6630925594577907,
-      "max_bot_score": 0.6630925594577907,
-      "request_count": 1,
-      "country": "RU",
-      "top_tool": "KG Explorer",
-      "events": 1
-    },
-    {
       "session_id": "d40iZbZq62",
-      "mean_bot_score": 0.6615450692227516,
-      "max_bot_score": 0.6615450692227516,
+      "mean_bot_score": 0.775047891796076,
+      "max_bot_score": 0.775047891796076,
       "request_count": 1,
       "country": "CA",
       "top_tool": "",
       "events": 1
     },
     {
-      "session_id": "M7XhCiEcQO",
-      "mean_bot_score": 0.6597438634659171,
-      "max_bot_score": 0.6597438634659171,
+      "session_id": "voWKv1eGZ5",
+      "mean_bot_score": 0.771913303866974,
+      "max_bot_score": 0.771913303866974,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 1
+    },
+    {
+      "session_id": "FnUujRcww2",
+      "mean_bot_score": 0.7716875245763469,
+      "max_bot_score": 0.86099865561405,
+      "request_count": 3,
+      "country": "UA",
+      "top_tool": "",
+      "events": 3
+    },
+    {
+      "session_id": "Hz2zmmDC8k",
+      "mean_bot_score": 0.7702431865578253,
+      "max_bot_score": 0.835651869056383,
+      "request_count": 102,
+      "country": "CN",
+      "top_tool": "",
+      "events": 102
+    },
+    {
+      "session_id": "rBKYsIkg6e",
+      "mean_bot_score": 0.7684816829820109,
+      "max_bot_score": 0.7684816829820109,
+      "request_count": 1,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 1
+    },
+    {
+      "session_id": "lZSAv6NVuG",
+      "mean_bot_score": 0.7641620521383071,
+      "max_bot_score": 0.7641620521383071,
       "request_count": 1,
       "country": "CN",
       "top_tool": "",
       "events": 1
     },
     {
-      "session_id": "LpomKy_Wu-",
-      "mean_bot_score": 0.6589388720239782,
-      "max_bot_score": 0.6589388720239782,
+      "session_id": "6eVHDkXgKp",
+      "mean_bot_score": 0.7633570682423074,
+      "max_bot_score": 0.8635148668663244,
+      "request_count": 9,
+      "country": "BR",
+      "top_tool": "KG Explorer",
+      "events": 9
+    },
+    {
+      "session_id": "jfF3l_QaIt",
+      "mean_bot_score": 0.7627119662674677,
+      "max_bot_score": 0.8661050516402101,
+      "request_count": 8,
+      "country": "CN",
+      "top_tool": "FTU Explorer",
+      "events": 8
+    },
+    {
+      "session_id": "_VcnWaPg0y",
+      "mean_bot_score": 0.7619879356164438,
+      "max_bot_score": 0.7765770297135671,
+      "request_count": 2,
+      "country": "UA",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "-ymuCEAuqM",
+      "mean_bot_score": 0.76148416459203,
+      "max_bot_score": 0.7794088367106649,
+      "request_count": 19,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 19
+    },
+    {
+      "session_id": "RVIiVQjyDx",
+      "mean_bot_score": 0.761154527009706,
+      "max_bot_score": 0.7704909718708999,
+      "request_count": 3,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 3
+    },
+    {
+      "session_id": "JNbQE9W8RF",
+      "mean_bot_score": 0.7611438131810356,
+      "max_bot_score": 0.8280926871710345,
+      "request_count": 2,
+      "country": "RU",
+      "top_tool": "CDE",
+      "events": 2
+    },
+    {
+      "session_id": "CgOMC26WXy",
+      "mean_bot_score": 0.7581624439570172,
+      "max_bot_score": 0.7735384800378458,
+      "request_count": 31,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 31
+    },
+    {
+      "session_id": "DjB4zfa73V",
+      "mean_bot_score": 0.7580098289002661,
+      "max_bot_score": 0.8020014256729733,
+      "request_count": 7,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 7
+    },
+    {
+      "session_id": "RMaaPrQRib",
+      "mean_bot_score": 0.7562954567215656,
+      "max_bot_score": 0.7625944480388516,
+      "request_count": 13,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 13
+    },
+    {
+      "session_id": "-yFDZoNcCg",
+      "mean_bot_score": 0.7539459212335906,
+      "max_bot_score": 0.757158208769299,
+      "request_count": 3,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 3
+    },
+    {
+      "session_id": "YoKjRPBg3N",
+      "mean_bot_score": 0.7486173378632582,
+      "max_bot_score": 0.7544832737291365,
+      "request_count": 3,
+      "country": "CN",
+      "top_tool": "CDE",
+      "events": 3
+    },
+    {
+      "session_id": "IRJdetj3TY",
+      "mean_bot_score": 0.7483911012966963,
+      "max_bot_score": 0.8472602650954374,
+      "request_count": 3,
+      "country": "US",
+      "top_tool": "KG Explorer",
+      "events": 3
+    },
+    {
+      "session_id": "L_2xaZ_ROc",
+      "mean_bot_score": 0.7465102175794998,
+      "max_bot_score": 0.7520913837288371,
+      "request_count": 2,
+      "country": "CN",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "5F992W_m7Z",
+      "mean_bot_score": 0.7454265692599046,
+      "max_bot_score": 0.7454265692599046,
       "request_count": 1,
       "country": "CN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "L0rDusgjHz",
+      "mean_bot_score": 0.7447962710844297,
+      "max_bot_score": 0.7576191865053478,
+      "request_count": 10,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 10
+    },
+    {
+      "session_id": "YWOUyrnKXV",
+      "mean_bot_score": 0.7443671637084163,
+      "max_bot_score": 0.7443671637084163,
+      "request_count": 1,
+      "country": "TN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "GYVd4v50ju",
+      "mean_bot_score": 0.7439026698472703,
+      "max_bot_score": 0.7779426908802328,
+      "request_count": 9,
+      "country": "US",
+      "top_tool": "KG Explorer",
+      "events": 9
+    },
+    {
+      "session_id": "-af7lFDG44",
+      "mean_bot_score": 0.7434480431688328,
+      "max_bot_score": 0.7502908234922055,
+      "request_count": 2,
+      "country": "BG",
+      "top_tool": "",
+      "events": 2
+    },
+    {
+      "session_id": "EIQH38-sgr",
+      "mean_bot_score": 0.7434107867239318,
+      "max_bot_score": 0.7434107867239318,
+      "request_count": 1,
+      "country": "JP",
       "top_tool": "KG Explorer",
       "events": 1
     },
     {
-      "session_id": "Se_P59z1aG",
-      "mean_bot_score": 0.6588760211777963,
-      "max_bot_score": 0.7690827479068605,
-      "request_count": 5,
+      "session_id": "nC3HWgxEa1",
+      "mean_bot_score": 0.7425428768588519,
+      "max_bot_score": 0.7425428768588519,
+      "request_count": 1,
       "country": "CN",
-      "top_tool": "KG Explorer",
-      "events": 5
+      "top_tool": "",
+      "events": 1
     },
     {
-      "session_id": "K0uwac-Q3S",
-      "mean_bot_score": 0.658724408154037,
-      "max_bot_score": 0.658724408154037,
+      "session_id": "dFiUkzrscO",
+      "mean_bot_score": 0.7418332823159698,
+      "max_bot_score": 0.7471896131227108,
+      "request_count": 3,
+      "country": "CN",
+      "top_tool": "",
+      "events": 3
+    },
+    {
+      "session_id": "ZqvSr7xkvJ",
+      "mean_bot_score": 0.7414182806541706,
+      "max_bot_score": 0.7612619232247271,
+      "request_count": 8,
+      "country": "CN",
+      "top_tool": "",
+      "events": 8
+    },
+    {
+      "session_id": "pnY4R-n8-m",
+      "mean_bot_score": 0.7392249308478093,
+      "max_bot_score": 0.754873234836585,
+      "request_count": 28,
+      "country": "CN",
+      "top_tool": "EUI",
+      "events": 28
+    },
+    {
+      "session_id": "4Uf7fKxw-W",
+      "mean_bot_score": 0.739166754793318,
+      "max_bot_score": 0.739166754793318,
       "request_count": 1,
       "country": "US",
       "top_tool": "",
       "events": 1
+    },
+    {
+      "session_id": "CmX-PYv1zt",
+      "mean_bot_score": 0.7389895423377703,
+      "max_bot_score": 0.7389895423377703,
+      "request_count": 1,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 1
+    },
+    {
+      "session_id": "SAhFJZNVSj",
+      "mean_bot_score": 0.7374982277941392,
+      "max_bot_score": 0.8177480606915267,
+      "request_count": 8,
+      "country": "CA",
+      "top_tool": "",
+      "events": 8
+    },
+    {
+      "session_id": "_rVkDzNR81",
+      "mean_bot_score": 0.736768201036044,
+      "max_bot_score": 0.7973268866149794,
+      "request_count": 3,
+      "country": "CN",
+      "top_tool": "KG Explorer",
+      "events": 3
+    },
+    {
+      "session_id": "8GukaMq0Q9",
+      "mean_bot_score": 0.7365515466487519,
+      "max_bot_score": 0.7441602954905374,
+      "request_count": 7,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 7
+    },
+    {
+      "session_id": "ddfQQ5bxgo",
+      "mean_bot_score": 0.7358869308982058,
+      "max_bot_score": 0.7640814343965834,
+      "request_count": 6,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 6
+    },
+    {
+      "session_id": "6YcUhCdZGZ",
+      "mean_bot_score": 0.7358504165596308,
+      "max_bot_score": 0.7358504165596308,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "EUI",
+      "events": 1
+    },
+    {
+      "session_id": "9qyKQBPDjh",
+      "mean_bot_score": 0.7358357814346072,
+      "max_bot_score": 0.7386528701699778,
+      "request_count": 3,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 3
+    },
+    {
+      "session_id": "9WfTPpRArZ",
+      "mean_bot_score": 0.7352056328076656,
+      "max_bot_score": 0.7497111090697177,
+      "request_count": 10,
+      "country": "CN",
+      "top_tool": "",
+      "events": 10
+    },
+    {
+      "session_id": "aOT3WsBKxA",
+      "mean_bot_score": 0.7350664977451457,
+      "max_bot_score": 0.7350664977451457,
+      "request_count": 1,
+      "country": "US",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "UH8hJAZV4s",
+      "mean_bot_score": 0.7333054362785206,
+      "max_bot_score": 0.7333054362785206,
+      "request_count": 1,
+      "country": "CN",
+      "top_tool": "",
+      "events": 1
+    },
+    {
+      "session_id": "yGHKy-1yV3",
+      "mean_bot_score": 0.7294089033015823,
+      "max_bot_score": 0.7364653463485843,
+      "request_count": 2,
+      "country": "ES",
+      "top_tool": "KG Explorer",
+      "events": 2
     }
   ]
 }

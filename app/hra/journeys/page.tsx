@@ -14,6 +14,10 @@ import opacityData from "../../../public/data/hra/opacity_interactions.json";
 import totalToolVisits from "../../../public/data/hra/total_tool_visits.json";
 import transitionMatrix from "../../../public/data/hra/transition_matrix.json";
 import crossToolRecommendations from "../../../public/data/hra/cross_tool_recommendations.json";
+import topPathsByEvent from "../../../public/data/hra/top_paths_by_event.json";
+import toolVisitsByMonth from "../../../public/data/hra/tool_visits_by_month.json";
+import hraMetadata from "../../../public/data/hra/data_metadata.json";
+import { CORR_RANGE_LABEL, KG_ZERO_MONTHS, kgActiveWindowCorr, fmtMonth } from "../../lib/toolCorrelation";
 
 const spatialApplyCount = spatialSearch.find((d) => d.path === "eui.data-filters.filters.spatial-search.add")?.count ?? 0;
 const euiVisits = totalToolVisits.find((d) => d.tool === "EUI")?.visits ?? 0;
@@ -27,6 +31,19 @@ const cdeCompletionPct = cdeUploads > 0 ? Math.round((cdeVisualizations / cdeUpl
 const cdeDirectEntry = cdeUploads - cdeLandingCreate;
 const cdeDropoffs = cdeUploads - cdeVisualizations;
 const opacityPanelOpens = opacityData.find((d) => d.path === "rui.left-sidebar.opacity-settings.toggle")?.count ?? 0;
+const ruiVisits = totalToolVisits.find((d) => d.tool === "RUI")?.visits ?? 0;
+const ruiKeyboard = ((topPathsByEvent as { keyboard?: { path: string; count: number }[] }).keyboard ?? [])
+  .filter((row) => row.path.startsWith("rui.stage-content.directional-controls.keyboard."))
+  .reduce((sum, row) => sum + row.count, 0);
+const ruiKeyboardPerVisit = ruiVisits > 0 ? (ruiKeyboard / ruiVisits).toFixed(1) : "0.0";
+// KG Explorer trajectory: peak month vs last complete month
+const lastCompleteMonth = hraMetadata.last_date.slice(0, 7);
+const kgMonths = (toolVisitsByMonth as { month_year: string; "KG Explorer": number }[])
+  .filter((d) => d["KG Explorer"] > 0 && d.month_year < lastCompleteMonth);
+const kgPeak = kgMonths.reduce((a, b) => (b["KG Explorer"] > a["KG Explorer"] ? b : a), kgMonths[0]);
+const kgLatest = kgMonths[kgMonths.length - 1];
+const kgChangePct = Math.round((kgLatest["KG Explorer"] / kgPeak["KG Explorer"] - 1) * 100);
+const kgRuiR = kgActiveWindowCorr("RUI");
 const pct = (value: number, total: number, digits = 2) => (total > 0 ? ((value / total) * 100).toFixed(digits) : "0.00");
 const pctRounded = (value: number, total: number) => (total > 0 ? Math.round((value / total) * 100) : 0);
 type RawCrossToolRow = { combo_label?: string; count: number; tools: string[] };
@@ -245,7 +262,7 @@ export default function OpportunitiesPage() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <ChartCard
           title="Tool Co-movement Heatmap"
-          subtitle="Pearson correlation of monthly visits · Jan 2024 – Jan 2026 · KG dampened by 21 months of zeros pre-launch"
+          subtitle={`Pearson correlation of monthly visits · ${CORR_RANGE_LABEL} · KG dampened by ${KG_ZERO_MONTHS} months of zeros pre-launch`}
           badge="Pearson r"
           badgeColor="bg-emerald-500/10 text-emerald-400 border-emerald-500/20"
         >
@@ -275,15 +292,16 @@ export default function OpportunitiesPage() {
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">KG Explorer as Hub</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               KG Explorer is the dominant destination —{" "}
-              <span className="text-rose-400 font-semibold">82% of FTU Explorer exits</span> and{" "}
-              <span className="text-rose-400 font-semibold">80% of CDE exits</span> flow to KG Explorer.
+              <span className="text-rose-400 font-semibold">48% of FTU Explorer exits</span>,{" "}
+              <span className="text-rose-400 font-semibold">47% of EUI exits</span> and{" "}
+              <span className="text-rose-400 font-semibold">43% of CDE exits</span> flow to KG Explorer.
               It acts as the knowledge layer users return to between tool sessions.
             </p>
           </div>
           <div className="flex flex-col gap-1">
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">RUI → EUI Pipeline</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              <span className="text-violet-400 font-semibold">89% of RUI exits go to EUI</span> —
+              <span className="text-violet-400 font-semibold">80% of RUI exits go to EUI</span> —
               users who register tissue blocks immediately explore spatial context in EUI.
               This is the clearest sequential workflow in the entire suite.
             </p>
@@ -445,12 +463,13 @@ export default function OpportunitiesPage() {
                 <span className="text-sm font-semibold text-zinc-800 dark:text-zinc-200">KG Explorer</span>
               </div>
               <span className="text-zinc-400 dark:text-zinc-600">trajectory</span>
-              <span className="ml-auto text-xs font-mono text-red-400 bg-red-500/10 px-2 py-0.5 rounded-full border border-red-500/20">−45% since Oct</span>
+              <span className="ml-auto text-xs font-mono text-red-400 bg-red-500/10 px-2 py-0.5 rounded-full border border-red-500/20">{kgChangePct > 0 ? "+" : "−"}{Math.abs(kgChangePct)}% vs {fmtMonth(kgPeak.month_year)} peak</span>
             </div>
             <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-              KG Explorer peaked in October 2025 at launch excitement and has declined 45% since.
-              Over its active window it shows r=0.64 correlation with RUI — suggesting its audience overlaps
-              with RUI&apos;s power users. Targeted re-engagement of RUI users could reverse the KG decline.
+              KG Explorer peaked at {kgPeak["KG Explorer"].toLocaleString()} visits in {fmtMonth(kgPeak.month_year)};{" "}
+              {fmtMonth(kgLatest.month_year)} came in at {kgLatest["KG Explorer"].toLocaleString()} ({kgChangePct > 0 ? "+" : "−"}{Math.abs(kgChangePct)}%), with large month-to-month swings.
+              Over its active window it shows only r={kgRuiR.toFixed(2)} correlation with RUI, so the two audiences
+              move largely independently. Cross-linking from RUI is a way to grow KG&apos;s audience, not a reliable lever on its own.
             </p>
             <div className="pt-3 border-t border-zinc-200 dark:border-zinc-800">
               <p className="text-xs text-amber-400 font-medium">Action: Add KG Explorer surface to RUI sidebar — &ldquo;Explore the knowledge graph for this structure&rdquo;</p>
@@ -472,9 +491,9 @@ export default function OpportunitiesPage() {
             <span className="text-xs text-zinc-500">{cdeVisualizations} of {cdeUploads} uploaders successfully visualized their data — the core workflow is solid once users start</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-lg font-bold text-violet-400">63%</span>
-            <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">RUI Keyboard Engagement</span>
-            <span className="text-xs text-zinc-500">3,251 keyboard interactions across 5,161 RUI visits — users are invested enough to learn keyboard shortcuts</span>
+            <span className="text-lg font-bold text-violet-400">{ruiKeyboardPerVisit}×</span>
+            <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">RUI Keyboard Interactions per Visit</span>
+            <span className="text-xs text-zinc-500">{ruiKeyboard.toLocaleString()} keyboard interactions across {ruiVisits.toLocaleString()} RUI visits — users are invested enough to learn keyboard shortcuts</span>
           </div>
           <div className="flex flex-col gap-1">
             <span className="text-lg font-bold text-blue-400">+58%</span>

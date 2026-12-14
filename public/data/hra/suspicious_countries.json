@@ -2,19 +2,19 @@
   "suspicious_countries": [
     {
       "c_country": "SG",
-      "anomaly_score": 0.7796,
-      "total_requests": 6859883,
-      "human_requests": 975698,
-      "bot_requests": 5879350,
+      "anomaly_score": 0.7622,
+      "total_requests": 4821319,
+      "human_requests": 975446,
+      "bot_requests": 3841038,
       "ai_bot_requests": 4835,
-      "bot_ratio": 0.8578,
-      "session_count": 1164.0,
-      "avg_session_depth": 7.815292096219931,
+      "bot_ratio": 0.7977,
+      "session_count": 912.0,
+      "avg_session_depth": 9.698464912280702,
       "likely_artifact": true
     },
     {
       "c_country": "FJ",
-      "anomaly_score": 0.6211,
+      "anomaly_score": 0.6225,
       "total_requests": 422,
       "human_requests": 319,
       "bot_requests": 0,
@@ -25,20 +25,8 @@
       "likely_artifact": true
     },
     {
-      "c_country": "LB",
-      "anomaly_score": 0.5498,
-      "total_requests": 5963,
-      "human_requests": 5839,
-      "bot_requests": 1,
-      "ai_bot_requests": 123,
-      "bot_ratio": 0.0208,
-      "session_count": 3.0,
-      "avg_session_depth": 14.333333333333334,
-      "likely_artifact": true
-    },
-    {
       "c_country": "CI",
-      "anomaly_score": 0.5389,
+      "anomaly_score": 0.5477,
       "total_requests": 2378,
       "human_requests": 2358,
       "bot_requests": 8,
@@ -49,8 +37,20 @@
       "likely_artifact": true
     },
     {
+      "c_country": "LB",
+      "anomaly_score": 0.5467,
+      "total_requests": 5963,
+      "human_requests": 5839,
+      "bot_requests": 1,
+      "ai_bot_requests": 123,
+      "bot_ratio": 0.0208,
+      "session_count": 3.0,
+      "avg_session_depth": 14.333333333333334,
+      "likely_artifact": true
+    },
+    {
       "c_country": "GT",
-      "anomaly_score": 0.5223,
+      "anomaly_score": 0.5151,
       "total_requests": 3196,
       "human_requests": 3042,
       "bot_requests": 4,
@@ -61,20 +61,8 @@
       "likely_artifact": true
     },
     {
-      "c_country": "SD",
-      "anomaly_score": 0.4904,
-      "total_requests": 642,
-      "human_requests": 640,
-      "bot_requests": 0,
-      "ai_bot_requests": 2,
-      "bot_ratio": 0.0031,
-      "session_count": 2.0,
-      "avg_session_depth": 45.5,
-      "likely_artifact": true
-    },
-    {
       "c_country": "PS",
-      "anomaly_score": 0.4898,
+      "anomaly_score": 0.4933,
       "total_requests": 2109,
       "human_requests": 1882,
       "bot_requests": 0,
@@ -85,8 +73,20 @@
       "likely_artifact": true
     },
     {
+      "c_country": "SD",
+      "anomaly_score": 0.4864,
+      "total_requests": 642,
+      "human_requests": 640,
+      "bot_requests": 0,
+      "ai_bot_requests": 2,
+      "bot_ratio": 0.0031,
+      "session_count": 2.0,
+      "avg_session_depth": 45.5,
+      "likely_artifact": true
+    },
+    {
       "c_country": "KN",
-      "anomaly_score": 0.7008,
+      "anomaly_score": 0.7018,
       "total_requests": 13,
       "human_requests": 9,
       "bot_requests": 0,
@@ -98,7 +98,7 @@
     },
     {
       "c_country": "GF",
-      "anomaly_score": 0.6571,
+      "anomaly_score": 0.6537,
       "total_requests": 134,
       "human_requests": 94,
       "bot_requests": 0,
@@ -110,19 +110,19 @@
     },
     {
       "c_country": "FI",
-      "anomaly_score": 0.551,
-      "total_requests": 60320,
-      "human_requests": 43817,
+      "anomaly_score": 0.5566,
+      "total_requests": 60313,
+      "human_requests": 43810,
       "bot_requests": 16330,
       "ai_bot_requests": 173,
       "bot_ratio": 0.2736,
-      "session_count": 79.0,
-      "avg_session_depth": 10.848101265822784,
+      "session_count": 72.0,
+      "avg_session_depth": 11.805555555555555,
       "likely_artifact": false
     },
     {
       "c_country": "HT",
-      "anomaly_score": 0.5471,
+      "anomaly_score": 0.5509,
       "total_requests": 137,
       "human_requests": 127,
       "bot_requests": 0,
@@ -134,7 +134,7 @@
     },
     {
       "c_country": "MQ",
-      "anomaly_score": 0.5222,
+      "anomaly_score": 0.5295,
       "total_requests": 38,
       "human_requests": 35,
       "bot_requests": 0,
@@ -146,19 +146,19 @@
     },
     {
       "c_country": "RU",
-      "anomaly_score": 0.5142,
-      "total_requests": 234556,
-      "human_requests": 193404,
+      "anomaly_score": 0.5135,
+      "total_requests": 234540,
+      "human_requests": 193388,
       "bot_requests": 41087,
       "ai_bot_requests": 65,
-      "bot_ratio": 0.1754,
-      "session_count": 158.0,
-      "avg_session_depth": 7.2594936708860756,
+      "bot_ratio": 0.1755,
+      "session_count": 142.0,
+      "avg_session_depth": 7.964788732394366,
       "likely_artifact": false
     },
     {
       "c_country": "NZ",
-      "anomaly_score": 0.5021,
+      "anomaly_score": 0.5026,
       "total_requests": 35842,
       "human_requests": 31924,
       "bot_requests": 9,
@@ -169,27 +169,27 @@
       "likely_artifact": false
     },
     {
-      "c_country": "MG",
-      "anomaly_score": 0.4824,
-      "total_requests": 3275,
-      "human_requests": 3275,
-      "bot_requests": 0,
-      "ai_bot_requests": 0,
-      "bot_ratio": 0.0,
-      "session_count": 32.0,
-      "avg_session_depth": 22.6875,
-      "likely_artifact": false
-    },
-    {
       "c_country": "AU",
-      "anomaly_score": 0.4806,
-      "total_requests": 173157,
-      "human_requests": 163819,
+      "anomaly_score": 0.4939,
+      "total_requests": 173143,
+      "human_requests": 163805,
       "bot_requests": 1557,
       "ai_bot_requests": 7781,
       "bot_ratio": 0.0539,
-      "session_count": 296.0,
-      "avg_session_depth": 28.135135135135137,
+      "session_count": 282.0,
+      "avg_session_depth": 29.4822695035461,
+      "likely_artifact": false
+    },
+    {
+      "c_country": "EC",
+      "anomaly_score": 0.4892,
+      "total_requests": 176904,
+      "human_requests": 176684,
+      "bot_requests": 21,
+      "ai_bot_requests": 199,
+      "bot_ratio": 0.0012,
+      "session_count": 813.0,
+      "avg_session_depth": 25.542435424354245,
       "likely_artifact": false
     }
   ]

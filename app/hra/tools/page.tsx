@@ -443,7 +443,7 @@ export default function ToolsPage() {
 
       <ChartCard
         title="Where Do the Errors Come From?"
-        subtitle={`${errorCount.toLocaleString()} logged error events (${errorPct}% of all events) · stack trace clustering (${clusterTotal.toLocaleString()} sampled) shows 72% traceable to 3 fixable bugs`}
+        subtitle={`${errorCount.toLocaleString()} logged error events (${errorPct}% of all events) · stack trace clustering (${clusterTotal.toLocaleString()} sampled) shows 67% from 2 infrastructure causes (network failures, KG icon loading)`}
         badge="Quality · All Tools"
         badgeColor="bg-red-500/10 text-red-400 border-red-500/20"
       >
@@ -459,7 +459,7 @@ export default function ToolsPage() {
             <p className="text-xs text-zinc-500 uppercase tracking-wider font-medium mb-3">Errors by root cause</p>
             <ErrorCauseChart errorClusters={errorClusters} />
             <p className="text-xs text-zinc-500 mt-2">
-              Top 2 causes alone account for 62% of all errors — both are infrastructure issues, not UX.
+              Top 2 causes alone account for 67% of all errors — both are infrastructure issues, not UX.
               <span className="block mt-1 text-zinc-500">Source: NLP clustering on {clusterTotal.toLocaleString()} error messages — separate universe from the event-log error count above.</span>
             </p>
           </div>
@@ -468,33 +468,33 @@ export default function ToolsPage() {
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
               <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #1</span>
-              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">6,438 errors</span>
+              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">19,147 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
-              <span className="font-semibold">API request blocked before response</span> — the technology list request
-              fails before any HTTP status comes back, so users see loading failures instead of a clear server message.
-              Fix CORS policy and cross-origin routing on <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">apps.humanatlas.io/api/v1</code>.
+              <span className="font-semibold">KG Explorer missing icons</span> — SVG assets for organs and products
+              (all-organs, 3d-organ, landmark, ftu…) not resolving on <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">cdn.humanatlas.io/ui/kg-explorer</code>. Audit CDN asset paths.
             </p>
           </div>
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
               <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #2</span>
-              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">6,712 errors</span>
+              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">10,750 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
-              <span className="font-semibold">KG Explorer missing icons</span> — SVG assets for organs and products
-              (all-organs, kidneys, ftu, schema…) not resolving on CDN. Audit CDN asset paths.
+              <span className="font-semibold">FTU Explorer embed config 404s</span> — the copy embedded at
+              cns-iu.github.io/panel5 requests <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">assets/resources.yml</code> and <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">assets/links.yml</code>, which don&apos;t exist (Oct 2026 spike).
+              Publish the files or point the embed at the hosted config.
             </p>
           </div>
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
               <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #3</span>
-              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">2,251 errors</span>
+              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">6,444 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
-              <span className="font-semibold">EUI selection state is sometimes empty</span> — the 3D picker tries to read
-              the first selected item even when nothing is selected, causing a client crash.
-              Add a null/length guard in <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">getLastPickedObject</code> before indexing.
+              <span className="font-semibold">API request blocked before response</span> — the technology list request
+              fails before any HTTP status comes back, so users see loading failures instead of a clear server message.
+              Fix CORS policy and cross-origin routing on <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">apps.humanatlas.io/api/v1</code>.
             </p>
           </div>
         </div>
@@ -524,7 +524,7 @@ export default function ToolsPage() {
 
       <ChartCard
         title="Error Volume Over Time"
-        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + CDN icon failures · trend improving"
+        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + CDN icon failures · Oct 2026 spike = FTU embed 404s · excludes a third-party KG Explorer mirror's error loop (Oct 2026)"
         badge="Error Trend"
         badgeColor="bg-red-500/10 text-red-400 border-red-500/20"
       >
@@ -533,16 +533,18 @@ export default function ToolsPage() {
           <div className="flex flex-col gap-1">
             <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">Oct 2025 Spike</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              12,387 errors in October — driven by{" "}
+              12,353 errors in October 2025 — driven by{" "}
               <span className="text-rose-400 font-semibold">KG Explorer&apos;s August launch</span> triggering
               CDN icon resolution failures that accumulated until CDN paths were corrected.
             </p>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">Declining Trend</span>
+            <span className="text-xs text-zinc-500 uppercase tracking-wider font-medium">Rising Again in 2026</span>
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
-              Errors fell from <span className="text-red-400 font-semibold">12,387 → 3,149 → 2,976</span> in
-              Oct–Dec 2025. Jan 2026 is partial but tracking lower. The CDN fixes are taking hold.
+              After falling to ~3K/month in early 2026, errors climbed to{" "}
+              <span className="text-red-400 font-semibold">7,723 → 8,092 → 18,226 → 9,482</span> in Aug–Nov 2026.
+              The Oct spike is FTU Explorer embedded at cns-iu.github.io/panel5 failing to load its
+              resources.yml / links.yml (404); KG Explorer icon failures persist.
             </p>
           </div>
           <div className="flex flex-col gap-1">
@@ -665,7 +667,7 @@ export default function ToolsPage() {
           {
             color: "bg-rose-500",
             label: "KG Explorer",
-            text: "Launched Aug 2025, reached 3,891 visits/mo by Oct 2025 — fastest-growing tool in the HRA suite.",
+            text: "Launched Aug 2025, reached 3,870 visits/mo by Oct 2025 and peaked at 16,302 in Mar 2026 — fastest-growing tool in the HRA suite.",
           },
           {
             color: "bg-blue-500",
@@ -680,7 +682,7 @@ export default function ToolsPage() {
           {
             color: "bg-violet-500",
             label: "RUI Growth",
-            text: "RUI visits have gradually increased in 2025, possibly reflecting growing adoption in tissue registration workflows.",
+            text: "RUI visits climbed in the second half of 2026, reaching 708 in Nov 2026 (the highest outside the Mar and Oct 2024 event spikes), possibly reflecting growing adoption in tissue registration workflows.",
           },
         ].map((c) => (
           <div key={c.label} className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-xl p-4 flex flex-col gap-1.5">

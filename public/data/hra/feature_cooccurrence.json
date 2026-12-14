@@ -2,23 +2,647 @@
   "rules": [
     {
       "antecedents": [
-        "event:error"
+        "event:click",
+        "tool:EUI"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0204,
+      "confidence": 0.5129,
+      "lift": 6.0478,
+      "leverage": 0.0171
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0239,
+      "confidence": 0.4797,
+      "lift": 5.1371,
+      "leverage": 0.0193
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0792,
+      "confidence": 0.4685,
+      "lift": 5.0169,
+      "leverage": 0.0634
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0414,
+      "confidence": 0.4263,
+      "lift": 4.5655,
+      "leverage": 0.0323
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:organ_selection"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0233,
+      "confidence": 0.4176,
+      "lift": 4.4721,
+      "leverage": 0.0181
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:EUI",
+      "support": 0.0204,
+      "confidence": 0.2428,
+      "lift": 3.7498,
+      "leverage": 0.015
+    },
+    {
+      "antecedents": [
+        "tool:EUI"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0204,
+      "confidence": 0.3157,
+      "lift": 3.7231,
+      "leverage": 0.015
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:EUI",
+      "support": 0.0204,
+      "confidence": 0.2411,
+      "lift": 3.7231,
+      "leverage": 0.015
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0701,
+      "confidence": 0.3414,
+      "lift": 3.6557,
+      "leverage": 0.0509
+    },
+    {
+      "antecedents": [
+        "feature:download_export",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0239,
+      "confidence": 0.3023,
+      "lift": 3.5651,
+      "leverage": 0.0172
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.029,
+      "confidence": 0.2985,
+      "lift": 3.5197,
+      "leverage": 0.0208
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:organ_selection"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0273,
+      "confidence": 0.3237,
+      "lift": 3.467,
+      "leverage": 0.0194
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0273,
+      "confidence": 0.3214,
+      "lift": 3.4423,
+      "leverage": 0.0193
+    },
+    {
+      "antecedents": [
+        "feature:download_export"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0273,
+      "confidence": 0.2919,
+      "lift": 3.4423,
+      "leverage": 0.0193
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:download_export"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0273,
+      "confidence": 0.2919,
+      "lift": 3.4423,
+      "leverage": 0.0193
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0493,
+      "confidence": 0.2917,
+      "lift": 3.4394,
+      "leverage": 0.035
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:download_export"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0233,
+      "confidence": 0.2878,
+      "lift": 3.3938,
+      "leverage": 0.0165
+    },
+    {
+      "antecedents": [
+        "feature:download_export",
+        "feature:organ_selection"
       ],
       "consequent": "tool:KG Explorer",
-      "support": 0.989,
-      "confidence": 0.9976,
-      "lift": 1.0059
+      "support": 0.0239,
+      "confidence": 0.8784,
+      "lift": 2.9688,
+      "leverage": 0.0159
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:download_export"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0701,
+      "confidence": 0.864,
+      "lift": 2.9203,
+      "leverage": 0.0461
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "feature:download_export"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0414,
+      "confidence": 0.8531,
+      "lift": 2.8834,
+      "leverage": 0.0271
     },
     {
       "antecedents": [
         "tool:KG Explorer"
       ],
-      "consequent": "event:error",
-      "support": 0.989,
-      "confidence": 0.9972,
-      "lift": 1.0059
+      "consequent": "feature:download_export",
+      "support": 0.0792,
+      "confidence": 0.2677,
+      "lift": 2.8665,
+      "leverage": 0.0516
+    },
+    {
+      "antecedents": [
+        "feature:download_export"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0792,
+      "confidence": 0.8481,
+      "lift": 2.8665,
+      "leverage": 0.0516
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:download_export"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0792,
+      "confidence": 0.8481,
+      "lift": 2.8665,
+      "leverage": 0.0516
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:pageView"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0811,
+      "confidence": 0.2359,
+      "lift": 2.5262,
+      "leverage": 0.049
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0417,
+      "confidence": 0.7453,
+      "lift": 2.5189,
+      "leverage": 0.0251
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:hover"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0542,
+      "confidence": 0.2132,
+      "lift": 2.5142,
+      "leverage": 0.0326
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "tool:EUI"
+      ],
+      "consequent": "event:hover",
+      "support": 0.0317,
+      "confidence": 0.7954,
+      "lift": 2.5026,
+      "leverage": 0.019
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0417,
+      "confidence": 0.2029,
+      "lift": 2.3929,
+      "leverage": 0.0242
+    },
+    {
+      "antecedents": [
+        "tool:EUI"
+      ],
+      "consequent": "event:hover",
+      "support": 0.0446,
+      "confidence": 0.6883,
+      "lift": 2.1658,
+      "leverage": 0.024
+    },
+    {
+      "antecedents": [
+        "event:hover"
+      ],
+      "consequent": "tool:EUI",
+      "support": 0.0446,
+      "confidence": 0.1402,
+      "lift": 2.1658,
+      "leverage": 0.024
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:pageView"
+      ],
+      "consequent": "event:modelChange",
+      "support": 0.0315,
+      "confidence": 0.0917,
+      "lift": 2.1393,
+      "leverage": 0.0168
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "event:pageView"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0433,
+      "confidence": 0.1971,
+      "lift": 2.1105,
+      "leverage": 0.0228
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:hover"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0485,
+      "confidence": 0.191,
+      "lift": 2.0449,
+      "leverage": 0.0248
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection"
+      ],
+      "consequent": "event:hover",
+      "support": 0.0548,
+      "confidence": 0.6463,
+      "lift": 2.0335,
+      "leverage": 0.0279
+    },
+    {
+      "antecedents": [
+        "event:hover"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0548,
+      "confidence": 0.1724,
+      "lift": 2.0335,
+      "leverage": 0.0279
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:organ_selection"
+      ],
+      "consequent": "event:hover",
+      "support": 0.036,
+      "confidence": 0.6445,
+      "lift": 2.028,
+      "leverage": 0.0183
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:organ_selection"
+      ],
+      "consequent": "event:hover",
+      "support": 0.0542,
+      "confidence": 0.6437,
+      "lift": 2.0255,
+      "leverage": 0.0274
+    },
+    {
+      "antecedents": [
+        "feature:download_export"
+      ],
+      "consequent": "event:click",
+      "support": 0.0934,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0466
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:download_export"
+      ],
+      "consequent": "event:click",
+      "support": 0.0811,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0405
+    },
+    {
+      "antecedents": [
+        "feature:download_export",
+        "tool:KG Explorer"
+      ],
+      "consequent": "event:click",
+      "support": 0.0792,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0396
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "feature:download_export"
+      ],
+      "consequent": "event:click",
+      "support": 0.0485,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0242
+    },
+    {
+      "antecedents": [
+        "feature:download_export",
+        "feature:organ_selection"
+      ],
+      "consequent": "event:click",
+      "support": 0.0273,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0136
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection",
+        "tool:EUI"
+      ],
+      "consequent": "event:click",
+      "support": 0.0204,
+      "confidence": 1.0,
+      "lift": 1.9976,
+      "leverage": 0.0102
+    },
+    {
+      "antecedents": [
+        "event:click"
+      ],
+      "consequent": "feature:download_export",
+      "support": 0.0934,
+      "confidence": 0.1865,
+      "lift": 1.9976,
+      "leverage": 0.0466
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0499,
+      "confidence": 0.5886,
+      "lift": 1.9893,
+      "leverage": 0.0248
+    },
+    {
+      "antecedents": [
+        "tool:KG Explorer"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0499,
+      "confidence": 0.1687,
+      "lift": 1.9893,
+      "leverage": 0.0248
+    },
+    {
+      "antecedents": [
+        "event:pageView",
+        "feature:organ_selection"
+      ],
+      "consequent": "event:click",
+      "support": 0.0556,
+      "confidence": 0.9958,
+      "lift": 1.9891,
+      "leverage": 0.0277
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection"
+      ],
+      "consequent": "event:click",
+      "support": 0.0842,
+      "confidence": 0.9929,
+      "lift": 1.9833,
+      "leverage": 0.0417
+    },
+    {
+      "antecedents": [
+        "event:click"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0842,
+      "confidence": 0.1682,
+      "lift": 1.9833,
+      "leverage": 0.0417
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.0493,
+      "confidence": 0.5856,
+      "lift": 1.9793,
+      "leverage": 0.0244
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "feature:organ_selection"
+      ],
+      "consequent": "event:click",
+      "support": 0.0542,
+      "confidence": 0.989,
+      "lift": 1.9755,
+      "leverage": 0.0268
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection",
+        "tool:KG Explorer"
+      ],
+      "consequent": "event:click",
+      "support": 0.0493,
+      "confidence": 0.9879,
+      "lift": 1.9734,
+      "leverage": 0.0243
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "event:pageView"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.036,
+      "confidence": 0.1639,
+      "lift": 1.9329,
+      "leverage": 0.0174
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:hover"
+      ],
+      "consequent": "tool:EUI",
+      "support": 0.0317,
+      "confidence": 0.1247,
+      "lift": 1.926,
+      "leverage": 0.0152
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:pageView"
+      ],
+      "consequent": "feature:organ_selection",
+      "support": 0.0556,
+      "confidence": 0.1619,
+      "lift": 1.9089,
+      "leverage": 0.0265
+    },
+    {
+      "antecedents": [
+        "event:click",
+        "event:pageView"
+      ],
+      "consequent": "tool:CDE",
+      "support": 0.0202,
+      "confidence": 0.0587,
+      "lift": 1.8924,
+      "leverage": 0.0095
+    },
+    {
+      "antecedents": [
+        "feature:organ_selection",
+        "tool:KG Explorer"
+      ],
+      "consequent": "event:hover",
+      "support": 0.029,
+      "confidence": 0.5809,
+      "lift": 1.8278,
+      "leverage": 0.0131
+    },
+    {
+      "antecedents": [
+        "event:hover",
+        "feature:organ_selection"
+      ],
+      "consequent": "tool:KG Explorer",
+      "support": 0.029,
+      "confidence": 0.529,
+      "lift": 1.7881,
+      "leverage": 0.0128
+    },
+    {
+      "antecedents": [
+        "event:modelChange"
+      ],
+      "consequent": "event:click",
+      "support": 0.0374,
+      "confidence": 0.8729,
+      "lift": 1.7437,
+      "leverage": 0.016
+    },
+    {
+      "antecedents": [
+        "event:click"
+      ],
+      "consequent": "event:modelChange",
+      "support": 0.0374,
+      "confidence": 0.0747,
+      "lift": 1.7437,
+      "leverage": 0.016
     }
   ],
-  "transaction_count": 3241317,
-  "method": "pairwise_fallback"
+  "transaction_count": 38006,
+  "method": "mlxtend_apriori"
 }

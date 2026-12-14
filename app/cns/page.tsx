@@ -317,7 +317,7 @@ export default function CNSOverviewPage() {
           <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
             Human traffic peaked at{" "}
             <span className="text-zinc-800 dark:text-zinc-200 font-medium">{fmtCompact(peakYear.human)} requests in {peakYear.year}</span> — a steady climb from early CloudFront logging.
-            2023 and 2024 show sustained high traffic above 2M human requests per year.
+            Every year since 2023 has sustained high traffic above 2M human requests.
           </p>
         </div>
 

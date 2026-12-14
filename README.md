@@ -187,33 +187,33 @@ public/data/wpp/*.json
 
 | Source | Script | Output | Volume |
 |--------|--------|--------|--------|
-| HRA CloudFront logs | `generate_hra_data.py` | 51 JSON files | 15.8M rows, Jun 2023 – Apr 2026 |
+| HRA CloudFront logs | `generate_hra_data.py` | 51 JSON files | 38.4M rows, Jun 2023 – Dec 2026 |
 | HRA ML pipeline | `generate_hra_ml_insights.py` | 10 JSON files | Forecasts, clusters, churn, bot scores |
-| PubMed (NCBI E-utilities) | `fetch_hra_publications.py` | `publications.json` | 54 papers, deduplicated |
-| CNS CloudFront logs | `generate_cns_data.py` | 31 JSON files | 15.8M rows, Apr 2008 – Apr 2026 |
+| PubMed (NCBI E-utilities) | `fetch_hra_publications.py` | `publications.json` | 62 papers, deduplicated |
+| CNS CloudFront logs | `generate_cns_data.py` | 31 JSON files | 18.0M rows, Apr 2008 – Dec 2026 |
 | WPP CloudFront logs | `generate_wpp_data.py` | 36 JSON files | 238K rows, Mar 2026 – Dec 2026 |
-| cns-iu/cns-website (GitHub) | `fetch_cns_github.py` | 4 JSON files | 405 pubs, 999 events, 81 grants ($42.9M), 187 news |
+| cns-iu/cns-website (GitHub) | `fetch_cns_github.py` | 4 JSON files | 403 pubs, 1,000 events, 90 grants ($56.2M), 189 news |
 
 ## Key Metrics (based on latest file processed)
 
 ### HRA
-- **Date range:** Jun 2023 – Apr 2026 (~34 months)
-- **Total requests:** 15.8M (78.0% human, 19.3% bot, 2.6% AI crawler)
-- **Tool visits:** 78,879 (KG Explorer 49,358 · EUI 14,007 · RUI 5,548 · CDE 5,286 · FTU Explorer 4,680)
-- **Error events:** 38,922 — clustered into ~8 actionable buckets via TF-IDF + KMeans
-- **Countries:** 128
-- **Publications:** 54 (PubMed)
+- **Date range:** Jun 2023 – Dec 2026 (~42 months)
+- **Total requests:** 38.4M (75.4% human, 22.8% bot, 1.8% AI crawler)
+- **Tool visits:** 164,283 (KG Explorer 124,270 · EUI 17,375 · RUI 8,672 · CDE 7,604 · FTU Explorer 6,362)
+- **Error events:** 100,868 — clustered into actionable buckets via TF-IDF + KMeans. Excludes ~5.2M error events from a third-party KG Explorer mirror (msdc.fudan.edu.cn) stuck in a `History.replaceState` loop in Oct 2026
+- **Countries:** 157
+- **Publications:** 62 (PubMed)
 - **Releases tracked:** v1.4 through v2.4 (6 releases)
 
 ### CNS
-- **Date range:** Apr 2008 – Apr 2026 (~18 years)
-- **Total requests:** 15.8M (77.4% human, 20.7% bot, 2.0% AI crawler)
-- **HTTP errors:** 2.9M HTTP 404s + 1.9M HTTP 500s, categorized into actionable buckets
-- **Countries:** 224
-- **Publications:** 405 (1992–2026, from GitHub)
-- **Events tracked:** 999 conferences, workshops, tutorials
-- **Funding tracked:** $42.9M across 81 grants (NSF, NIH, others)
-- **News articles:** 187 (2003–2026)
+- **Date range:** Apr 2008 – Dec 2026 (~18 years)
+- **Total requests:** 18.0M (76.3% human, 21.6% bot, 2.1% AI crawler)
+- **HTTP errors:** 2.8M HTTP 404s + 1.8M HTTP 500s, categorized into actionable buckets
+- **Countries:** 228
+- **Publications:** 403 (1992–2026, from GitHub)
+- **Events tracked:** 1,000 conferences, workshops, tutorials
+- **Funding tracked:** $56.2M across 90 grants (NSF, NIH, others)
+- **News articles:** 189 (2003–2026)
 
 ### WPP
 - **Date range:** Mar 2026 – Dec 2026 (~9 months)

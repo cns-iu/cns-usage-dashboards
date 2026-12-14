@@ -16,6 +16,7 @@ import monthlyData from "../../../public/data/hra/tool_visits_by_month.json";
 import errorBreakdown from "../../../public/data/hra/error_breakdown.json";
 import topPathsByEvent from "../../../public/data/hra/top_paths_by_event.json";
 import topUiPaths from "../../../public/data/hra/top_ui_paths.json";
+import dataMetadata from "../../../public/data/hra/data_metadata.json";
 
 import { HcMark } from "../../components/Hc";
 import {
@@ -40,6 +41,12 @@ function fmtMY(ym: string) {
   return `${names[parseInt(m) - 1]} '${y.slice(2)}`;
 }
 const dataRange = monthCount > 0 ? `${fmtMY(monthly[0].month_year)} – ${fmtMY(monthly[monthly.length - 1].month_year)}` : "";
+// Last month whose data is complete (the final month is partial unless last_date is its last day)
+const lastDate = new Date(`${dataMetadata.last_date}T00:00:00Z`);
+const lastMonthPartial = new Date(lastDate.getTime() + 86_400_000).getUTCDate() !== 1;
+const lastCompleteMonth = monthly.length > 0
+  ? (lastMonthPartial ? monthly[monthly.length - 2] : monthly[monthly.length - 1])?.month_year ?? ""
+  : "";
 
 // ID 4: October seasonal pattern
 const monthTot = (r: MonthRow) => r.EUI + r.RUI + r.CDE + r["FTU Explorer"] + r["KG Explorer"];
@@ -104,21 +111,25 @@ const ecRank = geoSorted.findIndex(d => d.c_country === "EC") + 1;
 // ID 17: Errors by source
 const errSrc = (errorBreakdown as { by_source: { tool: string; errors: number }[] }).by_source;
 const totalSrcErrors = errSrc.reduce((s, d) => s + d.errors, 0);
-const kgErrors = errSrc.find(d => d.tool === "KG Explorer")?.errors ?? 0;
-const euiErrors = errSrc.find(d => d.tool === "EUI")?.errors ?? 0;
-const ruiErrors = errSrc.find(d => d.tool === "RUI")?.errors ?? 0;
-const kgErrPct = Math.round((kgErrors / totalSrcErrors) * 100);
-const euiErrPct = Math.round((euiErrors / totalSrcErrors) * 100);
+const errMsgs = (errorBreakdown as { by_message: { message: string; errors: number }[] }).by_message;
+const sumMsgs = (needle: string) => errMsgs.filter(d => d.message.includes(needle)).reduce((s, d) => s + d.errors, 0);
+const kgIconErrors   = sumMsgs("cdn.humanatlas.io/ui/kg-explorer");
+const ftuEmbedErrors = sumMsgs("cns-iu.github.io/panel5");
+const techApiErrors  = sumMsgs("technology-names");
+const fixableErrors  = kgIconErrors + ftuEmbedErrors + techApiErrors;
+const fixablePct     = totalSrcErrors > 0 ? Math.round((fixableErrors / totalSrcErrors) * 100) : 0;
 
 // ID 5: KG Explorer trajectory (derived from monthly data)
 const kgMonths = monthly.filter(d => d["KG Explorer"] > 0);
 const kgPeakRow = kgMonths.reduce((mx, d) => d["KG Explorer"] > mx["KG Explorer"] ? d : mx, kgMonths[0]);
 const kgPeakVisits = kgPeakRow?.["KG Explorer"] ?? 0;
 const kgPeakMonthLabel = kgPeakRow ? fmtMY(kgPeakRow.month_year) : "";
-const kgLatestRow = monthly[monthly.length - 1];
+const kgLatestRow = monthly.find(d => d.month_year === lastCompleteMonth) ?? monthly[monthly.length - 1];
 const kgLatestVisits = kgLatestRow?.["KG Explorer"] ?? 0;
 const kgLatestMonthLabel = kgLatestRow ? fmtMY(kgLatestRow.month_year) : "";
 const kgDeclinePct = kgPeakVisits > 0 ? Math.round(((kgLatestVisits - kgPeakVisits) / kgPeakVisits) * 100) : 0;
+const kgSincePeak = monthly.filter(d => d.month_year >= (kgPeakRow?.month_year ?? "") && d.month_year <= lastCompleteMonth).map(d => d["KG Explorer"]);
+const kgMinSincePeak = kgSincePeak.length ? Math.min(...kgSincePeak) : 0;
 
 // ID 18: External referrers (derived from referrers.json)
 type ReferrerRow = { name: string; value: number };
@@ -143,14 +154,20 @@ type KgErrRow2 = { month_year: string; visits: number; errors: number; rate: num
 const kgErrArr2 = (kgErrorRateData as KgErrRow2[]).filter((d) => d.visits > 0);
 const kgPeakErrEntry2 = kgErrArr2.reduce((mx, d) => d.rate > mx.rate ? d : mx, kgErrArr2[0] ?? { rate: 0, month_year: "" });
 const kgLaunchRateI = kgPeakErrEntry2?.rate ?? 0;
-const kgCurrRateI   = kgErrArr2[kgErrArr2.length - 1]?.rate ?? 0;
-const kgRateDropI   = kgLaunchRateI > 0 ? Math.round(((kgLaunchRateI - kgCurrRateI) / kgLaunchRateI) * 100) : 0;
+const kgErrComplete2 = kgErrArr2.filter((d) => d.month_year <= lastCompleteMonth);
+const kgCurrEntryI  = kgErrComplete2[kgErrComplete2.length - 1];
+const kgCurrRateI   = kgCurrEntryI?.rate ?? 0;
+const kgLowEntryI   = kgErrComplete2.filter((d) => d.rate > 0).reduce((mn, d) => d.rate < mn.rate ? d : mn, kgErrComplete2.find((d) => d.rate > 0) ?? { rate: 0, month_year: "" });
+const kgLowRateI    = kgLowEntryI?.rate ?? 0;
+const kgLowMonthI   = kgLowEntryI?.month_year ? fmtMY(kgLowEntryI.month_year) : "";
 const kgLaunchMonthI = kgPeakErrEntry2?.month_year ? fmtMY(kgPeakErrEntry2.month_year) : "";
-const kgCurrMonthI   = kgErrArr2.length > 0 ? fmtMY(kgErrArr2[kgErrArr2.length - 1].month_year) : "";
+const kgCurrMonthI   = kgCurrEntryI ? fmtMY(kgCurrEntryI.month_year) : "";
 
 type RetRow2 = { month_year: string; tool: string; return_pct: number };
 const retArr2 = toolReturnRateData as RetRow2[];
-const latestRetMonthI = retArr2.length > 0 ? retArr2[retArr2.length - 1].month_year : "";
+const latestRetMonthI = retArr2.some((d) => d.month_year === lastCompleteMonth)
+  ? lastCompleteMonth
+  : retArr2.length > 0 ? retArr2[retArr2.length - 1].month_year : "";
 const latestRetsI = retArr2.filter((d) => d.month_year === latestRetMonthI);
 const ruiRetI = latestRetsI.find((d) => d.tool === "RUI")?.return_pct ?? 0;
 const euiRetI = latestRetsI.find((d) => d.tool === "EUI")?.return_pct ?? 0;
@@ -168,6 +185,9 @@ const nonKgH2 = nonKgMonthly.filter(d => d.month_year >= "2025-07" && d.month_ye
 const nonKgH1Avg = nonKgH1.length ? Math.round(nonKgH1.reduce((s, d) => s + d.visits, 0) / nonKgH1.length) : 0;
 const nonKgH2Avg = nonKgH2.length ? Math.round(nonKgH2.reduce((s, d) => s + d.visits, 0) / nonKgH2.length) : 0;
 const nonKgDropPct = nonKgH1Avg > 0 ? Math.round(((nonKgH1Avg - nonKgH2Avg) / nonKgH1Avg) * 100) : 0;
+const nonKgSince = nonKgMonthly.filter(d => d.month_year >= "2026-01" && d.month_year <= lastCompleteMonth);
+const nonKgSinceAvg = nonKgSince.length ? Math.round(nonKgSince.reduce((s, d) => s + d.visits, 0) / nonKgSince.length) : 0;
+const nonKgSinceLabel = nonKgSince.length ? `${fmtMY(nonKgSince[0].month_year)}–${fmtMY(nonKgSince[nonKgSince.length - 1].month_year)}` : "";
 
 // ID 14: Bar graph interactions (derived from top_ui_paths.json)
 type UiPathRow = { path: string; count: number };
@@ -275,13 +295,13 @@ const insights = [
     color: "border-l-orange-500",
     dot: "bg-orange-500",
     tag: "Academic Pattern",
-    title: "October is consistently the highest-traffic month",
-    metric: `Oct avg: ${octAvg.toLocaleString()} visits · Oct ${peakOctYear}: ${peakOctTotal.toLocaleString()} (all-time peak)`,
+    title: "October is a recurring academic-year traffic peak",
+    metric: `Oct avg: ${octAvg.toLocaleString()} visits · Oct ${peakOctYear}: ${peakOctTotal.toLocaleString()} (highest October)`,
     implication:
-      "Plan major feature releases and outreach campaigns for September so they're polished before the October peak. Ensure server infrastructure can handle 4–5× normal traffic.",
+      "Plan major feature releases and outreach campaigns for September so they're polished before the October peak. October drew ~2.5× the yearly monthly average in 2024–25; in 2026 KG Explorer volume outweighs it, but October was still the busiest month for EUI, RUI, CDE and FTU combined.",
     data: [
       { label: "Oct avg (all years)",              value: `${octAvg.toLocaleString()} visits`         },
-      { label: `Oct ${peakOctYear} (all-time peak)`, value: `${peakOctTotal.toLocaleString()} visits` },
+      { label: `Oct ${peakOctYear} (highest Oct)`,   value: `${peakOctTotal.toLocaleString()} visits` },
       { label: "May avg (summer lull)",            value: `${mayAvg.toLocaleString()} visits`         },
     ],
   },
@@ -292,10 +312,10 @@ const insights = [
     color: "border-l-rose-500",
     dot: "bg-rose-500",
     tag: "Growth Story",
-    title: "KG Explorer launched and immediately dominated — but is now declining",
+    title: "KG Explorer launched and immediately dominated — and remains by far the most-used tool",
     metric: `Peak ${kgPeakVisits.toLocaleString()} in ${kgPeakMonthLabel} → ${kgLatestVisits.toLocaleString()} in ${kgLatestMonthLabel} (${kgDeclinePct}%)`,
     implication:
-      "Monitor KG Explorer's upcoming monthly numbers closely. If decline continues past the seasonal dip, investigate whether users are hitting friction points.",
+      `Monthly traffic has been volatile since the peak (low of ${kgMinSincePeak.toLocaleString()}) but has not trended down. Monitor monthly numbers closely; if visits stay well below peak, investigate whether users are hitting friction points.`,
     data: [
       { label: `${kgPeakMonthLabel} peak`,    value: `${kgPeakVisits.toLocaleString()} visits`       },
       { label: `${kgLatestMonthLabel}`,       value: `${kgLatestVisits.toLocaleString()} (${kgDeclinePct}%)` },
@@ -325,7 +345,7 @@ const insights = [
     title: `Non-KG tools declined ${nonKgDropPct}% from H1 to H2 2025`,
     metric: `~${nonKgH2Avg.toLocaleString()} visits/mo in H2 (ex-KG), down from ~${nonKgH1Avg.toLocaleString()} in H1 (-${nonKgDropPct}%)`,
     implication:
-      "Cross-linking between tools could keep users in the HRA ecosystem rather than leaving after one tool. KG Explorer's success may be cannibalizing EUI and FTU traffic.",
+      `Non-KG traffic has since rebounded to ~${nonKgSinceAvg.toLocaleString()} visits/mo (${nonKgSinceLabel}) while KG Explorer kept growing, so the 2025 dip does not look like cannibalization. Cross-linking between tools could still keep users in the HRA ecosystem rather than leaving after one tool.`,
     data: [
       { label: "Non-KG H1 2025 avg",         value: `~${nonKgH1Avg.toLocaleString()} visits/mo` },
       { label: "Non-KG H2 2025 avg",         value: `~${nonKgH2Avg.toLocaleString()} visits/mo` },
@@ -399,14 +419,14 @@ const insights = [
     color: "border-l-red-400",
     dot: "bg-red-400",
     tag: "Quality Issue",
-    title: `${kgErrPct + euiErrPct}% of all errors come from 3 fixable bugs`,
-    metric: `${kgErrors.toLocaleString()} KG + ${euiErrors.toLocaleString()} EUI errors traceable to specific root causes`,
+    title: `${fixablePct}% of all errors come from 3 fixable issues`,
+    metric: `${fixableErrors.toLocaleString()} of ${totalSrcErrors.toLocaleString()} errors traceable to specific root causes`,
     implication:
-      "Fix in priority order: (1) Patch API CORS on technology-names endpoint. (2) Audit KG Explorer CDN paths for icon assets. (3) Add null guard in EUI's getLastPickedObject before index [0].",
+      "Fix in priority order: (1) Audit KG Explorer CDN paths for icon assets. (2) Publish resources.yml / links.yml for the FTU Explorer embed at cns-iu.github.io/panel5. (3) Patch API CORS on the technology-names endpoint.",
     data: [
-      { label: "KG Explorer errors", value: `${kgErrPct}% (${kgErrors.toLocaleString()} errors)` },
-      { label: "EUI errors",         value: `${euiErrPct}% (${euiErrors.toLocaleString()} errors)` },
-      { label: "RUI errors",         value: `${ruiErrors} errors ✓`                               },
+      { label: "KG Explorer icon CDN failures", value: `${kgIconErrors.toLocaleString()} errors`   },
+      { label: "FTU embed config 404s",         value: `${ftuEmbedErrors.toLocaleString()} errors` },
+      { label: "technology-names CORS",         value: `${techApiErrors.toLocaleString()} errors`  },
     ],
   },
   {
@@ -490,17 +510,17 @@ const insights = [
   // ── QUALITY & RETENTION (new Feb 2026) ────────────────────────────────────
   {
     id: 21,
-    color: "border-l-emerald-500",
-    dot: "bg-emerald-500",
-    tag: "Quality Improvement",
-    title: `KG Explorer error rate fell ${kgRateDropI}% from launch — fixes are working`,
-    metric: `${kgLaunchRateI} errors/100 visits at launch (${kgLaunchMonthI}) → ${kgCurrRateI} by ${kgCurrMonthI}`,
+    color: "border-l-amber-500",
+    dot: "bg-amber-500",
+    tag: "Quality Regression",
+    title: `KG Explorer error rate is back up to ${kgCurrRateI} errors/100 visits after a ${kgLowMonthI} low`,
+    metric: `${kgLaunchRateI} at launch (${kgLaunchMonthI}) → ${kgLowRateI} in ${kgLowMonthI} → ${kgCurrRateI} in ${kgCurrMonthI}`,
     implication:
-      "CDN icon path fixes and CORS improvements are measurably reducing the error rate despite growing visit volume. Complete the technology-names API CORS fix to push below 5 errors/100 visits.",
+      "Early CDN icon fixes cut the rate sharply, but it has climbed again since mid-2026 as icon asset failures persist. Fixing the remaining KG Explorer icon CDN paths is the biggest lever for getting back to single digits.",
     data: [
       { label: `${kgLaunchMonthI} (launch)`,  value: `${kgLaunchRateI} errors / 100 visits` },
-      { label: `${kgCurrMonthI} (current)`,   value: `${kgCurrRateI} errors / 100 visits`   },
-      { label: "Improvement",                  value: `${kgRateDropI}% reduction`             },
+      { label: `${kgLowMonthI} (low)`,        value: `${kgLowRateI} errors / 100 visits`    },
+      { label: `${kgCurrMonthI} (latest)`,    value: `${kgCurrRateI} errors / 100 visits`   },
     ],
   },
   {
@@ -508,7 +528,7 @@ const insights = [
     color: "border-l-violet-500",
     dot: "bg-violet-500",
     tag: "Retention Signal",
-    title: "User return rates are climbing — habitual use is forming across all tools",
+    title: "RUI and EUI return rates are climbing — habitual use is forming",
     metric: `RUI ${ruiRetI}% · EUI ${euiRetI}% · KG Explorer ${kgRetI}% in ${fmtMY(latestRetMonthI)}`,
     implication:
       "RUI's high return rate reflects tissue registration as a professional recurring task. KG Explorer building from near-zero to meaningful return rates in months is strong. Invest in bookmarking, sharing, and keyboard shortcuts to deepen these habits.",
@@ -540,10 +560,10 @@ const insights = [
     color: "border-l-orange-400",
     dot: "bg-orange-400",
     tag: "Engagement",
-    title: "Engagement is bimodal — users either bounce immediately or go very deep",
+    title: `Engagement has a long tail — ${bouncePct}% bounce, but ${deep11Pct}% of sessions go 11+ events deep`,
     metric: `${bouncePct}% single-event bounces · ${deep11Pct}% with 11+ events`,
     implication:
-      "Two distinct user archetypes exist. Design for both: add immediate value indicators on first load to hook bouncers, and invest in advanced features for power users who return.",
+      "Casual visitors and power users coexist. Design for both: add immediate value indicators on first load to hook bouncers, and invest in advanced features for power users who return.",
     data: [
       { label: "Single-event bounces",     value: `${singleBounce.toLocaleString()} (${bouncePct}%)` },
       { label: "Sessions with 11+ events", value: `${deep11.toLocaleString()} (${deep11Pct}%)`        },
@@ -555,7 +575,7 @@ const insights = [
     color: "border-l-rose-400",
     dot: "bg-rose-400",
     tag: "Global Reach",
-    title: "Asia-Pacific accounts for nearly 1 in 4 visits",
+    title: "Asia-Pacific accounts for nearly 1 in 3 visits",
     metric: `${apacVisits.toLocaleString()} visits (${apacPct}%) from Asia-Pacific`,
     implication:
       "Asia-Pacific is the #2 market by region. Ensure HRA tools are geographically distributed to minimize latency for Asian users, and consider outreach to HK, SG, and JP institutions.",

@@ -107,6 +107,14 @@ INVALID_SESSION_IDS = {"", "-", "TODO", "null", "None", "nan"}
 INVALID_ANON_IDS = {"", "-", "TODO", "null", "None", "nan"}
 
 
+# Third-party KG Explorer mirror stuck in a History.replaceState SecurityError loop
+# (Oct 12-26, 2026): ~5.2M error events that are not HRA usage. Exclude its error events.
+EXCLUDED_ERROR_REFERER_HOSTS = ["msdc.fudan.edu.cn"]
+EXCLUDE_MIRROR_ERRORS_SQL = " AND ".join(
+    f"NOT coalesce(site = 'Events' AND query['event'] = 'error' AND cs_referer LIKE 'https://{h}%', false)"
+    for h in EXCLUDED_ERROR_REFERER_HOSTS
+)
+
 def ts_utc() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
@@ -1253,7 +1261,7 @@ def run_pipeline(parquet_path: Path, output_dir: Path, forecast_horizon: int) ->
 
     # Deduplicate on load — CloudFront log delivery can produce exact dupes
     raw = con.execute(f"SELECT count(*) FROM read_parquet('{parquet_path}')").fetchone()[0]
-    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet_path}')")
+    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet_path}') WHERE {EXCLUDE_MIRROR_ERRORS_SQL}")
     deduped = con.execute("SELECT count(*) FROM logs").fetchone()[0]
     if raw - deduped > 0:
         print(f"⚠ Removed {raw - deduped:,} duplicate rows ({(raw-deduped)/raw*100:.2f}%)")
