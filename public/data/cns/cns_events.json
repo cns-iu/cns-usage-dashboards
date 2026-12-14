@@ -1,15 +1,126 @@
 [
   {
+    "slug": "gdsjj89u3gtizxb7w96je",
+    "title": "Whole Person Physiome 2nd Annual Data Jamboree",
+    "type": "workshop",
+    "location": {
+      "venue": "IU Capital Campus",
+      "street": "1619 Massachusetts Ave NW",
+      "city": "Washington",
+      "state": "DC",
+      "postcode": "20036",
+      "country": ""
+    },
+    "date_start": "2027-06-23",
+    "date_end": "2027-06-24",
+    "link": "https://www.wholepersonphysiome.org/events#wpp-data-jamboree-2027-06-23"
+  },
+  {
+    "slug": "3axfe56qx8r5g0ihs2rtg",
+    "title": "Human Reference Atlas, Human Phenotype Ontology, Whole Person Physiome, and Other EU Efforts Hackathon",
+    "type": "workshop",
+    "location": {
+      "venue": "Berlin Institute of Health",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    "date_start": "2027-05-10",
+    "date_end": "2027-05-12",
+    "link": "https://cns-iu.github.io/workshops/2027-05-10_hra_hackathon/"
+  },
+  {
+    "slug": "dv5zimsmm8pl6yce1t1yl",
+    "title": "Hackathon",
+    "type": "workshop",
+    "location": {
+      "city": "Bloomington",
+      "state": "IN",
+      "postcode": "47408",
+      "venue": "Indiana University, Luddy School of Informatics, Computing, and Engineering"
+    },
+    "date_start": "2027-03-08",
+    "date_end": "2027-03-12",
+    "link": ""
+  },
+  {
+    "slug": "osytm36f95rkqfnh59lf1",
+    "title": "Data Visualization",
+    "type": "exhibit",
+    "location": {
+      "venue": "Mies van der Rohe Building, Eskenazi Museum of Art, Swain Hall, Fine Arts Building Indiana University",
+      "city": "Bloomington",
+      "state": "IN"
+    },
+    "date_start": "2027-01-16",
+    "date_end": "2027-01-16",
+    "link": "https://eskenazi.indiana.edu/events/special-events/upcoming/2027-01-15-math-medium-symposium.html"
+  },
+  {
+    "slug": "6u0wnldpl55ta08obip8p",
+    "title": "Generating the Human Reference Atlas KG",
+    "type": "presentation",
+    "location": {
+      "venue": "LinkML Symposium",
+      "street": "Virtual"
+    },
+    "date_start": "2026-12-02",
+    "date_end": "2026-12-02",
+    "link": "https://linkml.io/linkml/get-involved/symposium-2026-schedule.html"
+  },
+  {
     "slug": "eakzd74wpcyxiukh4f0mk",
     "title": "Slush 2026",
     "type": "conference",
     "location": {
       "city": "Helsinki",
-      "country": "Finland"
+      "country": "Finland",
+      "venue": "Messukeskus Helsinki, Expo and Convention Centre",
+      "street": "Messuaukio 1",
+      "state": "Uusimaa",
+      "postcode": "00520"
     },
     "date_start": "2026-11-18",
     "date_end": "2026-11-19",
     "link": "https://slush.org/"
+  },
+  {
+    "slug": "a47gf9pwehca6eriagznv",
+    "title": "Benchmarking the Analyzation and Visualization of Single Cell RNA Sequencing Data",
+    "type": "presentation",
+    "location": {
+      "venue": "IEEE VIS2026",
+      "city": "Boston",
+      "state": "MA"
+    },
+    "date_start": "2026-11-10",
+    "date_end": "2026-11-10",
+    "link": ""
+  },
+  {
+    "slug": "j1r0b73u7269eo5oz18k3",
+    "title": "Bridge2AI Fall 2026 All-Hands Meeting & Open House",
+    "type": "conference",
+    "location": {
+      "venue": "Hilton Washington DC/Rockville Hotel and Executive Meeting Center",
+      "street": "1750 Rockville Pike",
+      "city": "Rockville",
+      "postcode": "20852",
+      "state": "MD"
+    },
+    "date_start": "2026-10-20",
+    "date_end": "2026-10-21",
+    "link": "https://web.cvent.com/event/3f4cbe6f-4006-4f79-a2ba-2c4fbf77bae3/summary?environment=P2&i=XYnoPEMYzU2_jZPAKICePQ&locale=en-US"
+  },
+  {
+    "slug": "45nqr395g2knzaff6qy93",
+    "title": "Whole Person Physiome (WPP) Jamboree",
+    "type": "workshop",
+    "location": {
+      "venue": "Virtual"
+    },
+    "date_start": "2026-08-24",
+    "date_end": "2026-08-25",
+    "link": "https://www.wholepersonphysiome.org/events#wpp-jamboree-2026-08-24"
   },
   {
     "slug": "kf03bd6kp1p9aaf12j6sh",
@@ -18,43 +129,128 @@
     "location": {
       "venue": "Luddy School for Informatics, Computing, and Engineering",
       "city": "Bloomington",
-      "state": "IN"
+      "state": "Indiana",
+      "country": "USA",
+      "street": "700 N Woodlawn Ave",
+      "postcode": "47408"
     },
     "date_start": "2026-08-03",
     "date_end": "2026-08-05",
     "link": "https://cns-iu.github.io/workshops/2026-08-03_hra_hackathon/"
   },
   {
+    "slug": "87uu580p8u5kon7glx335",
+    "title": "Spatial Maps as Exploration Tools: Emerging VR Platforms for 3D Tissue Microenvironments",
+    "type": "presentation",
+    "location": {
+      "venue": "Invited Early-Stage Investigator Talk at Spatial Biology",
+      "city": "Rockville",
+      "state": "MD"
+    },
+    "date_start": "2026-06-16",
+    "date_end": "2026-06-17",
+    "link": ""
+  },
+  {
+    "slug": "7y5qlkqortcjk9ua51287",
+    "title": "Last HuBMAP Hurrah Slide Show",
+    "type": "presentation",
+    "location": {
+      "venue": "Last HuBMAP Annual Meeting",
+      "city": "Rockville",
+      "state": "MD"
+    },
+    "date_start": "2026-06-15",
+    "date_end": "2026-06-15",
+    "link": ""
+  },
+  {
+    "slug": "92e1n98cq691yt77iu2iq",
+    "title": "Amatria Tour for Pankaj Gupta (3:45-4:15pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy School of Informatics, Computing, and Engineering, 4th floor",
+      "street": "700 N Woodlawn Ave",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "47408",
+      "country": "USA"
+    },
+    "date_start": "2026-06-11",
+    "date_end": "2026-06-11",
+    "link": ""
+  },
+  {
+    "slug": "op16u9lmbvbbx3c2dwvrd",
+    "title": "Mapping the Human Reference Atlas in 3D",
+    "type": "presentation",
+    "location": {
+      "venue": "NetSci 2026",
+      "city": "Boston",
+      "state": "MA"
+    },
+    "date_start": "2026-06-10",
+    "date_end": "2026-06-10",
+    "link": ""
+  },
+  {
+    "slug": "dsz9c5v77jyfwarwejo5c",
+    "title": "Endothelial Cell Environments Across Organs in Spatially Resolved Omics Data",
+    "type": "presentation",
+    "location": {
+      "venue": "SBHD 2026 Northeastern University",
+      "street": "805 Columbus Ave",
+      "city": " Boston",
+      "state": "MA"
+    },
+    "date_start": "2026-06-08",
+    "date_end": "2026-06-08",
+    "link": ""
+  },
+  {
     "slug": "ev-899",
-    "title": "Aegean Conferences: 16th International Conference on Genomics and Systems Biology of Human Disease and Aging",
+    "title": "16th International Conference on Genomics and Systems Biology of Human Disease and Aging",
     "type": "conference",
     "location": {
-      "city": "Crete",
+      "city": "Sissi, Crete",
       "postcode": "",
-      "country": "Greece"
+      "country": "Greece",
+      "state": " Lasithi",
+      "venue": "Kalimera Kriti Conference Center"
     },
     "date_start": "2026-05-07",
     "date_end": "2026-05-12",
-    "link": "event5.6.2026.png"
+    "link": "https://aegeanconferences.org/conferences/201"
   },
   {
     "slug": "lourtd5f31xocxs11g5qh",
-    "title": "Amatria's 8th Birthday Party",
+    "title": "Amatria's 8th Birthday Party (10:00-11:00am)",
     "type": "celebration",
     "location": {
-      "raw": "Bloomington, Indiana, USA",
-      "venue": "Luddy School of Informatics, Computing, and Engineering"
+      "raw": "",
+      "venue": "Luddy School of Informatics, Computing, and Engineering, 4th floor",
+      "street": "700 N Woodlawn Ave",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "47408",
+      "country": "USA"
     },
     "date_start": "2026-04-17",
     "date_end": "2026-04-17",
-    "link": "https://cns.iu.edu/amatria#8th-birthday-party"
+    "link": "amatria-8th.pdf"
   },
   {
     "slug": "oefo7c9sis21usrvv8ppr",
     "title": "Luddy TechFest: Step Inside the Human Body: A VR Organ Exploration",
     "type": "other",
     "location": {
-      "raw": "Bloomington, Indiana, USA"
+      "raw": "",
+      "venue": "Luddy School of Informatics, Computing, and Engineering",
+      "street": "700 N Woodlawn Ave",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "47408",
+      "country": "USA"
     },
     "date_start": "2026-04-11",
     "date_end": "None",
@@ -64,27 +260,37 @@
     "slug": "amaubkc1zrykmeqxlwuc3",
     "title": "News from IU: 5-Star Linked Open Data for Cell Type Populations and Digital Objects from the Human Reference Atlas via the HRA Knowledge Graph",
     "type": "presentation",
-    "location": "",
+    "location": {
+      "venue": "Cellular Senescence Network (SenNet) SciTech Webinar Series. Virtual"
+    },
     "date_start": "2026-03-25",
     "date_end": "2026-03-25",
-    "link": "https://sennetconsortium.org/"
+    "link": "2026.03.25-sennet-scitech-talk.pdf"
   },
   {
     "slug": "5ofi4bekza90uyi6pbkuu",
     "title": "3D Human Reference Body: Multiscale Exploration and Visualization of Biomolecular Data in Virtual Reality",
     "type": "presentation",
     "location": {
-      "raw": "The Common Fund Data Ecosystem (CFDE) Spring 2026 Meeting"
+      "raw": "",
+      "venue": "The Common Fund Data Ecosystem (CFDE) Spring 2026 Meeting at the Bethesda North Marriott Hotel & Conference Center",
+      "street": "5701 Marinelli Rd",
+      "city": "Rockville",
+      "state": "Maryland",
+      "postcode": "20852",
+      "country": "USA"
     },
     "date_start": "2026-03-24",
-    "date_end": "2026-03-25",
-    "link": null
+    "date_end": "2026-03-24",
+    "link": "3d-human-reference-body_-multiscale-exploration-and-visualization-of-biomolecular-data-in-virtual-reality.pdf"
   },
   {
     "slug": "j38sq6uu3v9haber69mq8",
     "title": "Interactive Data Visualizations of Science and Technology Evolution",
     "type": "presentation",
-    "location": "",
+    "location": {
+      "venue": " Institute for Analytical Sociology Seminar. Virtual"
+    },
     "date_start": "2026-03-12",
     "date_end": "2026-03-12",
     "link": "https://www.youtube.com/watch?v=sPuNan7bsUM"
@@ -111,8 +317,8 @@
       "city": "Saarland",
       "country": "Germany"
     },
-    "date_start": "2026-03-01",
-    "date_end": "2026-03-06",
+    "date_start": "2026-03-02",
+    "date_end": "2026-03-02",
     "link": "https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/26101"
   },
   {
@@ -120,33 +326,36 @@
     "title": "SenNet RUI Registration Demo",
     "type": "presentation",
     "location": {
-      "venue": "SenNet Data Coordination Working"
+      "venue": "SenNet Data Coordination Working Group"
     },
     "date_start": "2026-02-20",
     "date_end": "2026-02-20",
     "link": null
   },
   {
-    "slug": "amoezmwszre7k1wa0wcvq",
-    "title": "Multiscale VR Exploration of the 3D Human Reference Atlas Provides Novel Insights into Health, Aging, and Disease",
-    "type": "presentation",
-    "location": "",
-    "date_start": "2026-02-20",
-    "date_end": "2026-02-20",
-    "link": "https://sennetconsortium.org/"
-  },
-  {
     "slug": "l0yop7bh8sr4eb6dd5xpk",
     "title": "Visualizing Multiscale Complex Systems",
     "type": "presentation",
     "location": {
-      "venue": "Luddy School of Informatics, Computing, and Engineering",
+      "venue": "Luddy Research Symposium",
       "city": "Bloomington",
-      "state": "IN"
+      "state": "Indiana",
+      "postcode": "47408",
+      "country": "USA",
+      "street": "Luddy School of Informatics, Computing, and Engineering"
     },
     "date_start": "2026-02-20",
     "date_end": "2026-02-20",
     "link": "luddy-research-symposium.pdf"
+  },
+  {
+    "slug": "amoezmwszre7k1wa0wcvq",
+    "title": "Multiscale VR Exploration of the 3D Human Reference Atlas Provides Novel Insights into Health, Aging, and Disease",
+    "type": "presentation",
+    "location": "",
+    "date_start": "2026-02-18",
+    "date_end": "2026-02-18",
+    "link": "https://sennetconsortium.org/"
   },
   {
     "slug": "0pqnsxmzqtws06xc6t0rr",
@@ -155,7 +364,8 @@
     "location": {
       "venue": "Arizona State University",
       "city": "Tempe",
-      "state": "AZ"
+      "state": "Arizona",
+      "postcode": "USA"
     },
     "date_start": "2026-02-04",
     "date_end": "2026-02-04",
@@ -166,13 +376,16 @@
     "title": "Constructing and Exploring Data Visualizations of Complex Systems",
     "type": "presentation",
     "location": {
-      "venue": "Arizona State University",
+      "venue": "School of Complex Adaptive Systems, Arizona State University, Engineering Center A (ECA) 100",
       "city": "Tempe",
-      "state": "AZ"
+      "state": "Arizona",
+      "street": "1031 Palm Walk",
+      "postcode": "85281",
+      "country": "USA"
     },
     "date_start": "2026-02-04",
     "date_end": "2026-02-04",
-    "link": "https://asuevents.asu.edu/event/making-sense-complexity-katy-borner-constructing-and-exploring-data-visualizations-complex"
+    "link": "asu02042026.pdf"
   },
   {
     "slug": "ev-898",
@@ -184,6 +397,22 @@
     "date_start": "2025-06-02",
     "date_end": "2025-06-02",
     "link": "https://netsci2025.github.io/"
+  },
+  {
+    "slug": "gu52hyygk4sjepob8229l",
+    "title": "Amatria 7th Birthday Celebration (10:00am–11:00am)",
+    "type": "celebration",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
+    },
+    "date_start": "2025-04-18",
+    "date_end": "2025-04-18",
+    "link": "https://cns-iu.github.io/workshops/2025-04-18-20y-cns/assets/amatria7th.pdf"
   },
   {
     "slug": "np1af0umizu0zrrjj6v44",
@@ -231,6 +460,22 @@
     "link": null
   },
   {
+    "slug": "75vsssv58hcbdwyhh8nq1",
+    "title": "Amatria Tour for IU Trustees (11:30am-12:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
+    },
+    "date_start": "2024-12-19",
+    "date_end": "2024-12-19",
+    "link": ""
+  },
+  {
     "slug": "ev-893",
     "title": "Network Science Society Colloquium",
     "type": "other",
@@ -269,7 +514,13 @@
     "title": "Visualizing Complexity Science Workshop 2024",
     "type": "workshop",
     "location": {
-      "raw": "Vienna, Austria"
+      "raw": "",
+      "venue": "Complexity Science Hub",
+      "city": "Vienna",
+      "country": "Austria",
+      "street": "Metternichgasse 8",
+      "state": "",
+      "postcode": "1030"
     },
     "date_start": "2024-08-26",
     "date_end": "2024-08-30",
@@ -316,6 +567,21 @@
     "date_start": "2024-07-18",
     "date_end": "2024-07-18",
     "link": "https://analytixindiana.com/event/data-visualization-2/"
+  },
+  {
+    "slug": "ogvtset6j7mbthptzexn8",
+    "title": "Amatria Tour for IU Alumni",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2024-06-21",
+    "date_end": "2024-06-21",
+    "link": ""
   },
   {
     "slug": "ev-888",
@@ -378,18 +644,27 @@
     "title": "American Urology Association Basic Sciences Symposium",
     "type": "conference",
     "location": {
-      "raw": "San Antonio, TX"
+      "raw": "",
+      "city": "San Antonio",
+      "state": "Texas",
+      "country": "USA"
     },
     "date_start": "2024-05-03",
     "date_end": "2024-05-06",
-    "link": "https://www.auanet.org/AUA2024"
+    "link": "https://www.youtube.com/watch?v=NOT26nGa_T4"
   },
   {
     "slug": "275k0re5jxjbhui8cvxm0",
     "title": "Amatria's 6th Birthday Celebration",
-    "type": "other",
+    "type": "celebration",
     "location": {
-      "raw": "Indiana University, Bloomington, IN"
+      "raw": "",
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
     },
     "date_start": "2024-04-11",
     "date_end": "None",
@@ -418,7 +693,11 @@
     "title": "IU School of Optometry HRA Organ Gallery Demo",
     "type": "meeting",
     "location": {
-      "raw": "Bloomington, Indiana, 47405"
+      "raw": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "47405",
+      "country": "USA"
     },
     "date_start": "2023-12-01",
     "date_end": "2023-12-01",
@@ -434,6 +713,20 @@
     "date_start": "2023-10-18",
     "date_end": "2023-10-19",
     "link": null
+  },
+  {
+    "slug": "lywo0eyx329b20sythww5",
+    "title": "Amatria Tour for attendees of the ISSI Conference 2023",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "state": "Indiana",
+      "city": "Bloomington",
+      "country": "USA"
+    },
+    "date_start": "2023-07-05",
+    "date_end": "2023-07-05",
+    "link": "https://cns-iu.github.io/workshops/2023-07-02_issi/"
   },
   {
     "slug": "ev-746",
@@ -535,6 +828,19 @@
     "link": "https://www.navsea.navy.mil/Media/News/"
   },
   {
+    "slug": "5y6ko79cu0umhe64zafhp",
+    "title": "Science Fest (9:00am-3:00pm)",
+    "type": "other",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-10-22",
+    "date_end": "2022-10-22",
+    "link": ""
+  },
+  {
     "slug": "ev-866",
     "title": "dkNET Webinar",
     "type": "meeting",
@@ -557,6 +863,20 @@
     "link": "https://www.anatomy.org/AAA/AAA/Meetings-Events/Regional-Meeting-2022.aspx"
   },
   {
+    "slug": "5lxyayhm5axbvt15az9v6",
+    "title": "Amatria tour for Campus Visit for Purdue Polytechnic High School Students (12:40pm-1:10pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-10-05",
+    "date_end": "2022-10-05",
+    "link": ""
+  },
+  {
     "slug": "ev-831",
     "title": "Common Fund Data Ecosystem (CFDE) October Cross-Pollination Event",
     "type": "meeting",
@@ -566,6 +886,20 @@
     "date_start": "2022-10-04",
     "date_end": "2022-10-04",
     "link": "https://www.nih-cfde.org/"
+  },
+  {
+    "slug": "1gh62kv33iq0xxvgpd1v4",
+    "title": "IU Bloomington Tech Petting Zoo (11:00am-2:00pm)",
+    "type": "other",
+    "location": {
+      "venue": "Indiana Memorial Union",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-09-29",
+    "date_end": "2022-09-29",
+    "link": "https://depi.iu.edu/events/tech-petting-zoo/index.html"
   },
   {
     "slug": "ev-832",
@@ -623,11 +957,29 @@
     "link": "https://www.oxfordglobal.co.uk/spatial-biology-us/"
   },
   {
+    "slug": "24lksxkflzi029hq7l7sm",
+    "title": "Makevention (10:00am-4:00pm)",
+    "type": "other",
+    "location": {
+      "venue": "Monroe Convention Center",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-08-27",
+    "date_end": "2022-08-27",
+    "link": "https://makevention.org/"
+  },
+  {
     "slug": "ev-834",
     "title": "HuBMAP Steering Committee Meeting",
     "type": "meeting",
     "location": {
-      "raw": "Bethesda, MD (Virtual Event)"
+      "raw": "",
+      "venue": "Virtual",
+      "city": "Bethesda",
+      "state": "Maryland",
+      "country": "USA"
     },
     "date_start": "2022-08-01",
     "date_end": "2022-08-01",
@@ -654,6 +1006,20 @@
     "date_start": "2022-07-20",
     "date_end": "2022-07-23",
     "link": "https://meetings.ami.org/2022/"
+  },
+  {
+    "slug": "1aru7ycw42edrse5zewap",
+    "title": "Amatria tour for Research Experiences for Undergraduates (3:45pm-4:15pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-06-21",
+    "date_end": "2022-06-21",
+    "link": "https://photos.app.goo.gl/vkPSyjiZVr7zJQjb9"
   },
   {
     "slug": "ev-840",
@@ -755,6 +1121,34 @@
     "link": "https://beta.nsf.gov/funding/initiatives/convergence-accelerator"
   },
   {
+    "slug": "5h60u53onne3bzxngothq",
+    "title": "Amatria 4th Birthday Celebration (9:00am-10:00am)",
+    "type": "celebration",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-04-11",
+    "date_end": "2022-04-11",
+    "link": "https://photos.app.goo.gl/FrRYoCyxFniP5NVC8"
+  },
+  {
+    "slug": "1tsb31n2v2slhl0vsrsxe",
+    "title": "First Thursday Festival (5:00pm-8:00pm)",
+    "type": "other",
+    "location": {
+      "venue": "IU Auditorium",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2022-04-07",
+    "date_end": "2022-04-07",
+    "link": "https://photos.app.goo.gl/8hYCF2DQzCUuSFff7"
+  },
+  {
     "slug": "ev-850",
     "title": "American Association for Anatomy (AAA) Annual Meeting at Experimental Biology (EB) 2022",
     "type": "meeting",
@@ -821,6 +1215,19 @@
     "link": "http://bulletin.du.edu/graduate/coursedescriptions/comp/"
   },
   {
+    "slug": "60w0f29p3sqbe1x59mon0",
+    "title": "First Thursday Festival (4:00pm-7:00pm)",
+    "type": "other",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-11-04",
+    "date_end": "2021-11-04",
+    "link": "https://photos.app.goo.gl/64Td9XK8R9V4w29s8"
+  },
+  {
     "slug": "ev-855",
     "title": "Boston Lymphatic Symposium's NIH Clinical Pre-Conference",
     "type": "conference",
@@ -830,6 +1237,20 @@
     "date_start": "2021-11-04",
     "date_end": "2021-11-04",
     "link": "https://bostonlymphaticsymposium.org/pre-symposium/"
+  },
+  {
+    "slug": "40ok174v0v88rlnw8if0j",
+    "title": "Amatria tour for Center of Excellence for Women & Technology’s affiliate students",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-10-27",
+    "date_end": "2021-10-27",
+    "link": "https://photos.app.goo.gl/ka1VJ5MHsDzwunM46"
   },
   {
     "slug": "ev-856",
@@ -852,6 +1273,19 @@
     "date_start": "2021-10-10",
     "date_end": "2021-10-15",
     "link": "https://www.dimensionmill.org/innovation-week/"
+  },
+  {
+    "slug": "2wv4ic2pe1hyyzk5onlc3",
+    "title": "First Thursday Festival (5:00pm-8:00pm)",
+    "type": "other",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-10-07",
+    "date_end": "2021-10-07",
+    "link": "https://photos.app.goo.gl/V5pYEMAKfVoouoFK7"
   },
   {
     "slug": "ev-858",
@@ -898,6 +1332,19 @@
     "link": "http://sti2020.org/index.php"
   },
   {
+    "slug": "2wh4siuh7el0bljzlbwiu",
+    "title": "First Thursday Festival (5:00pm-8:00pm)",
+    "type": "other",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-09-02",
+    "date_end": "2021-09-02",
+    "link": "https://photos.app.goo.gl/6bkQJpAUom892KfbA"
+  },
+  {
     "slug": "ev-862",
     "title": "North American Vasculature Biology Organization (NAVBO) Special Workshop",
     "type": "workshop",
@@ -907,6 +1354,48 @@
     "date_start": "2021-08-31",
     "date_end": "2021-08-31",
     "link": "https://cns-iu.github.io/workshops/2021-08-31_navbo/"
+  },
+  {
+    "slug": "5nggpc6kyq17hdf69oslr",
+    "title": "Makevention (10:00am-4:00pm)",
+    "type": "other",
+    "location": {
+      "venue": "Bloomington Convention Center",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-08-28",
+    "date_end": "2021-08-28",
+    "link": "https://makevention.org/"
+  },
+  {
+    "slug": "2djfinx83d2th7ofvjict",
+    "title": "Amatria tour for New Data Science Master students",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-08-16",
+    "date_end": "2021-08-16",
+    "link": "https://photos.app.goo.gl/sTUnNhZ4kUEcVZcu9"
+  },
+  {
+    "slug": "gakg7ufo18obvqh8ajoxa",
+    "title": "Amatria tour for Division of Student Affairs (1:45pm-2:30pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2021-08-11",
+    "date_end": "2021-08-11",
+    "link": "https://photos.app.goo.gl/cqsK8u2RwSZTbm5F6"
   },
   {
     "slug": "ev-797",
@@ -1039,6 +1528,15 @@
     "date_start": "2021-04-14",
     "date_end": "2021-04-16",
     "link": "https://www.oxfordglobal.co.uk/spatial-biology-online/"
+  },
+  {
+    "slug": "3ho86xad6fkqvtfo8vdpq",
+    "title": "Amatria 3rd Birthday Celebration (9:00am-10:00am)",
+    "type": "celebration",
+    "location": "",
+    "date_start": "2021-04-12",
+    "date_end": "2021-04-12",
+    "link": "https://www.youtube.com/watch?v=fR0GdoUimL0"
   },
   {
     "slug": "ev-793",
@@ -1633,6 +2131,48 @@
     "link": "https://www.kpmp.org/about-kpmp"
   },
   {
+    "slug": "14azgs7hfywgp28prghm8",
+    "title": "Amatria tour for Data Science Online students (2:30pm-3:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2020-02-28",
+    "date_end": "2020-02-28",
+    "link": ""
+  },
+  {
+    "slug": "cmi2blo4siuzdtvhbd2zl",
+    "title": "Amatria tour for Eskenazi visitors",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2020-02-26",
+    "date_end": "2020-02-26",
+    "link": ""
+  },
+  {
+    "slug": "3j24a19it3uwxu68vn56b",
+    "title": "IU ERI talk/Eric Mathis (LASG)",
+    "type": "presentation",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2020-02-07",
+    "date_end": "2020-02-07",
+    "link": ""
+  },
+  {
     "slug": "ev-760",
     "title": "Knowledge Network Talk, The Boeing Company (webcast from Bloomington, IN)",
     "type": "other",
@@ -1653,6 +2193,20 @@
     "date_start": "2020-01-20",
     "date_end": "2020-01-23",
     "link": "https://netscix2020tokyo.github.io/"
+  },
+  {
+    "slug": "4ltjs1rrcfc71955inrar",
+    "title": "Andrew Maple Amatria 360 photo shoot",
+    "type": "other",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-12-04",
+    "date_end": "2019-12-04",
+    "link": ""
   },
   {
     "slug": "ev-756",
@@ -1697,6 +2251,20 @@
     "link": "https://www.evaluationconference.org/p/cm/ld/fid=705"
   },
   {
+    "slug": "557nwjvkycat0bm9pgl1k",
+    "title": "Amatria tour for Harmony School and Dean Raj",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-11-08",
+    "date_end": "2019-11-08",
+    "link": ""
+  },
+  {
     "slug": "ev-754",
     "title": "15th International Conference on Webometrics, Informetrics and Scientometrics (WIS) & 20th COLLNET Meeting",
     "type": "conference",
@@ -1708,6 +2276,34 @@
     "link": "http://collnet2019.dlut.edu.cn/meeting/index_en.asp?id=2676"
   },
   {
+    "slug": "5hs7wbcpv6bl8xfgo912n",
+    "title": "Amatria tour for Women's Colloquium",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-10-25",
+    "date_end": "2019-10-25",
+    "link": ""
+  },
+  {
+    "slug": "chm0e4oaxn5i8sib4kb3x",
+    "title": "Amatria tour with Colloquium for Women of IU event",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-10-25",
+    "date_end": "2019-10-25",
+    "link": ""
+  },
+  {
     "slug": "ev-753",
     "title": "IEEE VIS 2019",
     "type": "conference",
@@ -1717,6 +2313,20 @@
     "date_start": "2019-10-20",
     "date_end": "2019-10-25",
     "link": "http://ieeevis.org/year/2019/welcome"
+  },
+  {
+    "slug": "178ci0811y6a4beyh0jbe",
+    "title": "Assembling Fascinators Workshop",
+    "type": "workshop",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-10-07",
+    "date_end": "2019-10-07",
+    "link": ""
   },
   {
     "slug": "ev-769",
@@ -1763,6 +2373,20 @@
     "link": "http://www.sussex.ac.uk/spru/newsandevents/events/emaee2019"
   },
   {
+    "slug": "4954jmsehvaj3avv5uucm",
+    "title": "Amatria Tour with Governor Eric Holcomb, IU President McRobbie and Dean Raj",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-06-28",
+    "date_end": "2019-06-28",
+    "link": ""
+  },
+  {
     "slug": "ev-745",
     "title": "HuBMAP CCF WS at Harvard Medical School",
     "type": "workshop",
@@ -1772,6 +2396,34 @@
     "date_start": "2019-06-27",
     "date_end": "None",
     "link": null
+  },
+  {
+    "slug": "4nv6n7bv3ak9iuk7mme4m",
+    "title": "Amatria tour for summer camp participants",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-06-20",
+    "date_end": "2019-06-20",
+    "link": ""
+  },
+  {
+    "slug": "5kqgi9e2nln2y7mg3lyxo",
+    "title": "Amatria tour for CRANE/WestGate",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-05-28",
+    "date_end": "2019-05-28",
+    "link": ""
   },
   {
     "slug": "ev-743",
@@ -1794,6 +2446,48 @@
     "link": "https://www.exploratorium.edu/visualise"
   },
   {
+    "slug": "2sakz28155eqaoh2prtmb",
+    "title": "Amatria tour for Project School tour (10:00am-10:45am)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-05-03",
+    "date_end": "2019-05-03",
+    "link": ""
+  },
+  {
+    "slug": "4pf6o9zn1vi54uhkidp2e",
+    "title": "Amatria tour for Project School with Alexis Caudell",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-05-03",
+    "date_end": "2019-05-03",
+    "link": ""
+  },
+  {
+    "slug": "6d9pj55zyu8oi3e0rfa0a",
+    "title": "Amatria + Tavola tour for IOTW reception",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-04-26",
+    "date_end": "2019-04-26",
+    "link": ""
+  },
+  {
     "slug": "ev-742",
     "title": "Internet of Things Wearables in Motion Symposium",
     "type": "conference",
@@ -1803,6 +2497,62 @@
     "date_start": "2019-04-25",
     "date_end": "2019-04-26",
     "link": "https://iotw.cns.iu.edu/"
+  },
+  {
+    "slug": "5zk5dx5cyirs66fejvd6q",
+    "title": "Amatria 1st Birthday Celebration! (3:00pm-5:00pm)",
+    "type": "celebration",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-04-11",
+    "date_end": "2019-04-11",
+    "link": ""
+  },
+  {
+    "slug": "2etbwwyqe1kfey8e1ano0",
+    "title": "Amatria tour for Intelligent Systems Engineering (ISE) job candidate (1:45pm-2:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-04-02",
+    "date_end": "2019-04-02",
+    "link": ""
+  },
+  {
+    "slug": "5y4vyjucerszgvd0of6iw",
+    "title": "Amatria tour for Intelligent Systems Engineering (ISE) job candidate (1:45pm-2:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-03-25",
+    "date_end": "2019-03-25",
+    "link": ""
+  },
+  {
+    "slug": "32cd861vwg6saafxzr560",
+    "title": "Amatria Public Tour (12:00pm-1:00pm and 4:00pm-5:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-03-21",
+    "date_end": "2019-03-21",
+    "link": ""
   },
   {
     "slug": "ev-725",
@@ -1924,6 +2674,34 @@
     "link": "http://www.ibs-laubusch.de/de/veranstaltungen/ibsws/edition-2019/mc/programm/"
   },
   {
+    "slug": "5catnnv80thn9anbrpmof",
+    "title": "MLK Dendrite Workshop (11:00am-2:00pm)",
+    "type": "workshop",
+    "location": {
+      "venue": "SICE LLC Innovative Space, Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-01-21",
+    "date_end": "2019-01-21",
+    "link": "https://photos.app.goo.gl/qSuNtpPBrcjYdsi88"
+  },
+  {
+    "slug": "18mg0eo4r68e7y1414oxs",
+    "title": "Meditation under Amatria with Philip Beesley, David Ebbinghouse, and Bo Choi (11:00am-11:30am)",
+    "type": "other",
+    "location": {
+      "venue": "SICE LLC Innovative Space, Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2019-01-04",
+    "date_end": "2019-01-04",
+    "link": "https://photos.app.goo.gl/2YDuqHpiByXfyhgh7"
+  },
+  {
     "slug": "ev-749",
     "title": "2019 Gordon Research Conference on Computer Aided Drug Design",
     "type": "conference",
@@ -1977,6 +2755,20 @@
     "date_start": "2018-12-14",
     "date_end": "None",
     "link": "https://www.rebuildingakidney.org/"
+  },
+  {
+    "slug": "hmrybmrd51g1s9ibtsdl6",
+    "title": "Amatria Public Tour (4:00pm–5:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-12-10",
+    "date_end": "2018-12-10",
+    "link": ""
   },
   {
     "slug": "ev-721",
@@ -2045,6 +2837,20 @@
     "link": "https://cns.iu.edu/amatria.html"
   },
   {
+    "slug": "78mh47xl2z55sny8f64ie",
+    "title": "Opportunities for Undergraduate Research in Computer Science (OurCS) Workshop",
+    "type": "workshop",
+    "location": {
+      "city": "Bloomington",
+      "venue": "Indiana University",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-10-26",
+    "date_end": "2018-10-28",
+    "link": "https://wayback.archive-it.org/219/20250506203959/https://helloresearch.luddy.indiana.edu/"
+  },
+  {
     "slug": "ev-732",
     "title": "OurCS Event at Indiana University",
     "type": "conference",
@@ -2054,6 +2860,20 @@
     "date_start": "2018-10-26",
     "date_end": "2018-10-28",
     "link": "http://helloresearch.sice.indiana.edu/"
+  },
+  {
+    "slug": "2pvybkkid9mayctwmtzux",
+    "title": "Indiana University Foundation Board of Director’s Welcome Reception",
+    "type": "other",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-10-10",
+    "date_end": "2018-10-10",
+    "link": ""
   },
   {
     "slug": "ev-717",
@@ -2133,6 +2953,21 @@
     "link": "https://www.sice.indiana.edu/graduate/courses/index.html?number=e500&department=ISE"
   },
   {
+    "slug": "pk0pnjmbkptonq5p3gruz",
+    "title": "Amatria Public Tour (4:00pm–5:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "postcode": "",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-09-10",
+    "date_end": "2018-09-10",
+    "link": ""
+  },
+  {
     "slug": "ev-711",
     "title": "Round-Table Conversation on Innovative Thinking",
     "type": "conference",
@@ -2155,6 +2990,20 @@
     "link": "https://music.indiana.edu/"
   },
   {
+    "slug": "kgv255an8qd2uofr9i1sr",
+    "title": "Makevention 2018",
+    "type": "conference",
+    "location": {
+      "venue": "Monroe Convention Center",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-08-25",
+    "date_end": "2018-08-25",
+    "link": "http://makevention.org/"
+  },
+  {
     "slug": "ev-710",
     "title": "Precision Health Initiative SICE Meeting",
     "type": "workshop",
@@ -2175,6 +3024,20 @@
     "date_start": "2018-08-13",
     "date_end": "2018-08-13",
     "link": "https://www.sice.indiana.edu/"
+  },
+  {
+    "slug": "2c4ylxo3w2d42f603iggo",
+    "title": "NOAC Dendrite Workshop",
+    "type": "workshop",
+    "location": {
+      "venue": "Luddy Hall",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-08-01",
+    "date_end": "2018-08-01",
+    "link": "https://photos.app.goo.gl/ZfZmyGp5Qyyqjmfn6"
   },
   {
     "slug": "ev-704",
@@ -2221,6 +3084,20 @@
     "link": "http://www.conoscope.de/"
   },
   {
+    "slug": "2u5qxadfyv1rejvorspux",
+    "title": "Amatria Public Tour (2:30pm–3:30pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-06-21",
+    "date_end": "2018-06-21",
+    "link": ""
+  },
+  {
     "slug": "ev-701",
     "title": "Innovation Growth Lab Global Conference",
     "type": "conference",
@@ -2243,6 +3120,76 @@
     "link": "https://www.santafe.edu/events/complexity-educational-ecosystem"
   },
   {
+    "slug": "3poqwoadov91xu64uckgu",
+    "title": "Amatria Public Tour (4:00pm–5:00pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-05-21",
+    "date_end": "2018-05-21",
+    "link": ""
+  },
+  {
+    "slug": "118ebvnsqe8ncmrlkh7oq",
+    "title": "Amatria Reserved Tour (1:30pm)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-05-03",
+    "date_end": "2018-05-03",
+    "link": ""
+  },
+  {
+    "slug": "a5i11miea6j86atmypdhe",
+    "title": "Amatria Reserved Tour (10:30am)",
+    "type": "presentation",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-05-01",
+    "date_end": "2018-05-01",
+    "link": ""
+  },
+  {
+    "slug": "hqxtwhbwgzbnu8jxjw973",
+    "title": "Amatria Reserved Tour (2:00pm)",
+    "type": "presentation",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA",
+      "venue": "Luddy Hall, 4th floor"
+    },
+    "date_start": "2018-04-30",
+    "date_end": "2018-04-30",
+    "link": ""
+  },
+  {
+    "slug": "7hmstch7q448vyikkws5j",
+    "title": "HON-H 241 Dendrite Building Session 2",
+    "type": "workshop",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-04-26",
+    "date_end": "2018-04-26",
+    "link": ""
+  },
+  {
     "slug": "ev-698",
     "title": "Computer Vision Poster Session",
     "type": "workshop",
@@ -2252,6 +3199,35 @@
     "date_start": "2018-04-25",
     "date_end": "2018-04-25",
     "link": "https://www.sice.indiana.edu/graduate/courses/index.html?number=b657&department=CSCI"
+  },
+  {
+    "slug": "i6sraiddnkj35il49vt9m",
+    "title": "Amatria Reserved Tour (12:00pm)",
+    "type": "presentation",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA",
+      "venue": "Luddy Hall, 4th floor"
+    },
+    "date_start": "2018-04-25",
+    "date_end": "2018-04-25",
+    "link": ""
+  },
+  {
+    "slug": "m58rsmu16d3dfjtvmjoea",
+    "title": "HON-H 241 Dendrite Building Session 1",
+    "type": "workshop",
+    "location": {
+      "venue": "Indiana University",
+      "street": "",
+      "state": "Indiana",
+      "city": "Bloomington",
+      "country": "USA"
+    },
+    "date_start": "2018-04-24",
+    "date_end": "2018-04-24",
+    "link": ""
   },
   {
     "slug": "ev-703",
@@ -2285,6 +3261,38 @@
     "date_start": "2018-04-12",
     "date_end": "2018-04-12",
     "link": "https://ssrc.indiana.edu/"
+  },
+  {
+    "slug": "22k9gkebvkvr6dcrwvohl",
+    "title": "Birth of Amatria with 'dad' Philip Beesley and his team",
+    "type": "celebration",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
+    },
+    "date_start": "2018-04-11",
+    "date_end": "2018-04-11",
+    "link": "https://photos.app.goo.gl/EMC1fMeERvsMdJMFA"
+  },
+  {
+    "slug": "e0izefa7gwrluieulf9zs",
+    "title": "VIP Reception before Amatria reveal",
+    "type": "celebration",
+    "location": {
+      "venue": "Luddy Hall, 4th floor",
+      "street": "",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
+    },
+    "date_start": "2018-04-11",
+    "date_end": "2018-04-11",
+    "link": "https://photos.app.goo.gl/MR3FuhQJHeuucok17"
   },
   {
     "slug": "ev-697",
@@ -2344,11 +3352,15 @@
     "title": "CEWIT Summit 2018",
     "type": "conference",
     "location": {
-      "raw": "Bloomington, Indiana"
+      "raw": "",
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
     },
     "date_start": "2018-03-23",
     "date_end": "2018-03-24",
-    "link": "http://www.indiana.edu/~cewit/summit2018/index.html"
+    "link": ""
   },
   {
     "slug": "ev-690",
@@ -2360,6 +3372,20 @@
     "date_start": "2018-03-13",
     "date_end": "2018-03-14",
     "link": "http://www.nasonline.org/programs/sackler-colloquia/completed_colloquia/Cybernetic_Serendipity.html"
+  },
+  {
+    "slug": "4uhalaupn3eh92nemvvef",
+    "title": "Fashion Technology Symposium",
+    "type": "other",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2018-03-02",
+    "date_end": "2018-03-03",
+    "link": ""
   },
   {
     "slug": "ev-691",
@@ -2437,6 +3463,34 @@
     "link": "https://www.nsf.gov/events/event_summ.jsp?cntn_id=244105&org=NSF"
   },
   {
+    "slug": "gpabfawxusyxgyf7v51rv",
+    "title": "ENGR 101 Dendrite Building Session 2",
+    "type": "workshop",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2017-12-07",
+    "date_end": "2017-12-07",
+    "link": ""
+  },
+  {
+    "slug": "f39v5ic199xgip9wk5ufp",
+    "title": "ENGR 101 Dendrite Building Session 1",
+    "type": "workshop",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2017-12-05",
+    "date_end": "2017-12-05",
+    "link": ""
+  },
+  {
     "slug": "ev-680",
     "title": "Modeling and Visualizing Science and Technology Developments Sackler Colloquium",
     "type": "other",
@@ -2446,6 +3500,19 @@
     "date_start": "2017-12-04",
     "date_end": "2017-12-05",
     "link": "http://www.cvent.com/events/modeling-and-visualizing-science-and-technology-developments/event-summary-27b341fc9c0b4852b326d30a5b38c4b9.aspx"
+  },
+  {
+    "slug": "0lahrp0apqgaj4ylghs3u",
+    "title": "Future Technologies Conference (FTC) 2017",
+    "type": "conference",
+    "location": {
+      "state": "British Columbia",
+      "country": "Canada",
+      "city": "Vancouver"
+    },
+    "date_start": "2017-11-29",
+    "date_end": "2017-11-30",
+    "link": "https://saiconference.com/Conferences/FTC2017"
   },
   {
     "slug": "ev-679",
@@ -2468,6 +3535,20 @@
     "date_start": "2017-11-16",
     "date_end": "2017-11-16",
     "link": "https://scws2017.org/"
+  },
+  {
+    "slug": "3ev2y3q9bgtr4awr74muf",
+    "title": "CIS IEEE EnCON 2017",
+    "type": "conference",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2017-11-10",
+    "date_end": "2017-11-11",
+    "link": ""
   },
   {
     "slug": "ev-670",
@@ -2536,6 +3617,29 @@
     "link": null
   },
   {
+    "slug": "hyzbfbk204w9h6zjg4o6t",
+    "title": "Society of Woman Engineers",
+    "type": "other",
+    "location": "",
+    "date_start": "2017-10-26",
+    "date_end": "2017-10-28",
+    "link": ""
+  },
+  {
+    "slug": "mvhw769umuppbp9ul8o3r",
+    "title": "Science Fest 2017",
+    "type": "other",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2017-10-21",
+    "date_end": "2017-10-21",
+    "link": "https://sciencefest.indiana.edu/"
+  },
+  {
     "slug": "ev-674",
     "title": "Data Science Post-Secondary Education Roundtable",
     "type": "conference",
@@ -2580,6 +3684,20 @@
     "link": "2017-borner-issi.pdf"
   },
   {
+    "slug": "737o412mft5omvc2ycl03",
+    "title": "E599 Course in ISE",
+    "type": "other",
+    "location": {
+      "venue": "Indiana University",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "country": "USA"
+    },
+    "date_start": "2017-10-16",
+    "date_end": "2017-10-16",
+    "link": ""
+  },
+  {
     "slug": "ev-671",
     "title": "ISSI 2017",
     "type": "conference",
@@ -2611,6 +3729,29 @@
     "date_start": "2017-10-15",
     "date_end": "2017-10-15",
     "link": "https://www.sice.indiana.edu/graduate/courses/index.html?number=e599&department=ISE"
+  },
+  {
+    "slug": "7v14w1yfrxos0mm3aramh",
+    "title": "NACAC STEM Fair",
+    "type": "conference",
+    "location": "",
+    "date_start": "2017-10-10",
+    "date_end": "2017-10-10",
+    "link": ""
+  },
+  {
+    "slug": "7os5cb0n9l47tpqmtzhjd",
+    "title": "Dendrite Building Session 1",
+    "type": "workshop",
+    "location": {
+      "city": "Bloomington",
+      "state": "Indiana",
+      "postcode": "",
+      "country": "USA"
+    },
+    "date_start": "2017-10-05",
+    "date_end": "2017-10-05",
+    "link": ""
   },
   {
     "slug": "ev-669",
@@ -2683,7 +3824,11 @@
     "title": "Makevention 2017",
     "type": "other",
     "location": {
-      "raw": "BloomingLabs, Bloomington, Indiana, USA"
+      "raw": "BloomingLabs, Bloomington, Indiana, USA",
+      "venue": "BloomingLabs",
+      "state": "Indiana",
+      "city": "Bloomington",
+      "country": "USA"
     },
     "date_start": "2017-08-26",
     "date_end": "None",
@@ -5095,127 +6240,6 @@
     "link": "http://conferences.dce.ufl.edu/vivo/"
   },
   {
-    "slug": "pres-260",
-    "title": "12 Tutorials in 12 Days at NIH: VIVO National Researcher Networking, 11/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-28",
-    "date_end": "2010-07-28",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-11.pdf"
-  },
-  {
-    "slug": "pres-261",
-    "title": "12 Tutorials in 12 Days at NIH: Future Developments, 12/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-28",
-    "date_end": "2010-07-28",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-12.pdf"
-  },
-  {
-    "slug": "pres-259",
-    "title": "12 Tutorials in 12 Days at NIH: Using the Scholarly Database at IU, 10/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-27",
-    "date_end": "2010-07-27",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-10.pdf"
-  },
-  {
-    "slug": "pres-258",
-    "title": "12 Tutorials in 12 Days at NIH: Large Network Analysis, 9/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-21",
-    "date_end": "2010-07-21",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-09.pdf"
-  },
-  {
-    "slug": "pres-257",
-    "title": "12 Tutorials in 12 Days at NIH: Network Analysis, 8/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-20",
-    "date_end": "2010-07-20",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-08.pdf"
-  },
-  {
-    "slug": "pres-256",
-    "title": "12 Tutorials in 12 Days at NIH: Tree Analysis and Visualization, 7/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-19",
-    "date_end": "2010-07-19",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-07.pdf"
-  },
-  {
-    "slug": "pres-255",
-    "title": "12 Tutorials in 12 Days at NIH: Topical Analysis and Mapping, 6/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-14",
-    "date_end": "2010-07-14",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-06.pdf"
-  },
-  {
-    "slug": "pres-254",
-    "title": "12 Tutorials in 12 Days at NIH: Geospatial Analysis and Mapping, 5/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-13",
-    "date_end": "2010-07-13",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-05.pdf"
-  },
-  {
-    "slug": "pres-253",
-    "title": "12 Tutorials in 12 Days at NIH: Temporal Analysis-Burst Detection, 4/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-12",
-    "date_end": "2010-07-12",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-04.pdf"
-  },
-  {
-    "slug": "pres-252",
-    "title": "12 Tutorials in 12 Days at NIH: CIShell Powered Tools-Network Workbench and Science of Science Tool, 3/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-08",
-    "date_end": "2010-07-08",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-03.pdf"
-  },
-  {
-    "slug": "pres-251",
-    "title": "12 Tutorials in 12 Days at NIH: Information Visualization, 2/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-07",
-    "date_end": "2010-07-07",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-02.pdf"
-  },
-  {
     "slug": "ev-525",
     "title": "NIH",
     "type": "other",
@@ -5223,17 +6247,6 @@
     "date_start": "2010-07-06",
     "date_end": "2010-07-28",
     "link": "http://nih.gov/"
-  },
-  {
-    "slug": "pres-250",
-    "title": "12 Tutorials in 12 Days at NIH: Science of Science Research, 1/12",
-    "type": "presentation",
-    "location": {
-      "raw": "Office of Research Information Systems, Office of Extramural Research/Office of the Director, National Institutes of Health, 6705 Rockledge Drive, Suite 4090, Room 4176, Bethesda, MD, 20892"
-    },
-    "date_start": "2010-07-06",
-    "date_end": "2010-07-06",
-    "link": "https://cns.iu.edu/docs/presentations/10-NIH-Tutorial-01.pdf"
   },
   {
     "slug": "ev-419",
@@ -5258,28 +6271,6 @@
     "link": "http://www.cs.su.oz.au/research/news/seminars.shtml"
   },
   {
-    "slug": "pres-248",
-    "title": "Places and Spaces: Mapping Science",
-    "type": "presentation",
-    "location": {
-      "raw": "University of Sydney, Sydney, Australia"
-    },
-    "date_start": "2010-06-24",
-    "date_end": "2010-06-24",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-sydney.pdf"
-  },
-  {
-    "slug": "pres-247",
-    "title": "Envisioning Knowledge (and Expertise)",
-    "type": "presentation",
-    "location": {
-      "raw": "22 View Avenue, Surfers Paradise, Queensland, Australia, 4217"
-    },
-    "date_start": "2010-06-22",
-    "date_end": "2010-06-22",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-jcdl.pdf"
-  },
-  {
     "slug": "ev-416",
     "title": "Joint Conference on Digital Libraries 2010",
     "type": "conference",
@@ -5302,28 +6293,6 @@
     "link": "http://nih.gov/"
   },
   {
-    "slug": "pres-246",
-    "title": "Evolving and Emerging Populations and Topics Extracted from NSF Awards",
-    "type": "presentation",
-    "location": {
-      "raw": "National Science Foundation, 4201 Wilson Blvd, Arlington, VA, 22230"
-    },
-    "date_start": "2010-06-07",
-    "date_end": "2010-06-07",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-zoss-nsf.pdf"
-  },
-  {
-    "slug": "pres-245",
-    "title": "Plug-and-Play Macroscopes",
-    "type": "presentation",
-    "location": {
-      "raw": "Leiden, The Netherlands"
-    },
-    "date_start": "2010-05-28",
-    "date_end": "2010-05-28",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-ecsp3.pdf"
-  },
-  {
     "slug": "ev-414",
     "title": "Third European Conference on Scientific Publishing in Biomedicine and Medicine",
     "type": "conference",
@@ -5333,17 +6302,6 @@
     "date_start": "2010-05-27",
     "date_end": "2010-05-29",
     "link": "http://www.lumc.nl/con/2009/?setlanguage=English&setcountry=en"
-  },
-  {
-    "slug": "pres-243",
-    "title": "Envisioning Science and Technology",
-    "type": "presentation",
-    "location": {
-      "raw": "Harvard Business School, Soldiers Field, Boston, MA, 02163"
-    },
-    "date_start": "2010-05-07",
-    "date_end": "2010-05-07",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-s&t-harvard.pdf"
   },
   {
     "slug": "ev-413",
@@ -5357,17 +6315,6 @@
     "link": "http://mitpress.mit.edu/main/home/"
   },
   {
-    "slug": "pres-244",
-    "title": "Overview of the Upcoming Atlas of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "The MIT Press, 55 Hayward St., Cambridge, MA, 02142"
-    },
-    "date_start": "2010-05-06",
-    "date_end": "2010-05-06",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-atlas-mit.pdf"
-  },
-  {
     "slug": "ev-411",
     "title": "Ph.D. Thesis Defense, Department of Informatics, Indiana University, Bloomington",
     "type": "other",
@@ -5377,17 +6324,6 @@
     "date_start": "2010-04-30",
     "date_end": "2010-04-30",
     "link": "http://steinbeck.ucs.indiana.edu/~mmeiss/"
-  },
-  {
-    "slug": "pres-242",
-    "title": "Structural Mining of Large-Scale Behavioral Data from the Internet",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Informatics, Indiana University at Bloomington, 901 E. 10th St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2010-04-30",
-    "date_end": "2010-04-30",
-    "link": "https://cns.iu.edu/docs/presentations/2010-meiss-thesis-defense.pdf"
   },
   {
     "slug": "ev-410",
@@ -5412,17 +6348,6 @@
     "link": "http://www.hbs.edu/units/tom/seminars/2009/science/"
   },
   {
-    "slug": "pres-241",
-    "title": "Types and Levels of Team (Network) Analysis",
-    "type": "presentation",
-    "location": {
-      "raw": "633 North St. Clair, Wyndham Hotel, Chicago, IL, 60611"
-    },
-    "date_start": "2010-04-22",
-    "date_end": "2010-04-22",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-team-sci.pdf"
-  },
-  {
     "slug": "ev-407",
     "title": "Micah Linnemeier and Chintan Tank visit Jon Corson Rikert and the VIVO programming team at Cornell University for planning, coordination, and implementation strategies.",
     "type": "visit",
@@ -5443,17 +6368,6 @@
     "link": "http://sbp.asu.edu/sbp2010/program.html"
   },
   {
-    "slug": "pres-239",
-    "title": "Where are the Academic Jobs? \u000b\u000bInteractive Exploration of Job Advertisements in Geospatial and Topical Space",
-    "type": "presentation",
-    "location": {
-      "raw": "National Institutes of Health, 6130 Executive Boulevard, Executive Plaza North (EPN), Bethesda, MD"
-    },
-    "date_start": "2010-03-30",
-    "date_end": "2010-03-30",
-    "link": "https://cns.iu.edu/docs/presentations/2010-zoss-et-al-job-map.pdf"
-  },
-  {
     "slug": "ev-403",
     "title": "2010 International Conference on Social Computing, Behavioral Modeling and Prediction",
     "type": "conference",
@@ -5463,17 +6377,6 @@
     "date_start": "2010-03-29",
     "date_end": "2010-03-31",
     "link": "http://sbp.asu.edu/sbp2010/program.html"
-  },
-  {
-    "slug": "pres-238",
-    "title": "Plug-and-Play Macroscopes Tutorial",
-    "type": "presentation",
-    "location": {
-      "raw": "National Institutes of Health, 6130 Executive Boulevard, Executive Plaza North (EPN), Bethesda, MD"
-    },
-    "date_start": "2010-03-29",
-    "date_end": "2010-03-29",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-macroscope-tutorial.pdf"
   },
   {
     "slug": "ev-409",
@@ -5503,28 +6406,6 @@
     "date_start": "2010-03-18",
     "date_end": "2010-03-19",
     "link": "http://www.scimaps.org/flat/meeting/100318/"
-  },
-  {
-    "slug": "pres-240",
-    "title": "Maps at an Exhibition",
-    "type": "presentation",
-    "location": {
-      "raw": "University of Florida, PO Box 117011, Marston Science Library, UF, Gainesville, US, 32611-7011"
-    },
-    "date_start": "2010-03-18",
-    "date_end": "2010-03-18",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-p+s-florida.pdf"
-  },
-  {
-    "slug": "pres-237",
-    "title": "Towards Plug-and-Play Macroscopes for Science Policy Decisioin Making",
-    "type": "presentation",
-    "location": {
-      "raw": "Tokyo, Japan"
-    },
-    "date_start": "2010-03-10",
-    "date_end": "2010-03-10",
-    "link": "https://cns.iu.edu/docs/presentations/2010-borner-macroscope-japan.pdf"
   },
   {
     "slug": "ev-400",
@@ -5621,17 +6502,6 @@
     "link": "http://www.usinnovation.org/articles/obama-innovation_06-20-09.asp"
   },
   {
-    "slug": "pres-229",
-    "title": "Mapping Innovation for Congress: Creating an Innovation Dashboard to Inform Policy Makers",
-    "type": "presentation",
-    "location": {
-      "raw": "Rayburn House Office Building, Washington DC, 20001"
-    },
-    "date_start": "2009-12-10",
-    "date_end": "2009-12-10",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-astra.pdf"
-  },
-  {
     "slug": "ev-378",
     "title": "Networks and Complex Systems Talk Series, Fall 2009",
     "type": "other",
@@ -5643,17 +6513,6 @@
     "link": "http://vw.slis.indiana.edu/netscitalks/"
   },
   {
-    "slug": "pres-230",
-    "title": "The Science of Science (Sci2) Tool and Its Utility for Research",
-    "type": "presentation",
-    "location": {
-      "raw": "Herman B. Wells Library, Indiana University at Bloomington, Bloomington, Indiana, 47405"
-    },
-    "date_start": "2009-12-07",
-    "date_end": "2009-12-07",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-ncs-sci2.pdf"
-  },
-  {
     "slug": "ev-376",
     "title": "Seminar, The Beckman Institute for Advanced Science and Technology, University of Illinois",
     "type": "visit",
@@ -5663,17 +6522,6 @@
     "date_start": "2009-12-03",
     "date_end": "2009-12-03",
     "link": "http://www.beckman.illinois.edu/about/index.aspx"
-  },
-  {
-    "slug": "pres-228",
-    "title": "Envisioning Biomedical Science",
-    "type": "presentation",
-    "location": {
-      "raw": "Beckman Institute, University of Illinois at Urbana-Champaign, 405 N. Mathews Ave, Urbana, IL, 61801"
-    },
-    "date_start": "2009-12-03",
-    "date_end": "2009-12-03",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-biomedical.pdf"
   },
   {
     "slug": "ev-349",
@@ -5698,17 +6546,6 @@
     "link": "http://informatics.iupui.edu/colloquia/archive.html"
   },
   {
-    "slug": "pres-227",
-    "title": "Mapping Science",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Informatics, Indiana University Purdue University Indianapolis, Indianapolis, Indiana"
-    },
-    "date_start": "2009-11-20",
-    "date_end": "2009-11-20",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-informatics-iupui.pdf"
-  },
-  {
     "slug": "ev-374",
     "title": "Guest Lecture, S701, School of Library and Information Science (Jacobs)",
     "type": "visit",
@@ -5720,17 +6557,6 @@
     "link": "http://www.slis.indiana.edu/syllabi/fall_2008/S701.html"
   },
   {
-    "slug": "pres-226",
-    "title": "The Research Methods and Tools of Scientometrics",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Library and Information Science, Wells Library 011, Indiana University at Bloomington, Bloomington, Indiana, 47405"
-    },
-    "date_start": "2009-11-13",
-    "date_end": "2009-11-13",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-S701.pdf"
-  },
-  {
     "slug": "ev-373",
     "title": "Guest Lecture, I501 Informatics (Johan Bollen)",
     "type": "visit",
@@ -5740,17 +6566,6 @@
     "date_start": "2009-11-11",
     "date_end": "2009-11-11",
     "link": "http://informatics.indiana.edu/jbollen/I501F09/Home.html"
-  },
-  {
-    "slug": "pres-225",
-    "title": "Open Data and Open Code for S&T Assessment",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Informatics, Indiana University at Bloomington, 901 E. 10th St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2009-11-11",
-    "date_end": "2009-11-11",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-I501.pdf"
   },
   {
     "slug": "ev-348",
@@ -5775,17 +6590,6 @@
     "link": "http://www.ieeeusa.org/calendar/conferences/STEM/"
   },
   {
-    "slug": "pres-223",
-    "title": "STEM: Individual, Local and Global Flows and Activity Patterns",
-    "type": "presentation",
-    "location": {
-      "raw": "George Washington University, Washington, DC"
-    },
-    "date_start": "2009-10-21",
-    "date_end": "2009-10-21",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-stem-activity.pdf"
-  },
-  {
     "slug": "ev-372",
     "title": "Workshop on the use of Scientometric Tools:  Network Workbench and Sci2",
     "type": "workshop",
@@ -5795,17 +6599,6 @@
     "date_start": "2009-10-20",
     "date_end": "2009-10-20",
     "link": null
-  },
-  {
-    "slug": "pres-224",
-    "title": "Network Workbench (NWB) and Science of Science (Sci2) Tools Workshop",
-    "type": "presentation",
-    "location": {
-      "raw": "9000 Rockville Pike, NIH Bethesda, Maryland, US, 20892"
-    },
-    "date_start": "2009-10-20",
-    "date_end": "2009-10-20",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-nih-nwb.pdf"
   },
   {
     "slug": "ev-370",
@@ -5830,28 +6623,6 @@
     "link": "http://modelling-science.simshelf.virtualknowledgestudio.nl/"
   },
   {
-    "slug": "pres-221",
-    "title": "Modeling and Mapping Science: Possible Futures",
-    "type": "presentation",
-    "location": {
-      "raw": "Cruquiusweg 31, 1019 AT Amsterdam, VKS KNAW, Amsterdam, The Netherlands, 1019 AT"
-    },
-    "date_start": "2009-10-06",
-    "date_end": "2009-10-06",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-map-mod-sci-vks.pdf"
-  },
-  {
-    "slug": "pres-222",
-    "title": "Models of Science: An Overview",
-    "type": "presentation",
-    "location": {
-      "raw": "Cruquiusweg 31, 1019 AT Amsterdam, VKS KNAW, Amsterdam, The Netherlands, 1019 AT"
-    },
-    "date_start": "2009-10-06",
-    "date_end": "2009-10-06",
-    "link": "https://cns.iu.edu/docs/presentations/2009-scharnhorst-borner-modsci-vks.pdf"
-  },
-  {
     "slug": "ev-347",
     "title": "Deadline for the 2009 International Science & Engineering Visualization Challenge",
     "type": "other",
@@ -5874,28 +6645,6 @@
     "link": "http://www.northwestern.edu/nico/complexity-conference/workshop.html"
   },
   {
-    "slug": "pres-215",
-    "title": "Open Data and Open Code for S&T Assessment",
-    "type": "presentation",
-    "location": {
-      "raw": "Northwestern University, Evanston, IL"
-    },
-    "date_start": "2009-09-03",
-    "date_end": "2009-09-03",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-nico-open-data.pdf"
-  },
-  {
-    "slug": "pres-216",
-    "title": "Network Workbench Tool for Network Analysis, Modeling and Visualization: Four-Hour Workshop",
-    "type": "presentation",
-    "location": {
-      "raw": "Northwestern University, Evanston, IL"
-    },
-    "date_start": "2009-09-03",
-    "date_end": "2009-09-03",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-nico-nwb.pdf"
-  },
-  {
     "slug": "ev-363",
     "title": "Northwestern Institute on Complex Systems (NICO) Complexity Conference",
     "type": "conference",
@@ -5905,17 +6654,6 @@
     "date_start": "2009-09-01",
     "date_end": "2009-09-03",
     "link": "http://www.northwestern.edu/nico/complexity-conference/"
-  },
-  {
-    "slug": "pres-217",
-    "title": "Funding Opportunities and Partnerships",
-    "type": "presentation",
-    "location": {
-      "raw": "Wallenberg Hall, Building 160, 450 Serra Mall, Stanford, CA, 94305-2055"
-    },
-    "date_start": "2009-08-14",
-    "date_end": "2009-08-14",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-mediax-funding.pdf"
   },
   {
     "slug": "ev-364",
@@ -5962,50 +6700,6 @@
     "link": "http://mediax.stanford.edu/WSI/convergence.html"
   },
   {
-    "slug": "pres-214",
-    "title": "Analyzing and Visualizing the Structure and Evolution of World Wide Science",
-    "type": "presentation",
-    "location": {
-      "raw": "San Sebastian, Spain"
-    },
-    "date_start": "2009-08-12",
-    "date_end": "2009-08-12",
-    "link": "https://cns.iu.edu/docs/presentations/2009-zoss-arteleku-spain.pdf"
-  },
-  {
-    "slug": "pres-218",
-    "title": "Mapping Science: History and Future",
-    "type": "presentation",
-    "location": {
-      "raw": "Wallenberg Hall, Building 160, 450 Serra Mall, Stanford, CA, 94305-2055"
-    },
-    "date_start": "2009-08-12",
-    "date_end": "2009-08-12",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-mediax-mapping-science.pdf"
-  },
-  {
-    "slug": "pres-219",
-    "title": "Plug-and-Play Macroscopes",
-    "type": "presentation",
-    "location": {
-      "raw": "Wallenberg Hall, Building 160, 450 Serra Mall, Stanford, CA, 94305-2055"
-    },
-    "date_start": "2009-08-12",
-    "date_end": "2009-08-12",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-mediax-macroscopes.pdf"
-  },
-  {
-    "slug": "pres-220",
-    "title": "Science from Above",
-    "type": "presentation",
-    "location": {
-      "raw": "Wallenberg Hall, Building 160, 450 Serra Mall, Stanford, CA, 94305-2055"
-    },
-    "date_start": "2009-08-12",
-    "date_end": "2009-08-12",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-mediax-science-from-above.pdf"
-  },
-  {
     "slug": "ev-362",
     "title": "Information Kinetics: Egoviz",
     "type": "conference",
@@ -6015,17 +6709,6 @@
     "date_start": "2009-08-10",
     "date_end": "2009-08-22",
     "link": "http://www.arteleku.net/programa/information-kinetics-egoviz"
-  },
-  {
-    "slug": "pres-213",
-    "title": "Envisioning and Communicating Science",
-    "type": "presentation",
-    "location": {
-      "raw": "Magdalen College, Oxford University, Oxford, UK"
-    },
-    "date_start": "2009-07-27",
-    "date_end": "2009-07-27",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-comm-sci-oxford.pdf"
   },
   {
     "slug": "ev-345",
@@ -6072,39 +6755,6 @@
     "link": "http://www.bireme.br/bvs/bireme/I/homepage.htm"
   },
   {
-    "slug": "pres-209",
-    "title": "Mapping the Structure and Evolution of World Wide Science",
-    "type": "presentation",
-    "location": {
-      "raw": "S&#227;o Paulo, Brazil"
-    },
-    "date_start": "2009-07-20",
-    "date_end": "2009-07-20",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-fapesp-brazil.pdf"
-  },
-  {
-    "slug": "pres-210",
-    "title": "Analyzing and Visualizing Science Using the Scholarly Database and the Network Workbench Tool",
-    "type": "presentation",
-    "location": {
-      "raw": "S&#227;o Paulo, Brazil"
-    },
-    "date_start": "2009-07-20",
-    "date_end": "2009-07-20",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-bireme-brazil.pdf"
-  },
-  {
-    "slug": "pres-212",
-    "title": "Rete-Netzwerk-Red: Analyzing and Visualizing Scholarly Networks Using the Network Workbench Tool",
-    "type": "presentation",
-    "location": {
-      "raw": "Rio de Janeiro, Brazil"
-    },
-    "date_start": "2009-07-17",
-    "date_end": "2009-07-17",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-nwb-issi.pdf"
-  },
-  {
     "slug": "ev-344",
     "title": "Symposium on Knowledge Domain Visualizations",
     "type": "other",
@@ -6138,28 +6788,6 @@
     "link": "http://www.issi2009.org/php/index.php"
   },
   {
-    "slug": "pres-211",
-    "title": "Teaching Children the Structure of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "Rio de Janeiro, Brazil"
-    },
-    "date_start": "2009-07-14",
-    "date_end": "2009-07-14",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-children-issi.pdf"
-  },
-  {
-    "slug": "pres-208",
-    "title": "Science from Above",
-    "type": "presentation",
-    "location": {
-      "raw": "Indiana Memorial Union, Indiana University at Bloomington, 900 E. Seventh St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2009-06-15",
-    "date_end": "2009-06-15",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-science-above-nacap.pdf"
-  },
-  {
     "slug": "ev-341",
     "title": "IU Showcase Session and Mapping Science Exhibit at Computing  and Philosophy (NACAP) Conference",
     "type": "conference",
@@ -6191,17 +6819,6 @@
     "date_start": "2009-06-12",
     "date_end": "2009-06-14",
     "link": null
-  },
-  {
-    "slug": "pres-207",
-    "title": "Computational Scientometrics to Inform Science Policy",
-    "type": "presentation",
-    "location": {
-      "raw": "National Research Council Canada, 1200 Montreal Road, Ottawa, Ontario, Canada, K1A 0R6"
-    },
-    "date_start": "2009-06-10",
-    "date_end": "2009-06-10",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-icsti-scisip.pdf"
   },
   {
     "slug": "ev-339",
@@ -6259,17 +6876,6 @@
     "link": "http://nih.gov/"
   },
   {
-    "slug": "pres-206",
-    "title": "Serving the Needs of Science Policy Decision Makers (What Science Policy Makers Really Want and Resulting Research Challenges)",
-    "type": "presentation",
-    "location": {
-      "raw": "National Institutes of Health, 6130 Executive Boulevard, Executive Plaza North (EPN), Bethesda, MD"
-    },
-    "date_start": "2009-05-14",
-    "date_end": "2009-05-14",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-serving-scipol-makers.pdf"
-  },
-  {
     "slug": "ev-346",
     "title": "André Skupin spends three weeks in our center",
     "type": "visit",
@@ -6321,28 +6927,6 @@
     "link": "http://www.dataandsearch.org/schedule.php"
   },
   {
-    "slug": "pres-205",
-    "title": "Towards a Science of Science Cyberinfrastructure",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Informatics, Indiana University at Bloomington, 901 E. 10th St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2009-04-08",
-    "date_end": "2009-04-08",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-dsi-iu.pdf"
-  },
-  {
-    "slug": "pres-204",
-    "title": "TLS: Towards a Macroscope for Science Policy Decision Making\nNSF SBE-0738111",
-    "type": "presentation",
-    "location": {
-      "raw": "American Association for the Advancement of Science, 1200 New York Avenue NW, Washington DC, 20005"
-    },
-    "date_start": "2009-03-25",
-    "date_end": "2009-03-25",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-macrosope-aaas.pdf"
-  },
-  {
     "slug": "ev-334",
     "title": "AAAS-NSF Workshop for SciSIP Grantees",
     "type": "workshop",
@@ -6387,17 +6971,6 @@
     "link": "http://www.insna.org/sunbelt/"
   },
   {
-    "slug": "pres-197",
-    "title": "Network Workbench: A Toolkit for Network Scientists",
-    "type": "presentation",
-    "location": {
-      "raw": "San Diego, CA"
-    },
-    "date_start": "2009-03-10",
-    "date_end": "2009-03-10",
-    "link": "https://cns.iu.edu/docs/presentations/2009-mccranie-nwb-sunbelt.pdf"
-  },
-  {
     "slug": "ev-329",
     "title": "Katy visits NYC Seed",
     "type": "visit",
@@ -6429,17 +7002,6 @@
     "date_start": "2009-02-23",
     "date_end": "2009-02-23",
     "link": null
-  },
-  {
-    "slug": "pres-203",
-    "title": "Communicating the Structure and Evolution of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "NYC Seed, Six MetroTech Center \nBrooklyn, NY 11201, New York, NY, 11201"
-    },
-    "date_start": "2009-02-23",
-    "date_end": "2009-02-23",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-seed--evolsci.pdf"
   },
   {
     "slug": "ev-328",
@@ -6491,17 +7053,6 @@
     "link": "https://www.netroom.sanken.osaka-u.ac.jp/SYMPO2009/"
   },
   {
-    "slug": "pres-202",
-    "title": "Creating Marketplaces for Science: The Emerging Characteristics of Modern Science Cyberinfrastructures",
-    "type": "presentation",
-    "location": {
-      "raw": "1-1 Yamadaoka, Osaka, Japan, 565-0871"
-    },
-    "date_start": "2009-01-22",
-    "date_end": "2009-01-22",
-    "link": "https://cns.iu.edu/docs/presentations/2009-duhon-marketplaces-sanken-japan.pdf"
-  },
-  {
     "slug": "ev-319",
     "title": "Talk in SAP Media X 2009 Winter Quarter Seminar Series",
     "type": "conference",
@@ -6513,28 +7064,6 @@
     "link": "http://mediax.stanford.edu/about.html"
   },
   {
-    "slug": "pres-196",
-    "title": "Communicating the Structure and Evolution of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "Wallenberg Hall, Building 160, 450 Serra Mall, Stanford, CA, 94305-2055"
-    },
-    "date_start": "2009-01-21",
-    "date_end": "2009-01-21",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-stanford-science-structure.pdf"
-  },
-  {
-    "slug": "pres-198",
-    "title": "Teaching Children the Structure of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "San Jose, CA"
-    },
-    "date_start": "2009-01-20",
-    "date_end": "2009-01-20",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-vda-kids.pdf"
-  },
-  {
     "slug": "ev-324",
     "title": "SPIE Conference on Visualization and Data Analysis",
     "type": "conference",
@@ -6544,17 +7073,6 @@
     "date_start": "2009-01-19",
     "date_end": "2009-01-20",
     "link": "http://vw.indiana.edu/vda2009/"
-  },
-  {
-    "slug": "pres-201",
-    "title": "Understanding Outside Collaborations of the Chinese Academy of Science Using Jensen-Shannon Divergence",
-    "type": "presentation",
-    "location": {
-      "raw": "San Jose, CA"
-    },
-    "date_start": "2009-01-19",
-    "date_end": "2009-01-19",
-    "link": "https://cns.iu.edu/docs/presentations/2009-duhon-vda-collaborations.pdf"
   },
   {
     "slug": "ev-323",
@@ -6577,17 +7095,6 @@
     "date_start": "2009-01-15",
     "date_end": "2009-01-16",
     "link": "http://swiki.cs.colorado.edu/CreativeIT/263"
-  },
-  {
-    "slug": "pres-199",
-    "title": "Creative Metaphors to Stimulate New Approaches to Visualizing, Understanding and Rethinking Large Repositories of Scholarly Data",
-    "type": "presentation",
-    "location": {
-      "raw": "National Science Foundation, 4201 Wilson Blvd, Arlington, VA, 22230"
-    },
-    "date_start": "2009-01-15",
-    "date_end": "2009-01-15",
-    "link": "https://cns.iu.edu/docs/presentations/2009-borner-crit-meeting-metaphors.pdf"
   },
   {
     "slug": "ev-322",
@@ -6645,17 +7152,6 @@
     "link": "http://www.research-information.de/Tagungen/Programm_engl.pdf"
   },
   {
-    "slug": "pres-200",
-    "title": "Science from Above",
-    "type": "presentation",
-    "location": {
-      "raw": "Center of Advanced European Studies and Research, Ludwig-Erhard-Allee 2, Bonn, Germany, 53175"
-    },
-    "date_start": "2008-12-11",
-    "date_end": "2008-12-11",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-caesar-science-above.pdf"
-  },
-  {
     "slug": "ev-316",
     "title": "SoSP Conference",
     "type": "conference",
@@ -6689,17 +7185,6 @@
     "link": "http://www.si.umich.edu/about-SI/event-details.htm?ID=2830"
   },
   {
-    "slug": "pres-194",
-    "title": "Mapping the Structure and Dynamics of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "2226 School of Information North, University of Michigan\n, 1075 Beal Ave., Ann Arbor, MI, 48109-2112"
-    },
-    "date_start": "2008-11-19",
-    "date_end": "2008-11-19",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-scimap-umich.pdf"
-  },
-  {
     "slug": "ev-318",
     "title": "Network Workbench Workshop",
     "type": "workshop",
@@ -6711,17 +7196,6 @@
     "link": "http://www.slis.indiana.edu/news/story.php?story_id=1855"
   },
   {
-    "slug": "pres-195",
-    "title": "Network Workbench Tool For Large Scale Network Analysis, Modeling, and Visualization",
-    "type": "presentation",
-    "location": {
-      "raw": "2226 School of Information North, University of Michigan\n, 1075 Beal Ave., Ann Arbor, MI, 48109-2112"
-    },
-    "date_start": "2008-11-18",
-    "date_end": "2008-11-18",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-nwb-ws.pdf"
-  },
-  {
     "slug": "ev-312",
     "title": "Workshop on Network Workbench",
     "type": "workshop",
@@ -6731,17 +7205,6 @@
     "date_start": "2008-11-13",
     "date_end": "2008-11-13",
     "link": "http://host.evanced.info/cornell/evanced/eventsignup.asp?ID=1050"
-  },
-  {
-    "slug": "pres-190",
-    "title": "Network Workbench Tool For Large Scale Network Analysis, Modeling, and Visualization",
-    "type": "presentation",
-    "location": {
-      "raw": "Albert R. Mann Library, Tower Road Cornell University, Ithaca, NY, 14853"
-    },
-    "date_start": "2008-11-13",
-    "date_end": "2008-11-13",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-nwb-ws.pdf"
   },
   {
     "slug": "ev-307",
@@ -6777,17 +7240,6 @@
     "link": "http://www.slis.indiana.edu/syllabi/fall_2007/S701.html"
   },
   {
-    "slug": "pres-191",
-    "title": "Science of Science: Visualization of Scholarly Activity",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Library and Information Science, Indiana University at Bloomington, Bloomington, Indiana, 47405"
-    },
-    "date_start": "2008-11-06",
-    "date_end": "2008-11-06",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-lecture-slis701.pdf"
-  },
-  {
     "slug": "ev-305",
     "title": "I501: Introduction to Informatics",
     "type": "other",
@@ -6808,28 +7260,6 @@
     "date_start": "2008-11-05",
     "date_end": "2008-11-05",
     "link": "http://www.dlib.indiana.edu/education/brownbags/index.shtml"
-  },
-  {
-    "slug": "pres-192",
-    "title": "The Scholarly Database",
-    "type": "presentation",
-    "location": {
-      "raw": "Wells Library W501, Indiana University at Bloomington, 1320 E Tenth St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2008-11-05",
-    "date_end": "2008-11-05",
-    "link": "https://cns.iu.edu/docs/presentations/2008-ma-sdb.pdf"
-  },
-  {
-    "slug": "pres-193",
-    "title": "The Science of Science",
-    "type": "presentation",
-    "location": {
-      "raw": "School of Informatics, Indiana University at Bloomington, 901 E. 10th St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2008-11-05",
-    "date_end": "2008-11-05",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-l501-guest-lecture.pdf"
   },
   {
     "slug": "ev-278",
@@ -7000,17 +7430,6 @@
     "date_start": "2008-09-16",
     "date_end": "2008-09-19",
     "link": "http://www.crics8.org/php/index.php?lang=en"
-  },
-  {
-    "slug": "pres-176",
-    "title": "Plenary Talk on the State of Art on Science Cyberinfrastructure",
-    "type": "presentation",
-    "location": {
-      "raw": "Rio de Janeiro, Brazil"
-    },
-    "date_start": "2008-09-16",
-    "date_end": "2008-09-16",
-    "link": "https://cns.iu.edu/docs/presentations/2008-duhon-cms-brazil.ppt"
   },
   {
     "slug": "ev-282",
@@ -7330,17 +7749,6 @@
     "date_start": "2008-05-17",
     "date_end": "2008-05-17",
     "link": "https://cns.iu.edu/docs/presentations/2008-weixia-P&SExhibit-beijing.pdf"
-  },
-  {
-    "slug": "pres-177",
-    "title": "Science Maps in Action",
-    "type": "presentation",
-    "location": {
-      "raw": "Santa Fe, NM"
-    },
-    "date_start": "2008-05-13",
-    "date_end": "2008-05-13",
-    "link": "https://cns.iu.edu/docs/presentations/2008-borner-cnls-scimaps.pdf"
   },
   {
     "slug": "ev-292",
@@ -9676,17 +10084,6 @@
     "link": "http://sc05.supercomputing.org/"
   },
   {
-    "slug": "pres-188",
-    "title": "IVCSF Software Demo",
-    "type": "presentation",
-    "location": {
-      "raw": "Department of Computer Science, Indiana University at Bloomington, Lindley Hall, Bloomington, Indiana, 47405"
-    },
-    "date_start": "2005-11-12",
-    "date_end": "2005-11-12",
-    "link": "http://ella.slis.indiana.edu/%7Ekaty/events/05-jett/index.html"
-  },
-  {
     "slug": "ev-29",
     "title": "JETT 2005: Workshop",
     "type": "workshop",
@@ -9971,17 +10368,6 @@
     "date_start": "2005-05-18",
     "date_end": "2005-05-21",
     "link": "http://www.triplehelix5.com/programme.htm"
-  },
-  {
-    "slug": "pres-22",
-    "title": "Mapping and Modeling Scientific Network Ecologies",
-    "type": "presentation",
-    "location": {
-      "raw": "Champaign, IL"
-    },
-    "date_start": "2005-05-18",
-    "date_end": "2005-05-18",
-    "link": "https://cns.iu.edu/docs/presentations/2004-borner-ntwrkeco-unknown.pdf"
   },
   {
     "slug": "ev-13",
@@ -10402,17 +10788,6 @@
     "link": null
   },
   {
-    "slug": "pres-26",
-    "title": "Mapping Interdiscplinary Research Domains",
-    "type": "presentation",
-    "location": {
-      "raw": "Elba, Italy"
-    },
-    "date_start": "2004-06-26",
-    "date_end": "2004-06-26",
-    "link": "https://cns.iu.edu/docs/presentations/2004-borner-mapinter-elbait.pdf"
-  },
-  {
     "slug": "ev-115",
     "title": "Office of Science and Technology Policy (Executive Office of the President)",
     "type": "other",
@@ -10435,17 +10810,6 @@
     "link": "http://ella.slis.indiana.edu/~katy/events/index.html"
   },
   {
-    "slug": "pres-24",
-    "title": "Mapping Medline Papers, Genes, and Proteins Related to Melanoma Research (Poster)",
-    "type": "presentation",
-    "location": {
-      "raw": "Indianapolis, Indiana"
-    },
-    "date_start": "2004-05-27",
-    "date_end": "2004-05-27",
-    "link": "https://cns.iu.edu/docs/presentations/2004-borner-medline-poster.pdf"
-  },
-  {
     "slug": "ev-54",
     "title": "SBC Fellows Summer Leadership Forum",
     "type": "other",
@@ -10455,17 +10819,6 @@
     "date_start": "2004-05-21",
     "date_end": "2003-05-21",
     "link": "http://sbcf.iu.edu/events.html"
-  },
-  {
-    "slug": "pres-23",
-    "title": "Information Visualization Learning Modules",
-    "type": "presentation",
-    "location": {
-      "raw": "Indiana Memorial Union, Indiana University at Bloomington, 900 E. Seventh St., Bloomington, Indiana, 47405"
-    },
-    "date_start": "2004-05-21",
-    "date_end": "2004-05-21",
-    "link": "https://cns.iu.edu/docs/presentations/2004-borner-infvsmod-sbc.pdf"
   },
   {
     "slug": "ev-102",
@@ -10754,17 +11107,6 @@
     "link": null
   },
   {
-    "slug": "pres-231",
-    "title": "Data Harvesting: Intensive Session, Summer 2002",
-    "type": "presentation",
-    "location": {
-      "raw": "Herman B. Wells Library, Indiana University at Bloomington, Bloomington, Indiana, 47405"
-    },
-    "date_start": "2002-05-09",
-    "date_end": "2002-05-09",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2002-borner-cscl/"
-  },
-  {
     "slug": "ev-379",
     "title": "Summer Intensive Session, 2002, School of Library and Information Science, Indiana University, Bloomington",
     "type": "other",
@@ -10785,17 +11127,6 @@
     "date_start": "2001-10-22",
     "date_end": "2001-10-23",
     "link": null
-  },
-  {
-    "slug": "pres-236",
-    "title": "A Software Repository for Education and Research in Information Visualization",
-    "type": "presentation",
-    "location": {
-      "raw": "London South Bank University, London, UK, SE1 6LN"
-    },
-    "date_start": "2001-07-26",
-    "date_end": "2001-07-26",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2001-borner-ivc/"
   },
   {
     "slug": "ev-381",
@@ -10820,17 +11151,6 @@
     "link": null
   },
   {
-    "slug": "pres-234",
-    "title": "Visualizing Chat Log Data Collected in 3-D Virtual Worlds",
-    "type": "presentation",
-    "location": {
-      "raw": "London South Bank University, London, UK, SE1 6LN"
-    },
-    "date_start": "2001-07-25",
-    "date_end": "2001-07-25",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2001-borner-iv/"
-  },
-  {
     "slug": "ev-74",
     "title": "Interdisciplinary Experimental Lab",
     "type": "other",
@@ -10853,17 +11173,6 @@
     "link": "http://www.sc2000.org/"
   },
   {
-    "slug": "pres-232",
-    "title": "Demonstration of LVis and iUni for Research@Indiana",
-    "type": "presentation",
-    "location": {
-      "raw": "Dallas, Texas, 75270"
-    },
-    "date_start": "2000-11-04",
-    "date_end": "2000-11-04",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2000-borner-sc/"
-  },
-  {
     "slug": "ev-64",
     "title": "Guest Lecture in Javed Mostafa's 701",
     "type": "other",
@@ -10873,17 +11182,6 @@
     "date_start": "2000-09-27",
     "date_end": "2000-09-27",
     "link": null
-  },
-  {
-    "slug": "pres-233",
-    "title": "Searching for the Perfect Match: A Comparison of Free Sorting Results for Images by Human Subjects and by Latent Semantic Analysis Techniques",
-    "type": "presentation",
-    "location": {
-      "raw": "London South Bank University, London, UK, SE1 6LN"
-    },
-    "date_start": "2000-07-21",
-    "date_end": "2000-07-21",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2001-borner-lvis/"
   },
   {
     "slug": "ev-382",
@@ -10906,17 +11204,6 @@
     "date_start": "2000-06-02",
     "date_end": "2000-06-07",
     "link": "http://www.jcdl.info/archived-conf-sites/dl00/"
-  },
-  {
-    "slug": "pres-235",
-    "title": "Extracting and Visualizing Semantic Structures in Retrieval Results for Browsing",
-    "type": "presentation",
-    "location": {
-      "raw": "San Antonio, TX"
-    },
-    "date_start": "2000-06-02",
-    "date_end": "2000-06-02",
-    "link": "http://ivl.slis.indiana.edu/km/pres/2000-borner-dl/"
   },
   {
     "slug": "pres-141",

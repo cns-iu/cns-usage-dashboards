@@ -1,5 +1,125 @@
 [
   {
+    "pmid": "42918280",
+    "title": "Automated standardization of legacy biomedical metadata using an ontology-constrained LLM agent.",
+    "pub_date": "2026-12",
+    "doi": "10.1016/j.jbi.2026.105116",
+    "journal": "Journal of biomedical informatics",
+    "authors": [
+      "Hardi J",
+      "O'Connor MJ",
+      "Martínez-Romero M",
+      "Rosario JG",
+      "Fisher SA",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "43022716",
+    "title": "Brain-wide projections of VGLUT2- and Drd2-expressing neurons in the rostral part of the mediodorsal thalamic nucleus of the mouse.",
+    "pub_date": "2026-12",
+    "doi": "10.1016/j.ibneur.2026.10.014",
+    "journal": "IBRO neuroscience reports",
+    "authors": [
+      "Zhao TY",
+      "Zhu H",
+      "Zhao LJ",
+      "Ye XN",
+      "Li F",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "42971971",
+    "title": "HuBMAP Data Portal: a resource for multimodal spatial and single-cell data of healthy human tissues.",
+    "pub_date": "2026-11-02",
+    "doi": "10.1038/s41467-026-77835-z",
+    "journal": "Nature communications",
+    "authors": [
+      "Turner ML",
+      "Smits TC",
+      "Liaw TS",
+      "Honick B",
+      "Shirey B",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "43171171",
+    "title": "Benchmarking single cell transcriptome matching methods for incremental growth of cell atlases.",
+    "pub_date": "2026-11-02",
+    "doi": "10.1093/bib/bbag682",
+    "journal": "Briefings in bioinformatics",
+    "authors": [
+      "Hu J",
+      "Peng B",
+      "Pankajam AV",
+      "Xu B",
+      "Deshpande VA",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "42465404",
+    "title": "Multiscale harmonization, semantic integration, and immersive exploration of single-cell data in support of novel biological insights.",
+    "pub_date": "2026-09-30",
+    "doi": "10.64898/2026.07.07.737090",
+    "journal": "bioRxiv : the preprint server for biology",
+    "authors": [
+      "Bueckle A",
+      "Zhu C",
+      "Wong AYH",
+      "Enninful A",
+      "Miao Y",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "42320642",
+    "title": "Projectomic profiles of calbindin D28K-expressing neurons in the mediodorsal thalamic nucleus of mouse.",
+    "pub_date": "2026-09",
+    "doi": "10.1016/j.brainresbull.2026.112013",
+    "journal": "Brain research bulletin",
+    "authors": [
+      "Zhao TY",
+      "Zhu H",
+      "Zhang YN",
+      "Ren X",
+      "Ye XN",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "42399229",
+    "title": "Vasculature segmentation in 3D hierarchical phase-contrast tomography images of human kidneys.",
+    "pub_date": "2026-07-03",
+    "doi": "10.1038/s41467-026-74050-8",
+    "journal": "Nature communications",
+    "authors": [
+      "Jain Y",
+      "Walsh CL",
+      "Yagis E",
+      "Aslani S",
+      "Nandanwar S",
+      "et al."
+    ]
+  },
+  {
+    "pmid": "42282748",
+    "title": "The HuBMAP Framework for Advancing Data FAIRness.",
+    "pub_date": "2026-06-04",
+    "doi": "10.64898/2026.06.01.728946",
+    "journal": "bioRxiv : the preprint server for biology",
+    "authors": [
+      "Fisher SA",
+      "Hardi J",
+      "Morgan R",
+      "Nordgren E",
+      "Kant PM",
+      "et al."
+    ]
+  },
+  {
     "pmid": "42049879",
     "title": "Genoarchitecture and input-output organization of the mouse basal ganglia and thalamic parafascicular nucleus.",
     "pub_date": "2026-05",
@@ -368,21 +488,6 @@
       "Betty R",
       "Vanselow DJ",
       "Wu YT",
-      "et al."
-    ]
-  },
-  {
-    "pmid": "39253466",
-    "title": "Vasculature segmentation in 3D hierarchical phase-contrast tomography images of human kidneys.",
-    "pub_date": "2024-08-26",
-    "doi": "10.1101/2024.08.25.609595",
-    "journal": "bioRxiv : the preprint server for biology",
-    "authors": [
-      "Jain Y",
-      "Walsh CL",
-      "Yagis E",
-      "Aslani S",
-      "Nandanwar S",
       "et al."
     ]
   },

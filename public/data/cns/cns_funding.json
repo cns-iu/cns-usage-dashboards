@@ -1,35 +1,178 @@
 [
   {
+    "slug": "q0tu55edxj0pnckrbbsci",
+    "name": "U54AG076043",
+    "title": "Pan-Organ Spatial Atlas of Immunosenescence: Decoding Immune Aging Across Tissues and Scales",
+    "funder": "NIH",
+    "amount": 130000,
+    "received_amount": 0,
+    "investigators": [
+      "rong-fan",
+      "katy-borner"
+    ],
+    "date_start": "2025-09-01",
+    "date_end": "2026-08-31",
+    "type": "research"
+  },
+  {
     "slug": "991sxu2vfgd3va1sut4ok",
-    "name": "NIH 1U24AT013504-01",
+    "name": "U24AT013504",
     "title": "Whole Person Reference Physiome Research and Coordination Center",
     "funder": "National Institutes of Health",
     "amount": 6476031,
     "received_amount": 0,
     "investigators": [
-      "katy-borner"
+      "michael-p-snyder",
+      "katy-borner",
+      "liming-pei",
+      "katalin-susztak"
     ],
     "date_start": "2025-08-08",
     "date_end": "2028-07-31",
     "type": "research"
   },
   {
+    "slug": "nbs6btxr6zgmautd3p0yg",
+    "name": "R03OD039970",
+    "title": "3D Human Reference Body: Multiscale Exploration and Visualization of Biomolecular Data in Virtual Reality",
+    "funder": "NIH",
+    "amount": 317000,
+    "received_amount": 0,
+    "investigators": [
+      "andreas-bueckle"
+    ],
+    "date_start": "2025-06-10",
+    "date_end": "2027-05-31",
+    "type": "research"
+  },
+  {
+    "slug": "8bkc29ibuj7ad32mp5ni3",
+    "name": "NA",
+    "title": "International Conference on Scientometrics and Informetrics 2023",
+    "funder": "Kavli Foundation",
+    "amount": 10000,
+    "received_amount": 0,
+    "investigators": [
+      "katy-borner"
+    ],
+    "date_start": "2022-11-01",
+    "date_end": "2023-07-31",
+    "type": "workshop"
+  },
+  {
+    "slug": "jeflfs4lvdnve25yq67dw",
+    "name": "U24DK135157 ",
+    "title": "National Institute of Diabetes and Digestive and Kidney Diseases ATLAS (D2K-ATLAS) Center as an Accessible, Comprehensive Data Portfolio for Renal and Genitourinary Development and Disease",
+    "funder": "NIH",
+    "amount": 158500,
+    "received_amount": 0,
+    "investigators": [
+      "m-todd-valerius",
+      "sanjay-jain"
+    ],
+    "date_start": "2022-09-24",
+    "date_end": "2024-07-31",
+    "type": "research"
+  },
+  {
+    "slug": "kyi3h78t1kaw5cdi4ycse",
+    "name": "U01DK133090",
+    "title": "KPMP Kidney Mapping and Atlas Project (KMAP)",
+    "funder": "NIH",
+    "amount": 317903,
+    "received_amount": 0,
+    "investigators": [
+      "matthias-kretzler",
+      "jonathan-himmelfarb"
+    ],
+    "date_start": "2022-09-20",
+    "date_end": "2027-06-30",
+    "type": "research"
+  },
+  {
     "slug": "av5ngl80iqd71kwa6ag1x",
-    "name": "NIH 1OT2OD033756-01",
+    "name": "OT2OD033756",
     "title": "3D Multiscale Biomolecular Human Reference Atlas Construction, Visualization and Usage",
     "funder": "National Institutes of Health",
-    "amount": 1827384,
+    "amount": 7428607,
     "received_amount": 0,
     "investigators": [
       "katy-borner"
     ],
     "date_start": "2022-08-01",
-    "date_end": "2026-07-31",
+    "date_end": "2027-07-31",
+    "type": "research"
+  },
+  {
+    "slug": "m7podteole22balrnowg2",
+    "name": "U24CA268108",
+    "title": "Cellular Senescence Network (SenNet) Consortium Organization and Data Coordinating Center (CODCC)",
+    "funder": "NIH",
+    "amount": 2981719,
+    "received_amount": 0,
+    "investigators": [
+      "jonathan-c-silverstein",
+      "philip-blood"
+    ],
+    "date_start": "2021-09-22",
+    "date_end": "2026-08-31",
+    "type": "research"
+  },
+  {
+    "slug": "fun-80",
+    "name": "R01LM012832",
+    "title": "MyAura: Personalized Web Service for Epilepsy Management",
+    "funder": "NIH",
+    "amount": 146805,
+    "received_amount": 0,
+    "investigators": [
+      "luis-rocha",
+      "katy-borner",
+      "wendy-r-miller"
+    ],
+    "date_start": "2021-06-01",
+    "date_end": "2023-05-31",
+    "type": "research"
+  },
+  {
+    "slug": "390mic4srymtm3sz8lwlc",
+    "name": "OT2OD030545",
+    "title": "Amplifying the Value of HuBMAP Data Through Data Interoperability and Collaboration",
+    "funder": "NIH",
+    "amount": 646000,
+    "received_amount": 0,
+    "investigators": [],
+    "date_start": "2020-09-25",
+    "date_end": "2024-09-24",
+    "type": "research"
+  },
+  {
+    "slug": "nfatwxue1xco5f00aewvk",
+    "name": "OT2OD30164)",
+    "title": "CROSS-CFDE SEMANTIC AND SPATIAL INTEROPERABILITY FOR ANATOMY",
+    "funder": "NIH",
+    "amount": 110000,
+    "received_amount": 0,
+    "investigators": [],
+    "date_start": "2020-09-23",
+    "date_end": "2022-09-22",
+    "type": "research"
+  },
+  {
+    "slug": "jbs6b179esff8ucqqykqp",
+    "name": "U2CDK114886",
+    "title": "Harmonizing KPMP/HuBMAP Data: Developing Novel Common Coordinate Framework User Interfaces",
+    "funder": "NIH",
+    "amount": 60000,
+    "received_amount": 0,
+    "investigators": [],
+    "date_start": "2020-01-01",
+    "date_end": "2021-06-30",
     "type": "research"
   },
   {
     "slug": "fun-78",
-    "name": "NSF DMS-1839167",
+    "name": "DMS-1839167",
     "title": "TRIPODS+X:RES:Collaborative Research: Multi-Level Graph Representation for Exploring Big Data",
     "funder": "National Science Foundation",
     "amount": 300000,
@@ -38,36 +181,21 @@
       "katy-borner"
     ],
     "date_start": "2018-10-01",
-    "date_end": "2021-09-30",
+    "date_end": "2023-09-30",
     "type": "research"
   },
   {
     "slug": "fun-81",
-    "name": "NIH 1OT2OD026671-01",
+    "name": "OT2OD026671",
     "title": "The Human Body Atlas: High-Resolution, Functional Mapping of Voxel, Vector, and Meta Datasets",
-    "funder": "National Institutes of Health",
-    "amount": 330000,
-    "received_amount": 330000,
+    "funder": "NIH",
+    "amount": 3479496,
+    "received_amount": 0,
     "investigators": [
       "katy-borner"
     ],
     "date_start": "2018-09-21",
-    "date_end": "2022-09-20",
-    "type": "research"
-  },
-  {
-    "slug": "fun-80",
-    "name": "NIH 1R01LM012832-01A1",
-    "title": "MyAura: Personalized Web Service for Epilepsy Management",
-    "funder": "National Institutes of Health",
-    "amount": 336733,
-    "received_amount": 336733,
-    "investigators": [
-      "luis-rocha",
-      "katy-borner"
-    ],
-    "date_start": "2018-09-10",
-    "date_end": "2022-05-31",
+    "date_end": "2022-06-20",
     "type": "research"
   },
   {

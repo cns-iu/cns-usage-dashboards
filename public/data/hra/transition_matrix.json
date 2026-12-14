@@ -3,172 +3,204 @@
     {
       "from_tool": "KG Explorer",
       "to_tool": "CDE",
-      "count": 41,
-      "probability": 0.4271
-    },
-    {
-      "from_tool": "FTU Explorer",
-      "to_tool": "KG Explorer",
-      "count": 34,
-      "probability": 0.4928
-    },
-    {
-      "from_tool": "KG Explorer",
-      "to_tool": "FTU Explorer",
-      "count": 26,
-      "probability": 0.2708
+      "count": 71,
+      "probability": 0.3604
     },
     {
       "from_tool": "KG Explorer",
       "to_tool": "EUI",
-      "count": 25,
-      "probability": 0.2604
+      "count": 65,
+      "probability": 0.3299
     },
     {
-      "from_tool": "CDE",
+      "from_tool": "FTU Explorer",
       "to_tool": "KG Explorer",
-      "count": 25,
-      "probability": 0.4902
+      "count": 60,
+      "probability": 0.48
+    },
+    {
+      "from_tool": "KG Explorer",
+      "to_tool": "FTU Explorer",
+      "count": 53,
+      "probability": 0.269
     },
     {
       "from_tool": "EUI",
       "to_tool": "KG Explorer",
-      "count": 18,
-      "probability": 0.4
+      "count": 47,
+      "probability": 0.47
+    },
+    {
+      "from_tool": "CDE",
+      "to_tool": "KG Explorer",
+      "count": 43,
+      "probability": 0.43
     },
     {
       "from_tool": "FTU Explorer",
       "to_tool": "CDE",
-      "count": 18,
-      "probability": 0.2609
+      "count": 32,
+      "probability": 0.256
     },
     {
       "from_tool": "FTU Explorer",
       "to_tool": "EUI",
-      "count": 16,
-      "probability": 0.2319
+      "count": 31,
+      "probability": 0.248
     },
     {
       "from_tool": "CDE",
       "to_tool": "FTU Explorer",
-      "count": 15,
-      "probability": 0.2941
+      "count": 28,
+      "probability": 0.28
+    },
+    {
+      "from_tool": "CDE",
+      "to_tool": "EUI",
+      "count": 26,
+      "probability": 0.26
     },
     {
       "from_tool": "EUI",
       "to_tool": "FTU Explorer",
-      "count": 14,
-      "probability": 0.3111
+      "count": 25,
+      "probability": 0.25
     },
     {
       "from_tool": "RUI",
       "to_tool": "EUI",
-      "count": 14,
-      "probability": 0.7368
-    },
-    {
-      "from_tool": "CDE",
-      "to_tool": "EUI",
-      "count": 9,
-      "probability": 0.1765
+      "count": 20,
+      "probability": 0.8
     },
     {
       "from_tool": "EUI",
       "to_tool": "RUI",
-      "count": 9,
-      "probability": 0.2
-    },
-    {
-      "from_tool": "KG Explorer",
-      "to_tool": "RUI",
-      "count": 4,
-      "probability": 0.0417
+      "count": 17,
+      "probability": 0.17
     },
     {
       "from_tool": "EUI",
       "to_tool": "CDE",
-      "count": 4,
-      "probability": 0.0889
+      "count": 11,
+      "probability": 0.11
+    },
+    {
+      "from_tool": "KG Explorer",
+      "to_tool": "RUI",
+      "count": 8,
+      "probability": 0.0406
+    },
+    {
+      "from_tool": "CDE",
+      "to_tool": "RUI",
+      "count": 3,
+      "probability": 0.03
     },
     {
       "from_tool": "RUI",
       "to_tool": "FTU Explorer",
       "count": 3,
-      "probability": 0.1579
+      "probability": 0.12
     },
     {
-      "from_tool": "CDE",
+      "from_tool": "FTU Explorer",
       "to_tool": "RUI",
       "count": 2,
-      "probability": 0.0392
+      "probability": 0.016
     },
     {
       "from_tool": "RUI",
       "to_tool": "CDE",
       "count": 1,
-      "probability": 0.0526
+      "probability": 0.04
     },
     {
       "from_tool": "RUI",
       "to_tool": "KG Explorer",
       "count": 1,
-      "probability": 0.0526
-    },
-    {
-      "from_tool": "FTU Explorer",
-      "to_tool": "RUI",
-      "count": 1,
-      "probability": 0.0145
+      "probability": 0.04
     }
   ],
   "top_paths": [
     {
       "path": "KG Explorer -> CDE",
-      "count": 14
-    },
-    {
-      "path": "FTU Explorer -> CDE",
-      "count": 13
-    },
-    {
-      "path": "FTU Explorer -> KG Explorer",
-      "count": 12
+      "count": 31
     },
     {
       "path": "KG Explorer -> EUI",
-      "count": 10
+      "count": 24
     },
     {
-      "path": "KG Explorer -> FTU Explorer",
-      "count": 8
+      "path": "FTU Explorer -> KG Explorer",
+      "count": 20
+    },
+    {
+      "path": "FTU Explorer -> CDE",
+      "count": 18
     },
     {
       "path": "CDE -> FTU Explorer",
-      "count": 8
+      "count": 14
+    },
+    {
+      "path": "CDE -> EUI",
+      "count": 14
+    },
+    {
+      "path": "KG Explorer -> FTU Explorer",
+      "count": 13
     },
     {
       "path": "CDE -> KG Explorer",
-      "count": 7
+      "count": 12
     },
     {
       "path": "FTU Explorer -> EUI",
-      "count": 7
+      "count": 12
     },
     {
       "path": "RUI -> EUI",
-      "count": 6
+      "count": 8
     },
     {
       "path": "KG Explorer -> CDE -> KG Explorer",
-      "count": 4
+      "count": 8
     },
     {
       "path": "KG Explorer -> FTU Explorer -> KG Explorer",
-      "count": 4
+      "count": 8
+    },
+    {
+      "path": "EUI -> KG Explorer",
+      "count": 6
+    },
+    {
+      "path": "KG Explorer -> RUI",
+      "count": 6
+    },
+    {
+      "path": "EUI -> FTU Explorer",
+      "count": 6
+    },
+    {
+      "path": "EUI -> CDE",
+      "count": 5
     },
     {
       "path": "EUI -> RUI -> EUI",
-      "count": 3
+      "count": 4
+    },
+    {
+      "path": "KG Explorer -> EUI -> KG Explorer",
+      "count": 4
+    },
+    {
+      "path": "EUI -> RUI",
+      "count": 4
+    },
+    {
+      "path": "FTU Explorer -> EUI -> FTU Explorer",
+      "count": 4
     },
     {
       "path": "FTU Explorer -> KG Explorer -> FTU Explorer",
@@ -179,49 +211,17 @@
       "count": 3
     },
     {
-      "path": "CDE -> EUI",
-      "count": 3
-    },
-    {
-      "path": "EUI -> FTU Explorer",
-      "count": 3
-    },
-    {
-      "path": "FTU Explorer -> EUI -> FTU Explorer",
-      "count": 3
-    },
-    {
-      "path": "EUI -> KG Explorer",
-      "count": 2
-    },
-    {
-      "path": "KG Explorer -> CDE -> FTU Explorer -> KG Explorer",
-      "count": 2
-    },
-    {
-      "path": "KG Explorer -> RUI",
-      "count": 2
-    },
-    {
-      "path": "EUI -> CDE",
-      "count": 2
-    },
-    {
-      "path": "FTU Explorer -> KG Explorer -> FTU Explorer -> KG Explorer",
-      "count": 2
-    },
-    {
       "path": "RUI -> EUI -> RUI",
-      "count": 2
+      "count": 3
     },
     {
-      "path": "KG Explorer -> EUI -> FTU Explorer",
-      "count": 1
+      "path": "EUI -> FTU Explorer -> EUI",
+      "count": 3
     },
     {
       "path": "KG Explorer -> CDE -> EUI",
-      "count": 1
+      "count": 2
     }
   ],
-  "sessions_with_sequences": 150
+  "sessions_with_sequences": 289
 }

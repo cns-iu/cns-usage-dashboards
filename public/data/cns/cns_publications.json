@@ -1,5 +1,116 @@
 [
   {
+    "slug": "7xcj7sciird7fwev579et",
+    "title": "The Companion Website",
+    "pub_date": "2026-10-13",
+    "doi": "doi.org/10.1038/s41592-026-03276-7",
+    "journal": "Nat Methods",
+    "authors": [
+      "Andreas Bueckle",
+      "Matthias Stahl",
+      "Kelly Krause",
+      "Torsten Moller",
+      "Helena Klara Jambor"
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/doi.org/10.1038/s41592-026-03276-7"
+  },
+  {
+    "slug": "0yjcu6bbuejps3l04knd2",
+    "title": "Auditing the Human BioMolecular Atlas Program (HuBMAP) Human Reference Atlas (HRA): An Evaluation of Core Digital Objects.",
+    "pub_date": "2026-09-21",
+    "doi": "https://doi.org/10.2218/ijdc.v20i1.1126.",
+    "journal": "20th International Digital Curation Conference (IDCC26)",
+    "authors": [
+      "Devan Ray Donaldson",
+      "Mary Nelson",
+      "Katy Borner"
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/10.2218/ijdc.v20i1.1126."
+  },
+  {
+    "slug": "c7e2okwvacu8bkg2ros5b",
+    "title": "AI-supported extraction of functional tissue unit properties for Human Reference Atlas construction.",
+    "pub_date": "2026-09-07",
+    "doi": "https://doi.org/10.1038/s42003-026-10850-4",
+    "journal": "Communications Biology",
+    "authors": [
+      "Yongxin Kong",
+      "Katy Borner"
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/10.1038/s42003-026-10850-4"
+  },
+  {
+    "slug": "byk0z7xs521wynelk2hr2",
+    "title": "Bridging Biomedical Atlas Ecosystem: Cross-Atlas Alignment And Scalable Tissue Specimen Registration",
+    "pub_date": "2026-08-18",
+    "doi": "10.64898/2026.08.13.744704",
+    "journal": "",
+    "authors": [
+      "Yashvardhan Jain",
+      "Bhargav Desai",
+      "Danial Qaurooni",
+      "Antara Bhavsar",
+      "Peter Kienle",
+      "et al."
+    ],
+    "type": "manuscript",
+    "url": "https://doi.org/10.64898/2026.08.13.744704"
+  },
+  {
+    "slug": "oluvawxa3xlq05xbes87v",
+    "title": "Organism-scale annotation with Pan-human Azimuth",
+    "pub_date": "2026-07-21",
+    "doi": "10.64898/2026.07.16.738997",
+    "journal": "",
+    "authors": [
+      "Sourav Sarkar",
+      "Zhuoyan Li",
+      "Gesmira Molla",
+      "Anagha Shenoy",
+      "Brian Zhang",
+      "et al."
+    ],
+    "type": "manuscript",
+    "url": "https://doi.org/10.64898/2026.07.16.738997"
+  },
+  {
+    "slug": "4ao3fkvkxjeg41sswvscz",
+    "title": "Multiscale harmonization and semantic integration of biomedical data enable biological insights through immersive exploration",
+    "pub_date": "2026-07-11",
+    "doi": "10.64898/2026.07.07.737090",
+    "journal": "",
+    "authors": [
+      "Andreas Bueckle",
+      "Chenchen Zhu",
+      "Alex Yh Wong",
+      "Archibald Enninful",
+      "Yang Miao",
+      "et al."
+    ],
+    "type": "manuscript",
+    "url": "https://doi.org/10.64898/2026.07.07.737090"
+  },
+  {
+    "slug": "3t7ud7yq7ankplsx4afev",
+    "title": "Vasculature segmentation in 3D hierarchical phase-contrast tomography images of human kidneys",
+    "pub_date": "2026-07-03",
+    "doi": "https://doi.org/10.1038/s41467-026-74050-8",
+    "journal": "Nature Communications",
+    "authors": [
+      "Yashvardhan Jain",
+      "Claire L Walsh",
+      "Ekin Yagis",
+      "Shahab Aslani",
+      "Sonal Nandanwar",
+      "et al."
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/10.1038/s41467-026-74050-8"
+  },
+  {
     "slug": "ghi4yk7yrla43oyeqprp1",
     "title": "The Common Fund Data Ecosystem (CFDE)",
     "pub_date": "2026-04-16",
@@ -32,6 +143,23 @@
     ],
     "type": "article-journal",
     "url": "https://doi.org/10.1038/s41597-026-06642-4"
+  },
+  {
+    "slug": "rxm8b67cdfu7mnli1wp46",
+    "title": "SenNet Portal: Build, Optimization and Usage",
+    "pub_date": "2026-02-06",
+    "doi": "10.64898/2026.02.06.704469",
+    "journal": "",
+    "authors": [
+      "Katy Borner",
+      "Philip Blood",
+      "Jonathan C Silverstein",
+      "Matthew Ruffalo",
+      "Rahul Satija",
+      "et al."
+    ],
+    "type": "manuscript",
+    "url": "https://doi.org/10.64898/2026.02.06.704469"
   },
   {
     "slug": "pub-485",
@@ -86,7 +214,7 @@
   },
   {
     "slug": "pub-477",
-    "title": " Atlas of Macroscopes: Interactive Data Visualizations",
+    "title": "Atlas of Macroscopes: Interactive Data Visualizations",
     "pub_date": "2025-09-30",
     "doi": "",
     "journal": "Cambridge, MA: The MIT Press",
@@ -116,24 +244,11 @@
     "url": "https://doi.org/10.1101/2025.09.23.678129"
   },
   {
-    "slug": "pub-481",
-    "title": "AI-Supported Extraction of Functional Tissue Unit Properties for Human Reference Atlas Construction",
-    "pub_date": "2025-09-13",
-    "doi": "10.1101/2025.09.11.675730",
-    "journal": "bioRxiv",
-    "authors": [
-      "Yongxin Kong",
-      "Katy Borner"
-    ],
-    "type": "manuscript",
-    "url": "https://doi.org/10.1101/2025.09.11.675730"
-  },
-  {
     "slug": "pub-483",
     "title": "Ontology-supported Integration of Gene Expression Data from Heterogeneous Subjects in KPMP and HuBMAP Resources for Systematic Kidney Disease Analysis",
     "pub_date": "2025-08-03",
     "doi": "",
-    "journal": "International Conference on Intelligent, Biology and Medicine (ICIBM), Columbus, Ohio ",
+    "journal": "International Conference on Intelligent Biology and Medicine (ICIBM), Columbus, Ohio",
     "authors": [
       "Ruopeng Wu",
       "Yichao Chen",
@@ -195,6 +310,23 @@
     ],
     "type": "manuscript",
     "url": "https://doi.org/10.1101/2025.04.10.648034"
+  },
+  {
+    "slug": "470z62pezinl4c1pkb7bj",
+    "title": "Enabling global image data sharing in the life sciences",
+    "pub_date": "2025-03-28",
+    "doi": "https://doi.org/10.1038/s41592-024-02585-z",
+    "journal": "Nature Methods",
+    "authors": [
+      "Peter Bajcsy",
+      "Screenivas Bhattiprolu",
+      "Katy Borner",
+      "Beth A Cimini",
+      "Lucy Collinson",
+      "et al."
+    ],
+    "type": "article-journal",
+    "url": "https://doi.org/10.1038/s41592-024-02585-z"
   },
   {
     "slug": "pub-464",
@@ -283,7 +415,7 @@
   },
   {
     "slug": "pub-460",
-    "title": "myAURA: a personalized health library for epilepsy management via knowledge graph sparsification and visualization ",
+    "title": "myAURA: a personalized health library for epilepsy management via knowledge graph sparsification and visualization",
     "pub_date": "2025-01-31",
     "doi": "10.1093/jamia/ocaf012",
     "journal": "Journal of the American Medical Informatics Association",
@@ -334,47 +466,13 @@
   },
   {
     "slug": "pub-472",
-    "title": " 19th International Conference on Scientometrics & Informetrics (ISSI) 2023 editorial",
+    "title": "19th International Conference on Scientometrics & Informetrics (ISSI) 2023 editorial",
     "pub_date": "2024-11-05",
     "doi": "10.1007/s11192-024-05185-y",
     "journal": "Scientometrics",
     "authors": [],
     "type": "periodical",
     "url": "https://doi.org/10.1007/s11192-024-05185-y"
-  },
-  {
-    "slug": "pub-463",
-    "title": "Vasculature segmentation in 3D hierarchical phase-contrast tomography images of human kidneys",
-    "pub_date": "2024-08-26",
-    "doi": "10.1101/2024.08.25.609595",
-    "journal": "bioRxiv",
-    "authors": [
-      "Yashvardhan Jain",
-      "Claire L Walsh",
-      "Ekin Yagis",
-      "Shahab Aslani",
-      "Sonal Nandanwar",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": "https://doi.org/10.1101/2024.08.25.609595"
-  },
-  {
-    "slug": "pub-442",
-    "title": "Enabling Global Image Data Sharing in the Life Sciences",
-    "pub_date": "2024-08-09",
-    "doi": "10.48550/arXiv.2401.13023",
-    "journal": "Arxiv- Quantitative Biology",
-    "authors": [
-      "Peter Bajcsy",
-      "Screenivas Bhattiprolu",
-      "Katy Borner",
-      "Beth A Cimini",
-      "Lucy Collinson",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": "https://doi.org/10.48550/arXiv.2401.13023"
   },
   {
     "slug": "pub-441",
@@ -392,35 +490,6 @@
     ],
     "type": "paper-conference",
     "url": ""
-  },
-  {
-    "slug": "pub-465",
-    "title": "Data Visualizations that improve the segmentation of medical images",
-    "pub_date": "2024-07-28",
-    "doi": "",
-    "journal": "Thesis, Doctor of Philosophy: Katy Börner, David Crandall, Minje Kim, Ariful Azad. Indiana University, Bloomington, IN.",
-    "authors": [
-      "Yingnan Ju"
-    ],
-    "type": "article-journal",
-    "url": ""
-  },
-  {
-    "slug": "pub-440",
-    "title": "The IBEX Knowledge-Base: Achieving more together with open science",
-    "pub_date": "2024-07-26",
-    "doi": "10.48550/arXiv.2407.19059",
-    "journal": "Arxiv- Quantitative Biology",
-    "authors": [
-      "Andrea J Radtke",
-      "Ifeanyichukwu Anidi",
-      "Leanne Arakkal",
-      "Armando Arroyo Mejias",
-      "Rebecca T Beuschel",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": "https://doi.org/10.48550/arXiv.2407.19059"
   },
   {
     "slug": "pub-438",
@@ -451,21 +520,6 @@
     ],
     "type": "article-journal",
     "url": "https://doi.org/10.1038/s41580-024-00738-8"
-  },
-  {
-    "slug": "pub-433",
-    "title": "Interactive Network visualization of opiod crisis research: a tool for reinforcing data linkage skills for public health policy researchers",
-    "pub_date": "2024-04-05",
-    "doi": "10.3389/frai.2024.1208874",
-    "journal": "Frontiers in Artificial Intelligence",
-    "authors": [
-      "Olga Scrivner",
-      "Thuy D Nguyen",
-      "Michael Ginda",
-      "Katy Borner"
-    ],
-    "type": "article-journal",
-    "url": "https://doi.org/10.3389/frai.2024.1208874"
   },
   {
     "slug": "pub-449",
@@ -535,7 +589,7 @@
     "title": "Visual Analytics for Data-Driven Understanding of the Substance Use Disorder Epidemic",
     "pub_date": "2024-01-28",
     "doi": "10.1177/00469580241227020",
-    "journal": "Sage Journals",
+    "journal": "INQUIRY: The Journal of Health Care Organization, Provision, and Financing",
     "authors": [
       "Danial Qaurooni",
       "Bruce W Herr Ii",
@@ -586,7 +640,7 @@
     "title": "Building a Human Reference Atlas",
     "pub_date": "2023-12-21",
     "doi": "10.1093/geroni/igad104.1556",
-    "journal": "Innovation in Aging 7(Supplement_1): 473 ",
+    "journal": "Innovation in Aging 7(Supplement_1): 473",
     "authors": [
       "Andreas Bueckle"
     ],
@@ -1153,38 +1207,6 @@
     "url": ""
   },
   {
-    "slug": "pub-397",
-    "title": "Comparing Completion Time, Accuracy, and Satisfaction in Virtual Reality vs. Desktop Implementation of the Common Coordinate Framework Registration User Interface (CCF RUI)",
-    "pub_date": "2021-02-24",
-    "doi": "",
-    "journal": "arXiv:2102.12030v1 [cs.HC]",
-    "authors": [
-      "Andreas Bueckle",
-      "Kilian Buehling",
-      "Patrick C Shih",
-      "Katy Borner"
-    ],
-    "type": "manuscript",
-    "url": ""
-  },
-  {
-    "slug": "pub-396",
-    "title": "Interactive Network Visualization of Opioid Crisis Related Data- Policy, Pharmaceutical, Training, and More",
-    "pub_date": "2021-02-10",
-    "doi": "",
-    "journal": "arXiv:2102.05596v1 [econ.EM]",
-    "authors": [
-      "Olga Scrivner",
-      "Elizabeth Mcavoy",
-      "Thuy Nguyen",
-      "Tenzin Choeden",
-      "Kosali Simon",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": ""
-  },
-  {
     "slug": "pub-408",
     "title": "Maps of Science, Technology, and Education",
     "pub_date": "2021-01-01",
@@ -1399,23 +1421,6 @@
     "url": "https://doi.org/10.1038/s41586-019-1629-x"
   },
   {
-    "slug": "pub-382",
-    "title": "Hiring in the substance use disorder treatment related sector during the first five years of Medicaid expansion",
-    "pub_date": "2019-08-01",
-    "doi": "",
-    "journal": " arXiv:1908.00216v1 [econ.GN]",
-    "authors": [
-      "Olga Scrivner",
-      "Thuy Nguyen",
-      "Kosali Simon",
-      "Esme Middaugh",
-      "Bledi Taska",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": ""
-  },
-  {
     "slug": "pub-381",
     "title": "Multi-level tree based approach for interactive graph visualization with semantic zoom",
     "pub_date": "2019-06-14",
@@ -1487,23 +1492,6 @@
     "authors": [],
     "type": "article-journal",
     "url": "https://doi.org/10.4230/DagRep.8.11.139"
-  },
-  {
-    "slug": "pub-380",
-    "title": "Mapping the Human Body at Cellular Resolution -- The NIH Common Fund Human BioMolecular Atlas Program",
-    "pub_date": "2019-03-18",
-    "doi": "",
-    "journal": "arXiv:1903.07231",
-    "authors": [
-      "Michael P Snyder",
-      "Shin Lin",
-      "Amanda Posgai",
-      "Mark Atkinson",
-      "Aviv Regev",
-      "et al."
-    ],
-    "type": "manuscript",
-    "url": ""
   },
   {
     "slug": "pub-374",
@@ -1690,7 +1678,7 @@
   },
   {
     "slug": "pub-457",
-    "title": " Plug-and-Play Macroscopes: Network Workbench (NWB), Science of Science Tool (Sci2), and Epidemiology Tool (EpiC)",
+    "title": "Plug-and-Play Macroscopes: Network Workbench (NWB), Science of Science Tool (Sci2), and Epidemiology Tool (EpiC)",
     "pub_date": "2018-01-18",
     "doi": "10.1007/978-1-4939-7131-2_306",
     "journal": "Encyclopedia of Social Network Analysis and Mining",
@@ -1856,7 +1844,7 @@
     "title": "Macroscopes for Making Sense of Science",
     "pub_date": "2017-07-09",
     "doi": "10.1145/3093338.3106387",
-    "journal": "In Practice and Experience in Advanced Research Computing 2017: Sustainability, Success and Impact ",
+    "journal": "In Practice and Experience in Advanced Research Computing 2017: Sustainability, Success and Impact",
     "authors": [
       "Katy Borner",
       "Elizabeth Record"
@@ -1987,7 +1975,7 @@
   },
   {
     "slug": "pub-347",
-    "title": "Visualizing Living Architecture: Augmented Reality Visualizations of Sensors, Actuators, and Signal Flows ",
+    "title": "Visualizing Living Architecture: Augmented Reality Visualizations of Sensors, Actuators, and Signal Flows",
     "pub_date": "2016-12-31",
     "doi": "",
     "journal": "White Papers",
@@ -2070,7 +2058,7 @@
   },
   {
     "slug": "pub-453",
-    "title": " Data Visualization Literacy",
+    "title": "Data Visualization Literacy",
     "pub_date": "2016-07-10",
     "doi": "",
     "journal": "In proceedings of The 27th ACM Conference On Hypertext And Social Media",
@@ -2596,22 +2584,6 @@
     "url": ""
   },
   {
-    "slug": "pub-320",
-    "title": " Collective Allocation of Science Funding: From Funding Agencies to Scientific Agency",
-    "pub_date": "2013-04-13",
-    "doi": "",
-    "journal": "arXiv:1304.1067",
-    "authors": [
-      "Johan Bollen",
-      "David Crandall",
-      "Damion Junk",
-      "Ying Ding",
-      "Katy Borner"
-    ],
-    "type": "manuscript",
-    "url": ""
-  },
-  {
     "slug": "pub-287",
     "title": "Digital Democracy The Structure and Dynamics of Political Communication in a Large Scale Social Media Stream",
     "pub_date": "2013-02-04",
@@ -2963,7 +2935,7 @@
   },
   {
     "slug": "pub-271",
-    "title": " MAPSustain: Visualising biomass and biofuel research ",
+    "title": "MAPSustain: Visualising biomass and biofuel research",
     "pub_date": "2011-03-10",
     "doi": "",
     "journal": "Proceedings of Making Visible the Invisible: Art, Design and Science in Data Visualization, Huddersfield, UK",
@@ -3302,7 +3274,7 @@
   },
   {
     "slug": "pub-236",
-    "title": "ID2 - A Scalable and Flexible Mixed-Media Information Visualization System for Public Learning Exhibits ",
+    "title": "ID2 - A Scalable and Flexible Mixed-Media Information Visualization System for Public Learning Exhibits",
     "pub_date": "2009-06-22",
     "doi": "",
     "journal": "Proceedings of the World Conference on Educational Multimedia, Hypermedia and Telecommunications, Honolulu, HI",

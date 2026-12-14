@@ -45,3 +45,6 @@ __pycache__/
 # data files (large, not for version control)
 /data/
 *.parquet
+
+# python env
+.venv/

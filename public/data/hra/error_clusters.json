@@ -1,73 +1,107 @@
 {
   "clusters": [
     {
+      "cluster_id": 0,
+      "label": "Misc error",
+      "count": 3202538,
+      "pct": 96.53,
+      "top_terms": [
+        "replacestate",
+        "history",
+        "url",
+        "object",
+        "origin url",
+        "url created",
+        "document origin",
+        "state"
+      ],
+      "sample_error": "Failed to execute 'replaceState' on 'History': A history state object with URL 'https://mirror.example.org/hra/omap/7-lung-cell-dive/v1.0/dx.doi.org/10.17504/landmark/ref-organ/schema/vascular-geometry/ref-organ/millitom"
+    },
+    {
       "cluster_id": 1,
       "label": "HTTP network failure",
-      "count": 24114,
-      "pct": 48.1,
+      "count": 62044,
+      "pct": 1.87,
       "top_terms": [
         "error http",
-        "error",
+        "unknown",
+        "unknown error",
+        "response unknown",
         "failure response",
         "response",
-        "failure",
         "http failure",
-        "http",
-        "response unknown"
+        "failure"
       ],
       "sample_error": "Http failure response for https://humanatlas.io/assets/content/landing-page/data.yaml: 0 Unknown Error"
     },
     {
-      "cluster_id": 0,
+      "cluster_id": 3,
       "label": "KG Explorer icon network error",
-      "count": 10719,
-      "pct": 21.38,
+      "count": 15767,
+      "pct": 0.48,
       "top_terms": [
-        "hh",
-        "error",
-        "hh _error",
-        "_error hh",
-        "error hh",
-        "hh error",
+        "_error error",
+        "error _error",
         "_error",
-        "ph"
+        "error error",
+        "error",
+        "error retrieving",
+        "retrieving icon",
+        "retrieving"
       ],
-      "sample_error": "Error retrieving icon social:instagram! Http failure response for https://cdn.humanatlas.io/ui/kg-explorer/assets/icons/social/instagram.svg: 0 Unknown Error"
+      "sample_error": "Error retrieving icon misc:publications! Http failure response for https://humanatlas.io/assets/icons/misc/publications.svg: 0 Unknown Error"
     },
     {
       "cluster_id": 2,
       "label": "HRA Pop Visualizer crash",
-      "count": 8126,
-      "pct": 16.21,
+      "count": 14150,
+      "pct": 0.43,
       "top_terms": [
+        "chart",
+        "chart element",
+        "visualizer bar",
         "visualizer",
         "bar",
-        "hra pop",
-        "hra",
-        "visualizer bar",
-        "chart element",
         "pop visualizer",
-        "pop"
+        "bar graph",
+        "element hra"
       ],
       "sample_error": "nan"
     },
     {
-      "cluster_id": 3,
-      "label": "KG Explorer icon 404",
-      "count": 7171,
-      "pct": 14.3,
+      "cluster_id": 7,
+      "label": "404 Not Found",
+      "count": 12028,
+      "pct": 0.36,
       "top_terms": [
-        "mz",
-        "error",
-        "mz error",
-        "mz _error",
-        "error mz",
-        "_error mz",
-        "_error",
-        "xd"
+        "response 404",
+        "404",
+        "404 ok",
+        "ok",
+        "error http",
+        "failure response",
+        "response",
+        "http failure"
       ],
-      "sample_error": "Error retrieving icon organ:lymph-nodes! Http failure response for https://cdn.humanatlas.io/ui/kg-explorer/assets/icons/organ/lymph-nodes.svg: 404 OK"
+      "sample_error": "Http failure response for https://cns-iu.github.io/panel5/assets/resources.yml: 404 OK"
+    },
+    {
+      "cluster_id": 4,
+      "label": "Malformed SVG icon",
+      "count": 10989,
+      "pct": 0.33,
+      "top_terms": [
+        "gf",
+        "error gf",
+        "_error gf",
+        "gf _error",
+        "gf error",
+        "_error",
+        "error error",
+        "fc"
+      ],
+      "sample_error": "Error retrieving icon organ:blood-vasculature! <svg> tag not found"
     }
   ],
-  "total_error_rows": 50130
+  "total_error_rows": 3317516
 }

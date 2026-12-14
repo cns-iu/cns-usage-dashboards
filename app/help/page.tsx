@@ -37,7 +37,7 @@ export default function HelpPage() {
             <div className="w-2 h-2 rounded-full bg-blue-500" />
             <span className="font-semibold text-zinc-800 dark:text-zinc-200">HRA (humanatlas.io)</span>
           </div>
-          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/2026-04-06_hra-logs.parquet</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/hra/2026-12-13_hra-logs.parquet</span></div>
           <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Date range:</span> <span className="font-mono text-xs">{hraMetadata.first_date} – {hraMetadata.last_date}</span></div>
           <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Sites:</span> <span className="text-xs">Apps, Portal, KG, API, CDN, Events</span></div>
         </div>
@@ -46,7 +46,7 @@ export default function HelpPage() {
             <div className="w-2 h-2 rounded-full bg-amber-500" />
             <span className="font-semibold text-zinc-800 dark:text-zinc-200">CNS (cns.iu.edu)</span>
           </div>
-          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/2026-04-06_cns-logs.parquet</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/cns/2026-12-03_cns-logs.parquet</span></div>
           <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Date range:</span> <span className="font-mono text-xs">{cnsMetadata.first_date} – {cnsMetadata.last_date}</span></div>
           <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Sites:</span> <span className="text-xs">CNS</span></div>
         </div>

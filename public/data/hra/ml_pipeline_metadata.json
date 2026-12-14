@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-06-02T11:12:22+00:00",
-  "input_parquet": "data/hra/2026-05-26_hra-logs.parquet",
+  "generated_at_utc": "2026-12-14T20:15:30+00:00",
+  "input_parquet": "data/hra/2026-12-13_hra-logs.parquet",
   "output_dir": "public/data/hra",
   "forecast_horizon_months": 6,
   "rows": {
-    "monthly_points": 126,
-    "event_rows": 216036,
-    "sessions": 16407,
-    "transactions": 16407
+    "monthly_points": 161,
+    "event_rows": 3644897,
+    "sessions": 3241317,
+    "transactions": 3241317
   },
   "outputs": [
     "forecast_tool_visits.json",

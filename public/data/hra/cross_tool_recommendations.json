@@ -3,74 +3,65 @@
     {
       "source_tool": "CDE",
       "recommended_tool": "FTU Explorer",
-      "support": 0.0044,
-      "confidence": 0.0557,
-      "lift": 0.9859,
-      "co_sessions": 32,
-      "basis": "confidence_fallback"
+      "support": 0.0,
+      "confidence": 0.0475,
+      "lift": 128.0795,
+      "co_sessions": 56,
+      "basis": "lift"
     },
     {
       "source_tool": "CDE",
-      "recommended_tool": "KG Explorer",
-      "support": 0.0058,
-      "confidence": 0.0732,
-      "lift": 0.1128,
-      "co_sessions": 42,
-      "basis": "confidence_fallback"
+      "recommended_tool": "EUI",
+      "support": 0.0,
+      "confidence": 0.028,
+      "lift": 36.6183,
+      "co_sessions": 33,
+      "basis": "lift"
     },
     {
       "source_tool": "EUI",
       "recommended_tool": "FTU Explorer",
-      "support": 0.003,
-      "confidence": 0.0152,
-      "lift": 0.2694,
-      "co_sessions": 22,
+      "support": 0.0,
+      "confidence": 0.0175,
+      "lift": 47.1153,
+      "co_sessions": 43,
       "basis": "confidence_fallback"
     },
     {
       "source_tool": "EUI",
       "recommended_tool": "KG Explorer",
-      "support": 0.003,
-      "confidence": 0.0152,
-      "lift": 0.0235,
-      "co_sessions": 22,
+      "support": 0.0,
+      "confidence": 0.0219,
+      "lift": 0.022,
+      "co_sessions": 54,
       "basis": "confidence_fallback"
     },
     {
       "source_tool": "FTU Explorer",
       "recommended_tool": "CDE",
-      "support": 0.0044,
-      "confidence": 0.0777,
-      "lift": 0.9859,
-      "co_sessions": 32,
-      "basis": "confidence_fallback"
+      "support": 0.0,
+      "confidence": 0.0469,
+      "lift": 128.0795,
+      "co_sessions": 56,
+      "basis": "lift"
     },
     {
       "source_tool": "FTU Explorer",
-      "recommended_tool": "KG Explorer",
-      "support": 0.0056,
-      "confidence": 0.0995,
-      "lift": 0.1534,
-      "co_sessions": 41,
-      "basis": "confidence_fallback"
+      "recommended_tool": "EUI",
+      "support": 0.0,
+      "confidence": 0.036,
+      "lift": 47.1153,
+      "co_sessions": 43,
+      "basis": "lift"
     },
     {
       "source_tool": "RUI",
       "recommended_tool": "EUI",
-      "support": 0.0023,
-      "confidence": 0.0565,
-      "lift": 0.285,
-      "co_sessions": 17,
-      "basis": "confidence_fallback"
-    },
-    {
-      "source_tool": "RUI",
-      "recommended_tool": "KG Explorer",
-      "support": 0.0007,
-      "confidence": 0.0166,
-      "lift": 0.0256,
-      "co_sessions": 5,
-      "basis": "confidence_fallback"
+      "support": 0.0,
+      "confidence": 0.0433,
+      "lift": 56.5975,
+      "co_sessions": 26,
+      "basis": "lift"
     }
   ]
 }

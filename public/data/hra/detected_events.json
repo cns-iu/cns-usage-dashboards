@@ -16,6 +16,14 @@
     "to_value": 7140
   },
   {
+    "tool": "KG Explorer",
+    "month": "2025-12",
+    "event_type": "level_shift",
+    "magnitude_pct": 1913.1,
+    "baseline_before": 433.44,
+    "baseline_after": 8725.69
+  },
+  {
     "tool": "RUI",
     "month": "2024-10",
     "event_type": "mom_spike",
@@ -62,6 +70,30 @@
     "magnitude_pct": 257.3,
     "from_value": 351,
     "to_value": 1254
+  },
+  {
+    "tool": "RUI",
+    "month": "2026-10",
+    "event_type": "mom_spike",
+    "magnitude_pct": 251.4,
+    "from_value": 183,
+    "to_value": 643
+  },
+  {
+    "tool": "CDE",
+    "month": "2026-07",
+    "event_type": "mom_spike",
+    "magnitude_pct": 238.0,
+    "from_value": 200,
+    "to_value": 676
+  },
+  {
+    "tool": "RUI",
+    "month": "2026-06",
+    "event_type": "mom_spike",
+    "magnitude_pct": 207.0,
+    "from_value": 143,
+    "to_value": 439
   },
   {
     "tool": "KG Explorer",
