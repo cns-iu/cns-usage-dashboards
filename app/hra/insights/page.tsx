@@ -114,9 +114,9 @@ const totalSrcErrors = errSrc.reduce((s, d) => s + d.errors, 0);
 const errMsgs = (errorBreakdown as { by_message: { message: string; errors: number }[] }).by_message;
 const sumMsgs = (needle: string) => errMsgs.filter(d => d.message.includes(needle)).reduce((s, d) => s + d.errors, 0);
 const kgIconErrors   = sumMsgs("cdn.humanatlas.io/ui/kg-explorer");
-const ftuEmbedErrors = sumMsgs("cns-iu.github.io/panel5");
+const euiNullErrors  = sumMsgs("Cannot read properties of null (reading '0')");
 const techApiErrors  = sumMsgs("technology-names");
-const fixableErrors  = kgIconErrors + ftuEmbedErrors + techApiErrors;
+const fixableErrors  = kgIconErrors + techApiErrors + euiNullErrors;
 const fixablePct     = totalSrcErrors > 0 ? Math.round((fixableErrors / totalSrcErrors) * 100) : 0;
 
 // ID 5: KG Explorer trajectory (derived from monthly data)
@@ -422,11 +422,11 @@ const insights = [
     title: `${fixablePct}% of all errors come from 3 fixable issues`,
     metric: `${fixableErrors.toLocaleString()} of ${totalSrcErrors.toLocaleString()} errors traceable to specific root causes`,
     implication:
-      "Fix in priority order: (1) Audit KG Explorer CDN paths for icon assets. (2) Publish resources.yml / links.yml for the FTU Explorer embed at cns-iu.github.io/panel5. (3) Patch API CORS on the technology-names endpoint.",
+      "Fix in priority order: (1) Audit KG Explorer CDN paths for icon assets. (2) Patch API CORS on the technology-names endpoint. (3) Add a null guard in EUI's getLastPickedObject before index [0]. (The Oct 2026 FTU embed 404s at cns-iu.github.io/panel5 were fixed Nov 4.)",
     data: [
       { label: "KG Explorer icon CDN failures", value: `${kgIconErrors.toLocaleString()} errors`   },
-      { label: "FTU embed config 404s",         value: `${ftuEmbedErrors.toLocaleString()} errors` },
       { label: "technology-names CORS",         value: `${techApiErrors.toLocaleString()} errors`  },
+      { label: "EUI empty-selection crash",     value: `${euiNullErrors.toLocaleString()} errors`  },
     ],
   },
   {

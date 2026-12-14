@@ -478,23 +478,23 @@ export default function ToolsPage() {
           <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
             <div className="flex items-center gap-2">
               <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #2</span>
-              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">10,750 errors</span>
-            </div>
-            <p className="text-xs text-zinc-700 dark:text-zinc-300">
-              <span className="font-semibold">FTU Explorer embed config 404s</span> — the copy embedded at
-              cns-iu.github.io/panel5 requests <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">assets/resources.yml</code> and <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">assets/links.yml</code>, which don&apos;t exist (Oct 2026 spike).
-              Publish the files or point the embed at the hosted config.
-            </p>
-          </div>
-          <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #3</span>
               <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">6,444 errors</span>
             </div>
             <p className="text-xs text-zinc-700 dark:text-zinc-300">
               <span className="font-semibold">API request blocked before response</span> — the technology list request
               fails before any HTTP status comes back, so users see loading failures instead of a clear server message.
               Fix CORS policy and cross-origin routing on <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">apps.humanatlas.io/api/v1</code>.
+            </p>
+          </div>
+          <div className="bg-zinc-200/70 dark:bg-zinc-800/50 rounded-lg p-3 flex flex-col gap-1.5">
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-medium px-1.5 py-0.5 rounded bg-red-500/15 text-red-400">Fix #3</span>
+              <span className="text-xs text-zinc-600 dark:text-zinc-400 font-medium">2,251 errors</span>
+            </div>
+            <p className="text-xs text-zinc-700 dark:text-zinc-300">
+              <span className="font-semibold">EUI selection state is sometimes empty</span> — the 3D picker tries to read
+              the first selected item even when nothing is selected, causing a client crash.
+              Add a null/length guard in <code className="text-zinc-600 dark:text-zinc-400 text-[10px]">getLastPickedObject</code> before indexing.
             </p>
           </div>
         </div>
@@ -524,7 +524,7 @@ export default function ToolsPage() {
 
       <ChartCard
         title="Error Volume Over Time"
-        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + CDN icon failures · Oct 2026 spike = FTU embed 404s · excludes a third-party KG Explorer mirror's error loop (Oct 2026)"
+        subtitle="Monthly error events by source (tools + Portal/Other) · Oct 2025 spike = KG launch + CDN icon failures · Oct 2026 spike = FTU embed 404s (fixed Nov 4) · excludes a third-party KG Explorer mirror's error loop (Oct 2026)"
         badge="Error Trend"
         badgeColor="bg-red-500/10 text-red-400 border-red-500/20"
       >
@@ -543,8 +543,8 @@ export default function ToolsPage() {
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               After falling to ~3K/month in early 2026, errors climbed to{" "}
               <span className="text-red-400 font-semibold">7,723 → 8,092 → 18,226 → 9,482</span> in Aug–Nov 2026.
-              The Oct spike is FTU Explorer embedded at cns-iu.github.io/panel5 failing to load its
-              resources.yml / links.yml (404); KG Explorer icon failures persist.
+              The Oct spike was FTU Explorer embedded at cns-iu.github.io/panel5 failing to load its
+              resources.yml / links.yml (404), fixed Nov 4, 2026; KG Explorer icon failures persist.
             </p>
           </div>
           <div className="flex flex-col gap-1">
