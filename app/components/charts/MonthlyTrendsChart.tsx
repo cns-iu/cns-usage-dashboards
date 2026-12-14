@@ -58,15 +58,15 @@ const EVENT_STYLE: Record<string, { color: string; borderColor: string; bgColor:
 
 // ── Component ────────────────────────────────────────────────────────────────
 
+const PREPRINT_JOURNALS = ["biorxiv", "arxiv", "medrxiv"];
+const isPreprint = (journal: string) => PREPRINT_JOURNALS.some((p) => journal.toLowerCase().includes(p));
+
 export default function MonthlyTrendsChart({ data, events = [], publications = [] }: Props) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
 
   const months = useMemo(() => data.map((d) => formatMonth(d.month_year)), [data]);
 
   // Aggregate publications by month, split by preprint vs published
-  const PREPRINT_JOURNALS = ["biorxiv", "arxiv", "medrxiv"];
-  const isPreprint = (journal: string) => PREPRINT_JOURNALS.some((p) => journal.toLowerCase().includes(p));
-
   const { pubsByMonth, pubBarPublished, pubBarPreprint, maxPubs, totalPubs } = useMemo(() => {
     const map = new Map<string, PubMonth>();
     for (const pub of publications) {
@@ -175,8 +175,6 @@ export default function MonthlyTrendsChart({ data, events = [], publications = [
           return title.split("(")[0].replace(/^HuBMAP /, "").trim();
         };
 
-        // Stagger release labels to avoid overlap
-        let releaseIdx = 0;
         for (const [monthLabel, evs] of eventsByMonth) {
           for (const ev of evs) {
             const style = EVENT_STYLE[ev.type] || EVENT_STYLE.social;

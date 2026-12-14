@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local Python env and data (not part of the app)
+    ".venv/**",
+    "data/**",
   ]),
 ]);
 

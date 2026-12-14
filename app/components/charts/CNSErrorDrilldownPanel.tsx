@@ -47,35 +47,27 @@ function formatMonth(m: string): string {
 }
 
 export default function CNSErrorDrilldownPanel({ monthlyErrors, topErrorsByMonth }: Props) {
-  const months = monthlyErrors.map((d) => d.month_year);
+  const months = useMemo(() => monthlyErrors.map((d) => d.month_year), [monthlyErrors]);
   const totals = monthlyErrors.map((d) => d.total_errors);
 
-  const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
-  const [pinned, setPinned] = useState(false);
+  // Hover previews a month; click pins it (click again to unpin). Functional updates keep
+  // the handlers stable so ECharts doesn't re-bind events on every render.
+  const [selection, setSelection] = useState<{ idx: number | null; pinned: boolean }>({ idx: null, pinned: false });
+  const selectedIdx = selection.idx;
 
-  const handleHover = useCallback(
-    (params: { dataIndex: number }) => {
-      if (!pinned) setSelectedIdx(params.dataIndex);
-    },
-    [pinned],
-  );
+  const handleHover = useCallback((params: { dataIndex: number }) => {
+    setSelection((s) => (s.pinned ? s : { idx: params.dataIndex, pinned: false }));
+  }, [setSelection]);
 
-  const handleClick = useCallback(
-    (params: { dataIndex: number }) => {
-      if (pinned && selectedIdx === params.dataIndex) {
-        setPinned(false);
-        setSelectedIdx(null);
-      } else {
-        setSelectedIdx(params.dataIndex);
-        setPinned(true);
-      }
-    },
-    [pinned, selectedIdx],
-  );
+  const handleClick = useCallback((params: { dataIndex: number }) => {
+    setSelection((s) =>
+      s.pinned && s.idx === params.dataIndex ? { idx: null, pinned: false } : { idx: params.dataIndex, pinned: true },
+    );
+  }, [setSelection]);
 
   const handleMouseOut = useCallback(() => {
-    if (!pinned) setSelectedIdx(null);
-  }, [pinned]);
+    setSelection((s) => (s.pinned ? s : { idx: null, pinned: false }));
+  }, [setSelection]);
 
   // Resolve errors for selected period
   const errors: ErrorEntry[] = useMemo(() => {
@@ -162,9 +154,9 @@ export default function CNSErrorDrilldownPanel({ monthlyErrors, topErrorsByMonth
                 ({totalErrors.toLocaleString()} errors)
               </span>
             </p>
-            {pinned ? (
+            {selection.pinned ? (
               <button
-                onClick={() => { setPinned(false); setSelectedIdx(null); }}
+                onClick={() => setSelection({ idx: null, pinned: false })}
                 className="text-[10px] text-zinc-500 hover:text-zinc-300 border border-zinc-300 dark:border-zinc-700 rounded px-1.5 py-0.5 transition-colors"
               >
                 unpin

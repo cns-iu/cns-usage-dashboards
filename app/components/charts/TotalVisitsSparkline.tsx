@@ -92,7 +92,6 @@ export default function TotalVisitsSparkline({ data, events = [], publications =
     const lines: any[] = [];
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const areas: any[] = [];
-    let releaseIdx = 0;
     for (const ev of events) {
       const label = formatMonth(ev.date);
       const color = EVENT_COLORS[ev.type] ?? "#71717a";
@@ -113,7 +112,6 @@ export default function TotalVisitsSparkline({ data, events = [], publications =
           lineStyle: { color, type: "dashed" as const, width: 1 },
           label: { show: true, formatter: ev.title.split(" — ")[0], color, fontSize: 9, position: "insideEndTop", rotate: 90 },
         });
-        releaseIdx++;
       }
     }
     return { releaseLines: lines, workshopAreas: areas };
