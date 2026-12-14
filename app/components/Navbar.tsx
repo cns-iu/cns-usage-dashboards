@@ -6,6 +6,7 @@ import { useState } from "react";
 import { useTheme } from "next-themes";
 import hraMetadata from "../../public/data/hra/data_metadata.json";
 import cnsMetadata from "../../public/data/cns/cns_data_metadata.json";
+import wppMetadata from "../../public/data/wpp/wpp_data_metadata.json";
 
 function _fmtDate(iso: string) {
   const [y, m, d] = iso.split("-");
@@ -13,30 +14,67 @@ function _fmtDate(iso: string) {
   return `${parseInt(d)} ${mon[parseInt(m) - 1]} '${y.slice(2)}`;
 }
 
-const HRA_RANGE = hraMetadata.first_date && hraMetadata.last_date
-  ? `${_fmtDate(hraMetadata.first_date)} – ${_fmtDate(hraMetadata.last_date)}`
-  : "";
-const CNS_RANGE = cnsMetadata.first_date && cnsMetadata.last_date
-  ? `${_fmtDate(cnsMetadata.first_date)} – ${_fmtDate(cnsMetadata.last_date)}`
-  : "";
+function _range(meta: { first_date?: string; last_date?: string }) {
+  return meta.first_date && meta.last_date ? `${_fmtDate(meta.first_date)} – ${_fmtDate(meta.last_date)}` : "";
+}
 
-const hraLinks = [
-  { href: "/hra",          label: "Overview"            },
-  { href: "/hra/tools",     label: "Usage + Reliability" },
-  { href: "/hra/features",  label: "Tool Behaviour"      },
-  { href: "/hra/geo",       label: "Geography"           },
-  { href: "/hra/journeys",  label: "Journeys"            },
-  { href: "/hra/insights",  label: "Insights"            },
-  { href: "/hra/ml",        label: "ML Lab"              },
-];
+type SiteKey = "cns" | "hra" | "wpp";
 
-const cnsLinks = [
-  { href: "/cns",           label: "Overview"          },
-  { href: "/cns/traffic",   label: "Traffic"           },
-  { href: "/cns/content",   label: "Content"           },
-  { href: "/cns/geo",       label: "Geography"         },
-  { href: "/cns/errors",    label: "Errors + Security" },
-  { href: "/cns/referrers", label: "Referrers"         },
+interface SiteConfig {
+  key: SiteKey;
+  label: string;
+  dots: [string, string, string];
+  range: string;
+  links: { href: string; label: string }[];
+}
+
+/** Site toggle order: CNS, HRA, WPP. */
+const SITES: SiteConfig[] = [
+  {
+    key: "cns",
+    label: "CNS",
+    dots: ["bg-amber-500", "bg-orange-500", "bg-red-500"],
+    range: _range(cnsMetadata),
+    links: [
+      { href: "/cns",           label: "Overview"          },
+      { href: "/cns/traffic",   label: "Traffic"           },
+      { href: "/cns/content",   label: "Content"           },
+      { href: "/cns/geo",       label: "Geography"         },
+      { href: "/cns/errors",    label: "Errors + Security" },
+      { href: "/cns/referrers", label: "Referrers"         },
+    ],
+  },
+  {
+    key: "hra",
+    label: "HRA",
+    dots: ["bg-blue-500", "bg-violet-500", "bg-emerald-500"],
+    range: _range(hraMetadata),
+    links: [
+      { href: "/hra",           label: "Overview"            },
+      { href: "/hra/tools",     label: "Usage + Reliability" },
+      { href: "/hra/features",  label: "Tool Behaviour"      },
+      { href: "/hra/geo",       label: "Geography"           },
+      { href: "/hra/journeys",  label: "Journeys"            },
+      { href: "/hra/insights",  label: "Insights"            },
+      { href: "/hra/ml",        label: "ML Lab"              },
+    ],
+  },
+  {
+    key: "wpp",
+    label: "WPP",
+    dots: ["bg-teal-500", "bg-cyan-500", "bg-sky-500"],
+    range: _range(wppMetadata),
+    links: [
+      { href: "/wpp",              label: "Overview"          },
+      { href: "/wpp/traffic",      label: "Traffic"           },
+      { href: "/wpp/content",      label: "Content"           },
+      { href: "/wpp/interactions", label: "Interactions"      },
+      { href: "/wpp/geo",          label: "Geography"         },
+      { href: "/wpp/errors",       label: "Errors + Security" },
+      { href: "/wpp/referrers",    label: "Referrers"         },
+      { href: "/wpp/insights",     label: "Insights"          },
+    ],
+  },
 ];
 
 function ThemeToggle() {
@@ -79,29 +117,22 @@ function HelpButton({ active }: { active: boolean }) {
   );
 }
 
-function SiteToggle({ isHRA, isCNS }: { isHRA: boolean; isCNS: boolean }) {
+function SiteToggle({ active }: { active: SiteKey }) {
   return (
     <div className="flex items-center bg-zinc-100 dark:bg-zinc-800 rounded-lg p-0.5">
-      <Link
-        href="/hra"
-        className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all ${
-          isHRA
-            ? "bg-white dark:bg-zinc-700 text-zinc-900 dark:text-zinc-50 shadow-sm"
-            : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300"
-        }`}
-      >
-        HRA
-      </Link>
-      <Link
-        href="/cns"
-        className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all ${
-          isCNS
-            ? "bg-white dark:bg-zinc-700 text-zinc-900 dark:text-zinc-50 shadow-sm"
-            : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300"
-        }`}
-      >
-        CNS
-      </Link>
+      {SITES.map((site) => (
+        <Link
+          key={site.key}
+          href={`/${site.key}`}
+          className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all ${
+            active === site.key
+              ? "bg-white dark:bg-zinc-700 text-zinc-900 dark:text-zinc-50 shadow-sm"
+              : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300"
+          }`}
+        >
+          {site.label}
+        </Link>
+      ))}
     </div>
   );
 }
@@ -109,17 +140,15 @@ function SiteToggle({ isHRA, isCNS }: { isHRA: boolean; isCNS: boolean }) {
 export default function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const isCNS = pathname.startsWith("/cns");
-  const isHRA = pathname.startsWith("/hra");
-  const navLinks = isCNS ? cnsLinks : hraLinks;
-  const dataRange = isCNS ? CNS_RANGE : HRA_RANGE;
+  // Default to HRA on non-dashboard routes (landing, help), as before.
+  const site = SITES.find((s) => pathname.startsWith(`/${s.key}`)) ?? SITES[1];
+  const navLinks = site.links;
+  const dataRange = site.range;
+  const isActive = (href: string) => (href === `/${site.key}` ? pathname === href : pathname.startsWith(href));
 
   const linkClass = (href: string) => {
-    const isActive = isCNS
-      ? (href === "/cns" ? pathname === "/cns" : pathname.startsWith(href))
-      : (href === "/hra" ? pathname === "/hra" : pathname.startsWith(href));
     return `px-3 py-1.5 rounded-md text-sm font-medium transition-colors ${
-      isActive
+      isActive(href)
         ? "bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-50"
         : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-200 hover:bg-zinc-200/70 dark:hover:bg-zinc-800/50"
     }`;
@@ -132,15 +161,15 @@ export default function Navbar() {
 
           {/* Toggle + Logo */}
           <div className="flex items-center gap-3">
-            <SiteToggle isHRA={isHRA} isCNS={isCNS} />
+            <SiteToggle active={site.key} />
             <div className="flex items-center gap-1.5">
-              <div className={`w-2 h-2 rounded-full ${isCNS ? "bg-amber-500" : "bg-blue-500"}`} />
-              <div className={`w-2 h-2 rounded-full ${isCNS ? "bg-orange-500" : "bg-violet-500"}`} />
-              <div className={`w-2 h-2 rounded-full ${isCNS ? "bg-red-500" : "bg-emerald-500"}`} />
+              {site.dots.map((dot) => (
+                <div key={dot} className={`w-2 h-2 rounded-full ${dot}`} />
+              ))}
             </div>
-            <Link href={isCNS ? "/cns" : "/hra"} className="flex items-center gap-2">
+            <Link href={`/${site.key}`} className="flex items-center gap-2">
               <span className="font-semibold text-zinc-900 dark:text-zinc-50 tracking-tight">
-                {isCNS ? "CNS" : "HRA"}
+                {site.label}
               </span>
               <span className="text-zinc-400 dark:text-zinc-500 text-sm font-medium">Analytics</span>
             </Link>
@@ -195,7 +224,7 @@ export default function Navbar() {
               href={link.href}
               onClick={() => setOpen(false)}
               className={`block py-2 px-3 rounded-md text-sm font-medium transition-colors ${
-                (isCNS ? (link.href === "/cns" ? pathname === "/cns" : pathname.startsWith(link.href)) : (link.href === "/hra" ? pathname === "/hra" : pathname.startsWith(link.href)))
+                isActive(link.href)
                   ? "bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-50"
                   : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-200 hover:bg-zinc-200/70 dark:hover:bg-zinc-800/50"
               }`}

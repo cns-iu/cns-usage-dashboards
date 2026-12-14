@@ -1,11 +1,12 @@
 #!/bin/bash
 #
-# Run the complete data pipeline for HRA + CNS analytics dashboard.
+# Run the complete data pipeline for the CNS + HRA + WPP analytics dashboard.
 #
 # Usage:
 #   ./data_processing/run_all.sh              # Run everything
 #   ./data_processing/run_all.sh --hra-only   # HRA pipeline only
 #   ./data_processing/run_all.sh --cns-only   # CNS pipeline only
+#   ./data_processing/run_all.sh --wpp-only   # WPP pipeline only
 #   ./data_processing/run_all.sh --skip-fetch  # Skip PubMed/GitHub fetches (use cached data)
 #
 # Prerequisites:
@@ -27,18 +28,20 @@ NC='\033[0m'
 # Parse args
 RUN_HRA=true
 RUN_CNS=true
+RUN_WPP=true
 SKIP_FETCH=false
 
 for arg in "$@"; do
   case $arg in
-    --hra-only)  RUN_CNS=false ;;
-    --cns-only)  RUN_HRA=false ;;
+    --hra-only)  RUN_CNS=false; RUN_WPP=false ;;
+    --cns-only)  RUN_HRA=false; RUN_WPP=false ;;
+    --wpp-only)  RUN_HRA=false; RUN_CNS=false ;;
     --skip-fetch) SKIP_FETCH=true ;;
   esac
 done
 
 echo -e "${BLUE}════════════════════════════════════════════════════${NC}"
-echo -e "${BLUE}  HRA + CNS Analytics — Data Pipeline${NC}"
+echo -e "${BLUE}  CNS + HRA + WPP Analytics — Data Pipeline${NC}"
 echo -e "${BLUE}════════════════════════════════════════════════════${NC}"
 echo ""
 
@@ -47,6 +50,7 @@ START_TIME=$(date +%s)
 # ── Auto-detect latest parquet files ──────────────────────────────────────────
 HRA_PARQUET=$(ls -t data/hra/*hra-logs*.parquet 2>/dev/null | head -1)
 CNS_PARQUET=$(ls -t data/cns/*cns-logs*.parquet 2>/dev/null | head -1)
+WPP_PARQUET=$(ls -t data/wpp/*wpp-logs*.parquet 2>/dev/null | head -1)
 
 if [ "$RUN_HRA" = true ] && [ -z "$HRA_PARQUET" ]; then
   echo -e "${YELLOW}Warning: No HRA parquet found in data/hra/ — skipping HRA${NC}"
@@ -56,55 +60,70 @@ if [ "$RUN_CNS" = true ] && [ -z "$CNS_PARQUET" ]; then
   echo -e "${YELLOW}Warning: No CNS parquet found in data/cns/ — skipping CNS${NC}"
   RUN_CNS=false
 fi
+if [ "$RUN_WPP" = true ] && [ -z "$WPP_PARQUET" ]; then
+  echo -e "${YELLOW}Warning: No WPP parquet found in data/wpp/ — skipping WPP${NC}"
+  RUN_WPP=false
+fi
 
 [ -n "$HRA_PARQUET" ] && echo -e "  HRA parquet: ${GREEN}${HRA_PARQUET}${NC}"
 [ -n "$CNS_PARQUET" ] && echo -e "  CNS parquet: ${GREEN}${CNS_PARQUET}${NC}"
+[ -n "$WPP_PARQUET" ] && echo -e "  WPP parquet: ${GREEN}${WPP_PARQUET}${NC}"
 echo ""
 
 # ── HRA Pipeline ──────────────────────────────────────────────────────────────
 if [ "$RUN_HRA" = true ]; then
-  echo -e "${GREEN}[1/6] HRA: Generating aggregation data...${NC}"
+  echo -e "${GREEN}[1/7] HRA: Generating aggregation data...${NC}"
   python data_processing/generate_hra_data.py --parquet "$HRA_PARQUET"
   echo ""
 
-  echo -e "${GREEN}[2/6] HRA: Running ML pipeline...${NC}"
+  echo -e "${GREEN}[2/7] HRA: Running ML pipeline...${NC}"
   python data_processing/generate_hra_ml_insights.py --input-parquet "$HRA_PARQUET"
   echo ""
 
   if [ "$SKIP_FETCH" = false ]; then
-    echo -e "${GREEN}[3/6] HRA: Fetching publications from PubMed...${NC}"
+    echo -e "${GREEN}[3/7] HRA: Fetching publications from PubMed...${NC}"
     python data_processing/fetch_hra_publications.py
     echo ""
   else
-    echo -e "${YELLOW}[3/6] HRA: Skipping PubMed fetch (--skip-fetch)${NC}"
+    echo -e "${YELLOW}[3/7] HRA: Skipping PubMed fetch (--skip-fetch)${NC}"
     echo ""
   fi
 else
-  echo -e "${YELLOW}[1-3] HRA: Skipped (--cns-only)${NC}"
+  echo -e "${YELLOW}[1-3] HRA: Skipped${NC}"
   echo ""
 fi
 
 # ── CNS Pipeline ──────────────────────────────────────────────────────────────
 if [ "$RUN_CNS" = true ]; then
-  echo -e "${GREEN}[4/6] CNS: Generating aggregation data...${NC}"
+  echo -e "${GREEN}[4/7] CNS: Generating aggregation data...${NC}"
   python data_processing/generate_cns_data.py --parquet "$CNS_PARQUET"
   echo ""
 
   if [ "$SKIP_FETCH" = false ]; then
-    echo -e "${GREEN}[5/6] CNS: Fetching publications, events, funding, news from GitHub...${NC}"
+    echo -e "${GREEN}[5/7] CNS: Fetching publications, events, funding, news from GitHub...${NC}"
     python data_processing/fetch_cns_github.py
     echo ""
   else
-    echo -e "${YELLOW}[5/6] CNS: Skipping GitHub fetch (--skip-fetch)${NC}"
+    echo -e "${YELLOW}[5/7] CNS: Skipping GitHub fetch (--skip-fetch)${NC}"
     echo ""
   fi
 else
-  echo -e "${YELLOW}[4-5] CNS: Skipped (--hra-only)${NC}"
+  echo -e "${YELLOW}[4-5] CNS: Skipped${NC}"
+  echo ""
+fi
+
+# ── WPP Pipeline ──────────────────────────────────────────────────────────────
+if [ "$RUN_WPP" = true ]; then
+  echo -e "${GREEN}[6/7] WPP: Generating aggregation data...${NC}"
+  python data_processing/generate_wpp_data.py --parquet "$WPP_PARQUET"
+  echo ""
+else
+  echo -e "${YELLOW}[6] WPP: Skipped${NC}"
   echo ""
 fi
 
 # ── Build ─────────────────────────────────────────────────────────────────────
-echo -e "${GREEN}[6/6] Building Next.js...${NC}"
+echo -e "${GREEN}[7/7] Building Next.js...${NC}"
 npx next build
 
 END_TIME=$(date +%s)
@@ -117,5 +136,6 @@ echo -e "${BLUE}═════════════════════�
 echo ""
 echo "  HRA data: public/data/hra/"
 echo "  CNS data: public/data/cns/"
+echo "  WPP data: public/data/wpp/"
 echo ""
 echo "  Run 'npm run dev' to preview."

@@ -21,6 +21,14 @@ const CATEGORY_COLORS: Record<string, string> = {
   "Other Broken Links (404)": "#a16207",
   "Access Denied (403)": "#8b5cf6",
   "Other HTTP Errors": "#71717a",
+  // WPP categories
+  "Scanner/Attack Probes (4xx)": "#f43f5e",
+  "Missing KG Resources (404)": "#0ea5e9",
+  "Missing CDN Files (404)": "#f59e0b",
+  "Legacy WordPress Assets (404)": "#d97706",
+  "Method Not Allowed (405)": "#ec4899",
+  "Gateway Errors (502/504)": "#dc2626",
+  "Server Errors (5xx)": "#b91c1c",
 };
 
 function getColor(cat: string): string {

@@ -1,6 +1,7 @@
 import dictionary from "../../public/data/hra/parquet_field_dictionary.json";
 import hraMetadata from "../../public/data/hra/data_metadata.json";
 import cnsMetadata from "../../public/data/cns/cns_data_metadata.json";
+import wppMetadata from "../../public/data/wpp/wpp_data_metadata.json";
 
 type Dictionary = {
   generated_at_utc: string;
@@ -27,11 +28,20 @@ export default function HelpPage() {
         <div className="text-xs font-medium text-zinc-500 uppercase tracking-wider">Help</div>
         <h1 className="text-2xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight">Parquet Field Dictionary</h1>
         <p className="text-zinc-600 dark:text-zinc-400 text-sm max-w-3xl">
-          Both HRA and CNS dashboards share the same CloudFront log schema (40 fields). This page documents all fields.
+          The CNS, HRA and WPP dashboards share the same CloudFront log schema (40 fields). This page documents all fields.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="bg-zinc-100/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800 rounded-xl p-4 text-sm text-zinc-600 dark:text-zinc-400">
+          <div className="flex items-center gap-2 mb-2">
+            <div className="w-2 h-2 rounded-full bg-amber-500" />
+            <span className="font-semibold text-zinc-800 dark:text-zinc-200">CNS (cns.iu.edu)</span>
+          </div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/cns/2026-12-03_cns-logs.parquet</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Date range:</span> <span className="font-mono text-xs">{cnsMetadata.first_date} – {cnsMetadata.last_date}</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Sites:</span> <span className="text-xs">CNS</span></div>
+        </div>
         <div className="bg-zinc-100/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800 rounded-xl p-4 text-sm text-zinc-600 dark:text-zinc-400">
           <div className="flex items-center gap-2 mb-2">
             <div className="w-2 h-2 rounded-full bg-blue-500" />
@@ -43,12 +53,13 @@ export default function HelpPage() {
         </div>
         <div className="bg-zinc-100/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800 rounded-xl p-4 text-sm text-zinc-600 dark:text-zinc-400">
           <div className="flex items-center gap-2 mb-2">
-            <div className="w-2 h-2 rounded-full bg-amber-500" />
-            <span className="font-semibold text-zinc-800 dark:text-zinc-200">CNS (cns.iu.edu)</span>
+            <div className="w-2 h-2 rounded-full bg-teal-500" />
+            <span className="font-semibold text-zinc-800 dark:text-zinc-200">WPP (wholepersonphysiome.org)</span>
           </div>
-          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/cns/2026-12-03_cns-logs.parquet</span></div>
-          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Date range:</span> <span className="font-mono text-xs">{cnsMetadata.first_date} – {cnsMetadata.last_date}</span></div>
-          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Sites:</span> <span className="text-xs">CNS</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Parquet:</span> <span className="font-mono text-xs">data/wpp/2026-12-02_wpp-logs.parquet</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Date range:</span> <span className="font-mono text-xs">{wppMetadata.first_date} – {wppMetadata.last_date}</span></div>
+          <div><span className="font-medium text-zinc-700 dark:text-zinc-300">Sites:</span> <span className="text-xs">Portal, KG, CDN, Events</span></div>
+          <div className="text-xs mt-1">c_country populated only from {wppMetadata.geo_first_date}</div>
         </div>
       </div>
 

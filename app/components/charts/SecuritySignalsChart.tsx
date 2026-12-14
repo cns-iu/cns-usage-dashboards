@@ -16,6 +16,17 @@ const SIGNAL_COLORS: Record<string, string> = {
   "Path traversal": "#06b6d4",
   "Admin panel probe": "#71717a",
   "Config/debug probe": "#a78bfa",
+  // WPP signals
+  "API/Swagger discovery": "#0ea5e9",
+  "Favicon/logo fingerprinting": "#a1a1aa",
+  "Git/.env exposure": "#f43f5e",
+  "WordPress probing": "#f59e0b",
+  "MCP/SSE endpoint probing": "#14b8a6",
+  "Config/admin probe": "#a78bfa",
+  "Backup/dump file probe": "#d97706",
+  "Wiz attack-surface scanner": "#6366f1",
+  "Proxy/mirror probe": "#78716c",
+  "Script-extension probe": "#8b5cf6",
 };
 
 export default function SecuritySignalsChart({ data }: { data: SignalRow[] }) {
