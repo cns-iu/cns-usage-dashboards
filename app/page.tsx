@@ -13,7 +13,7 @@ export default function LandingPage() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl w-full">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 max-w-7xl w-full">
         {/* CNS Card */}
         <Link
           href="/cns"
@@ -92,6 +92,33 @@ export default function LandingPage() {
             <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-teal-500/10 text-teal-500 border border-teal-500/20">8 Pages</span>
             <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-500 border border-cyan-500/20">16 Organ Systems</span>
             <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-500 border border-sky-500/20">KG + Data Products</span>
+          </div>
+        </Link>
+
+        {/* MHU Card */}
+        <Link
+          href="/mhu"
+          className="group bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-8 flex flex-col gap-4 hover:border-purple-400 dark:hover:border-purple-500 transition-all hover:shadow-lg hover:shadow-purple-500/5"
+        >
+          <div className="flex items-center gap-2">
+            <div className="w-2.5 h-2.5 rounded-full bg-purple-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-fuchsia-500" />
+            <div className="w-2.5 h-2.5 rounded-full bg-pink-500" />
+          </div>
+          <div>
+            <h2 className="text-xl font-bold text-zinc-900 dark:text-zinc-50 group-hover:text-purple-500 transition-colors">
+              Multiscale Human
+            </h2>
+            <p className="text-sm text-zinc-500 mt-1">multiscalehuman.github.io</p>
+          </div>
+          <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            Multiscale Human data Showcase: site telemetry (/tr-mhu) plus usage of the embedded HRA web
+            components (EUI, CDE), 3D organs, API calls, and audience.
+          </p>
+          <div className="flex flex-wrap gap-2 mt-auto">
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-500 border border-purple-500/20">4 Pages</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-fuchsia-500/10 text-fuchsia-500 border border-fuchsia-500/20">HRA Embeds</span>
+            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-pink-500/10 text-pink-500 border border-pink-500/20">New · Oct 2026</span>
           </div>
         </Link>
       </div>

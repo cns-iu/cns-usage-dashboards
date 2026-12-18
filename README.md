@@ -1,10 +1,11 @@
-# CNS + HRA + WPP Analytics Dashboard
+# CNS + HRA + WPP + MHU Analytics Dashboard
 
-Interactive web dashboard for analyzing Amazon CloudFront logs across three platforms:
+Interactive web dashboard for analyzing Amazon CloudFront logs across four platforms:
 
 - **CNS** ([cns.iu.edu](https://cns.iu.edu)) — Cyberinfrastructure for Network Science website analytics
 - **HRA** ([humanatlas.io](https://humanatlas.io)) — Human Reference Atlas tool usage analytics
 - **WPP** ([wholepersonphysiome.org](https://wholepersonphysiome.org)) — Whole Person Physiome portal, knowledge graph and data-product analytics
+- **MHU** ([multiscalehuman.github.io](https://multiscalehuman.github.io/)) — Multiscale Human data Showcase: site telemetry plus usage of the HRA web components it embeds
 
 **Live:** [cns-iu.github.io/cns-usage-dashboards](https://cns-iu.github.io/cns-usage-dashboards/)
 
@@ -61,18 +62,31 @@ Whole Person Physiome usage (Mar 2026 – present): portal, KG/PURL, CDN data pr
 | Referrers | `/wpp/referrers` | Referrer classes (incl. Dev/Preview), external domains, monthly trend |
 | Insights | `/wpp/insights` | 10 data-driven findings recomputed from the JSON at build time |
 
+### MHU — 4 pages
+Multiscale Human data Showcase (Oct 2026 – present). MHU is hosted on GitHub Pages and has no CloudFront logs of its own, so its usage comes from two places:
+- **Telemetry** that the site sends to `/tr-mhu` (production + Netlify previews) and `/tr-mhu-dev` (localhost) on the **CNS** distribution. The CNS pipeline excludes these rows.
+- **Embedded HRA web components** (EUI, CDE). Their JS/CSS, API calls, 3D organ models and `/tr` events appear in the **HRA** logs with a `multiscalehuman` referrer. These rows also stay in the HRA dashboard.
+
+| Page | Route | Highlights |
+|------|-------|-----------|
+| Overview | `/mhu` | Visitors, widget loads, daily activity, production vs preview origins |
+| Interactions | `/mhu/interactions` | `/tr-mhu` event types, clicked UI paths, session depth, reported errors |
+| HRA Embeds | `/mhu/embeds` | Widget loads, HRA API endpoints, 3D organs loaded, EUI widget events, HTTP status |
+| Audience | `/mhu/audience` | World map, visitors by country, referring origins (prod / PR previews) |
+
 ## Project Structure
 
 ```
 app/
-  page.tsx                 # Landing page (pick CNS, HRA or WPP)
+  page.tsx                 # Landing page (pick CNS, HRA, WPP or MHU)
   cns/                     # CNS dashboard (6 pages)
   hra/                     # HRA dashboard (7 pages)
   wpp/                     # WPP dashboard (8 pages)
+  mhu/                     # MHU dashboard (4 pages)
   help/page.tsx            # Parquet field dictionary
   components/
     charts/                # 72 chart components (all "use client" + ECharts)
-    Navbar.tsx             # CNS/HRA/WPP toggle + nav links (SITES config)
+    Navbar.tsx             # CNS/HRA/WPP/MHU toggle + nav links (SITES config)
   lib/chartTheme.ts        # Shared colors, tooltip styles, helpers
 
 data_processing/
@@ -83,7 +97,8 @@ data_processing/
   generate_cns_data.py            # CNS: DuckDB SQL → 31 JSON files
   fetch_cns_github.py             # CNS: GitHub API → pubs, events, funding, news
   generate_wpp_data.py            # WPP: DuckDB SQL → 36 JSON files
-  run_all.sh                      # Run entire pipeline (HRA + CNS + WPP + build)
+  generate_mhu_data.py            # MHU: CNS /tr-mhu* + HRA MHU-referred rows → 18 JSON files
+  run_all.sh                      # Run entire pipeline (HRA + CNS + WPP + MHU + build)
   requirements.txt                # Python dependencies
 
 tests/
@@ -98,6 +113,7 @@ public/data/
   hra/                     # 51 HRA JSON files (generated)
   cns/                     # 31 CNS JSON files (generated)
   wpp/                     # 36 WPP JSON files (generated)
+  mhu/                     # 18 MHU JSON files (generated)
 ```
 
 ## Quick Start
@@ -114,6 +130,7 @@ pip install -r data_processing/requirements.txt
 ./data_processing/run_all.sh --hra-only
 ./data_processing/run_all.sh --cns-only
 ./data_processing/run_all.sh --wpp-only
+./data_processing/run_all.sh --mhu-only   # needs CNS + HRA parquets
 ./data_processing/run_all.sh --skip-fetch   # skip PubMed/GitHub API calls
 
 # Development
@@ -126,6 +143,7 @@ pytest tests/ -v
 pytest tests/ -k "hra"        # HRA tests only
 pytest tests/ -k "cns"        # CNS tests only
 pytest tests/ -k "wpp"        # WPP tests only
+pytest tests/ -k "mhu"        # MHU tests only
 pytest tests/ -k "pipeline"   # Pipeline checks only
 ```
 
@@ -156,12 +174,13 @@ Next.js static build  →  HTML + JS bundles  →  GitHub Pages
 data/cns/*.parquet (CloudFront logs)
     ↓
 [1] Deduplicate exact rows  →  ~631K dupes removed (3.8%)
-[2] Filter traffic_type='Likely Human'  →  77% of rows
-[3] Categorize content (Publications, Presentations, News, Workshops, Team, etc.)
-[4] Normalize paths (collapse double slashes, strip trailing slashes, merge variants)
-[5] Aggregate via DuckDB SQL  →  31 JSON files
-[6] GitHub fetch (cns-iu/cns-website repo) → publications, events, funding, news
-[7] Match top PDFs to publication titles (filename → DOI/title enrichment)
+[2] Exclude /tr-mhu* (MHU telemetry; see MHU)
+[3] Filter traffic_type='Likely Human'  →  77% of rows
+[4] Categorize content (Publications, Presentations, News, Workshops, Team, etc.)
+[5] Normalize paths (collapse double slashes, strip trailing slashes, merge variants)
+[6] Aggregate via DuckDB SQL  →  31 JSON files
+[7] GitHub fetch (cns-iu/cns-website repo) → publications, events, funding, news
+[8] Match top PDFs to publication titles (filename → DOI/title enrichment)
     ↓
 public/data/cns/*.json
     ↓
@@ -183,6 +202,21 @@ data/wpp/*.parquet (CloudFront logs: Portal, KG/PURL, CDN, Events)
 public/data/wpp/*.json
 ```
 
+### MHU
+
+```
+data/cns/*.parquet  →  cs_uri_stem LIKE '/tr-mhu%'           (MHU telemetry)
+data/hra/*.parquet  →  referrer LIKE '%multiscalehuman%'     (embedded HRA widgets)
+    ↓
+[1] Deduplicate exact rows, keep traffic_type='Likely Human'
+[2] Classify origin: Production (multiscalehuman.github.io), Netlify Preview, Local Dev
+[3] Telemetry: event category:type, UI path, sessions, decoded error details
+[4] Embeds: wc.js loads per widget, API endpoints, .glb organ models, EUI /tr events, status
+[5] Aggregate via DuckDB SQL  →  18 JSON files
+    ↓
+public/data/mhu/*.json
+```
+
 ## Data Sources
 
 | Source | Script | Output | Volume |
@@ -192,6 +226,7 @@ public/data/wpp/*.json
 | PubMed (NCBI E-utilities) | `fetch_hra_publications.py` | `publications.json` | 62 papers, deduplicated |
 | CNS CloudFront logs | `generate_cns_data.py` | 31 JSON files | 18.0M rows, Apr 2008 – Dec 2026 |
 | WPP CloudFront logs | `generate_wpp_data.py` | 36 JSON files | 238K rows, Mar 2026 – Dec 2026 |
+| CNS + HRA logs (MHU rows) | `generate_mhu_data.py` | 18 JSON files | 150 telemetry + 5.7K HRA rows, Oct 2026 – Dec 2026 |
 | cns-iu/cns-website (GitHub) | `fetch_cns_github.py` | 4 JSON files | 403 pubs, 1,000 events, 90 grants ($56.2M), 189 news |
 
 ## Key Metrics (based on latest file processed)
@@ -221,6 +256,12 @@ public/data/wpp/*.json
 - **Unique visitors:** 29.9K (anon_id)
 - **Organ systems in KG:** 16 (cardiovascular most viewed)
 - **Countries:** 78 (country field populated only from 20 Oct 2026)
+
+### MHU
+- **Date range:** 28 Oct 2026 – 13 Dec 2026 (telemetry to 2 Dec, from the CNS logs)
+- **Visitors:** 167 distinct anon_id loading HRA widgets from production (154 loaded the EUI)
+- **HRA requests from MHU:** 4,925 production + 650 from Netlify PR previews
+- **Telemetry:** 78 production events in 34 sessions; most clicks are on the cookie banner
 
 ## Team
 

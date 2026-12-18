@@ -25,6 +25,9 @@ def _latest_parquet(directory: str, pattern: str = "*.parquet") -> str:
 PARQUET_DEFAULT = _latest_parquet("data/cns") or "data/cns/2026-04-06_cns-logs.parquet"
 OUT_DEFAULT = "public/data/cns"
 
+# Routes on the CNS distribution that belong to other sites and are excluded here.
+NOT_MHU = "NOT coalesce(cs_uri_stem LIKE '/tr-mhu%', false)"
+
 # Filter out static assets from page-level analysis
 ASSET_FILTER = r"""
     AND NOT regexp_matches(cs_uri_stem, '\.(js|css|svg|png|ico|woff2?|ttf|jpe?g|gif|webp|xml|json|map|php|txt)$')
@@ -96,9 +99,10 @@ def run(parquet: str, out: str) -> None:
     con = duckdb.connect()
     con.execute("PRAGMA threads=4")
 
-    # Deduplicate parquet on load
-    raw_count = con.execute(f"SELECT count(*) FROM read_parquet('{parquet}')").fetchone()[0]
-    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet}')")
+    # Deduplicate parquet on load. /tr-mhu* is Multiscale Human (MHU) telemetry
+    # that happens to share the CNS distribution; generate_mhu_data.py reports it.
+    raw_count = con.execute(f"SELECT count(*) FROM read_parquet('{parquet}') WHERE {NOT_MHU}").fetchone()[0]
+    con.execute(f"CREATE TEMP VIEW logs AS SELECT DISTINCT * FROM read_parquet('{parquet}') WHERE {NOT_MHU}")
     deduped_count = con.execute("SELECT count(*) FROM logs").fetchone()[0]
     dupes = raw_count - deduped_count
     if dupes > 0:

@@ -1,5 +1,5 @@
 """
-Data integrity tests for the CNS + HRA + WPP analytics dashboard.
+Data integrity tests for the CNS + HRA + WPP + MHU analytics dashboard.
 
 Verifies JSON data files exist, have correct shapes, and values are reasonable.
 Does NOT run the full pipeline — only checks existing output files.
@@ -10,6 +10,7 @@ Usage:
     pytest tests/ -k "hra"          # HRA tests only
     pytest tests/ -k "cns"          # CNS tests only
     pytest tests/ -k "wpp"          # WPP tests only
+    pytest tests/ -k "mhu"          # MHU tests only
 """
 
 import json
@@ -22,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HRA_DATA = ROOT / "public" / "data" / "hra"
 CNS_DATA = ROOT / "public" / "data" / "cns"
 WPP_DATA = ROOT / "public" / "data" / "wpp"
+MHU_DATA = ROOT / "public" / "data" / "mhu"
 
 
 @pytest.fixture
@@ -51,6 +53,15 @@ def wpp(request):
     return _load
 
 
+@pytest.fixture
+def mhu(request):
+    """Load an MHU JSON file by name."""
+    def _load(name: str):
+        with open(MHU_DATA / name, encoding="utf-8") as f:
+            return json.load(f)
+    return _load
+
+
 # ── Pipeline ──────────────────────────────────────────────────────────────────
 
 class TestPipeline:
@@ -68,11 +79,11 @@ class TestPipeline:
 
     def test_scripts_importable(self):
         sys.path.insert(0, str(ROOT / "data_processing"))
-        for script in ["generate_hra_data", "generate_cns_data", "fetch_hra_publications", "fetch_cns_github", "generate_wpp_data"]:
+        for script in ["generate_hra_data", "generate_cns_data", "fetch_hra_publications", "fetch_cns_github", "generate_wpp_data", "generate_mhu_data"]:
             __import__(script)
 
     def test_all_json_valid(self):
-        for data_dir in [HRA_DATA, CNS_DATA, WPP_DATA]:
+        for data_dir in [HRA_DATA, CNS_DATA, WPP_DATA, MHU_DATA]:
             for f in data_dir.glob("*.json"):
                 with open(f, encoding="utf-8") as fh:
                     json.load(fh)  # raises on invalid JSON
@@ -319,3 +330,59 @@ class TestWPPMetadata:
     def test_geo_after_first_date(self, wpp):
         meta = wpp("wpp_data_metadata.json")
         assert meta["first_date"] <= meta["geo_first_date"] <= meta["last_date"]
+
+
+# ── MHU ───────────────────────────────────────────────────────────────────────
+
+MHU_REQUIRED_FILES = [
+    "mhu_data_metadata.json", "mhu_stats.json", "mhu_environments.json", "mhu_origins.json",
+    "mhu_daily.json", "mhu_weekly.json", "mhu_tel_event_types.json", "mhu_tel_ui_paths.json",
+    "mhu_tel_errors.json", "mhu_tel_sessions.json", "mhu_hra_widgets.json", "mhu_hra_sections.json",
+    "mhu_hra_api_endpoints.json", "mhu_hra_organs.json", "mhu_hra_widget_event_types.json",
+    "mhu_hra_widget_ui_paths.json", "mhu_hra_status.json", "mhu_geo_distribution.json",
+]
+
+
+@pytest.mark.parametrize("filename", MHU_REQUIRED_FILES)
+def test_mhu_file_exists(filename):
+    assert (MHU_DATA / filename).exists(), f"Missing: mhu/{filename}"
+
+
+class TestMHU:
+    def test_metadata_range(self, mhu):
+        meta = mhu("mhu_data_metadata.json")
+        assert meta["first_date"] <= meta["telemetry_first_date"] <= meta["last_date"]
+        assert meta["first_date"] <= meta["hra_first_date"] <= meta["last_date"]
+
+    def test_environments_cover_all(self, mhu):
+        stats = mhu("mhu_stats.json")
+        envs = mhu("mhu_environments.json")
+        assert sum(d["tel_events"] for d in envs) == stats["tel_events_all_env"]
+        assert sum(d["hra_requests"] for d in envs) == stats["hra_requests_all_env"]
+        prod = next(d for d in envs if d["env"] == "Production")
+        assert prod["hra_requests"] == stats["hra_requests"]
+        assert prod["tel_events"] == stats["tel_events"]
+
+    def test_daily_matches_stats(self, mhu):
+        stats = mhu("mhu_stats.json")
+        daily = mhu("mhu_daily.json")
+        assert sum(d["tel_events"] for d in daily) == stats["tel_events"]
+        assert sum(d["hra_requests"] for d in daily) == stats["hra_requests"]
+        assert sum(d["widget_loads"] for d in daily) == stats["widget_loads"]
+
+    def test_widgets_include_eui(self, mhu):
+        assert any(d["widget"] == "ccf-eui" for d in mhu("mhu_hra_widgets.json"))
+
+    def test_event_categories(self, mhu):
+        cats = {d["event_category"] for d in mhu("mhu_tel_event_types.json")}
+        assert cats <= {"statistics", "necessary", "preferences", "marketing"}
+
+    def test_cns_excludes_mhu(self, cns, mhu):
+        """CNS row count must not include the /tr-mhu* telemetry."""
+        import duckdb
+        parquets = sorted((ROOT / "data" / "cns").glob("*cns-logs*.parquet"), key=lambda p: p.stat().st_mtime)
+        if not parquets:
+            pytest.skip("No CNS parquet")
+        meta = cns("cns_data_metadata.json")
+        total = duckdb.connect().execute(f"SELECT count(*) FROM (SELECT DISTINCT * FROM read_parquet('{parquets[-1]}'))").fetchone()[0]
+        assert meta["total_rows"] == total - mhu("mhu_data_metadata.json")["telemetry_rows"]

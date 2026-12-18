@@ -1,0 +1,1 @@
+{"first_date": "2026-10-28", "last_date": "2026-12-13", "telemetry_first_date": "2026-10-28", "telemetry_last_date": "2026-12-02", "telemetry_rows": 150, "hra_first_date": "2026-10-30", "hra_last_date": "2026-12-13", "hra_rows": 5681, "cns_parquet": "2026-12-03_cns-logs.parquet", "hra_parquet": "2026-12-13_hra-logs.parquet"}

@@ -7,6 +7,7 @@ import { useTheme } from "next-themes";
 import hraMetadata from "../../public/data/hra/data_metadata.json";
 import cnsMetadata from "../../public/data/cns/cns_data_metadata.json";
 import wppMetadata from "../../public/data/wpp/wpp_data_metadata.json";
+import mhuMetadata from "../../public/data/mhu/mhu_data_metadata.json";
 
 function _fmtDate(iso: string) {
   const [y, m, d] = iso.split("-");
@@ -18,7 +19,7 @@ function _range(meta: { first_date?: string; last_date?: string }) {
   return meta.first_date && meta.last_date ? `${_fmtDate(meta.first_date)} – ${_fmtDate(meta.last_date)}` : "";
 }
 
-type SiteKey = "cns" | "hra" | "wpp";
+type SiteKey = "cns" | "hra" | "wpp" | "mhu";
 
 interface SiteConfig {
   key: SiteKey;
@@ -28,7 +29,7 @@ interface SiteConfig {
   links: { href: string; label: string }[];
 }
 
-/** Site toggle order: CNS, HRA, WPP. */
+/** Site toggle order: CNS, HRA, WPP, MHU. */
 const SITES: SiteConfig[] = [
   {
     key: "cns",
@@ -73,6 +74,18 @@ const SITES: SiteConfig[] = [
       { href: "/wpp/errors",       label: "Errors + Security" },
       { href: "/wpp/referrers",    label: "Referrers"         },
       { href: "/wpp/insights",     label: "Insights"          },
+    ],
+  },
+  {
+    key: "mhu",
+    label: "MHU",
+    dots: ["bg-purple-500", "bg-fuchsia-500", "bg-pink-500"],
+    range: _range(mhuMetadata),
+    links: [
+      { href: "/mhu",              label: "Overview"     },
+      { href: "/mhu/interactions", label: "Interactions" },
+      { href: "/mhu/embeds",       label: "HRA Embeds"   },
+      { href: "/mhu/audience",     label: "Audience"     },
     ],
   },
 ];
